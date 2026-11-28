@@ -6,5 +6,4 @@ tools/
 __pycache__/
 .ipynb_checkpoints/
 .DS_Store
-PRESENTATION.md
 .env
