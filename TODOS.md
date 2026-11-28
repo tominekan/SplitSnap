@@ -46,7 +46,7 @@ Plots: `notebooks/results.ipynb` (also saved to `figures/results/`).
 ## In progress / overdue
 
 ### Hand-label SRD receipts (planned Oct 12–18) [Tomi]
-- [ ] Label the 30 validation receipts first
+- [x] Label the 30 validation receipts first
 - [ ] Label the test receipts, ~100 total for the proposal goal (all 198 eventually)
 - [ ] Blind relabel ~20 receipts and report self-agreement
 - [ ] Add SRD item F1 and subtotal/tax accuracy to `src/evaluate.py` using the labels
@@ -78,9 +78,16 @@ Plots: `notebooks/results.ipynb` (also saved to `figures/results/`).
 - [ ] Checksum-guided correction over alternative readings of low-confidence digits
 
 ### Parser and checksum fixes (from the demo)
-- [ ] Payment-line filter in the layout parser, with fuzzy matching so misread labels (e.g. "CG") are caught (the regex parser has an exact keyword list only)
-- [ ] Three-state checksum: pass / fail / could not check (now it returns nothing when the subtotal is missing)
-- [ ] Derive a missing subtotal from the items, or from total − tax − tip
+- [x] Payment-line filter in the layout parser, with fuzzy matching so misread labels (e.g. "CG") are caught (the regex parser has an exact keyword list only)
+- [x] Three-state checksum: pass / fail / could not check (now it returns nothing when the subtotal is missing)
+- [x] Derive a missing subtotal from the items, or from total − tax − tip
+
+### Discounts (labels done; pipeline next)
+- [x] Labeling: `discount` field for order-level discounts, item discounts and comps as negative items (guide v2)
+- [ ] Parsers read discount lines instead of skipping them: minus signs, `($12.00)`, fuzzy keywords; ignore 0.00
+- [ ] Checksum: subtotal − discount + tax + tip = total
+- [ ] Splitter: item discounts go to that item's owner(s); order discount split in proportion to each person's subtotal
+- [ ] `discount` field accuracy in the metrics; read CORD's discount fields in the conversion
 
 ### Splitting interface (Nov 9–20) [Connor]
 - [ ] Interface: shared items, editable fields
@@ -93,7 +100,7 @@ Plots: `notebooks/results.ipynb` (also saved to `figures/results/`).
 ## Deadlines
 - [x] Oct 9: Proposal
 - [ ] Oct 26: TA progress meeting (pipeline + VLM baseline, metrics and datasets, one change and why)
-- [ ] Nov 20: Midterm report
+- [x] Nov 20: Midterm report (iterations 6 VLM, 7 payment filter, 8 three-state checksum)
 - [ ] Nov 21 – Dec 6: Robustness fixes and live demo
 - [ ] Dec 6: Final Project Day
 - [ ] Dec 10: Final report, demo video and code release
