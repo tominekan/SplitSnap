@@ -59,6 +59,7 @@ Decision and tradeoff report for the SplitSnap preliminary experiments. Entries 
 - Alternatives considered: (a) hand-labelling totals for all 193 (most accurate, about an hour of work); (b) last total-like line instead of largest (fails when tip suggestions or "total with tip" follow).
 - How to test it: hand-check 20 random derived totals against the images; I spot-checked about 20 while writing the rule (e.g. 1001 -> 69.25, 1072 -> 21.69, 1150 -> 80.45, 1102 correctly rejected: subtotal 29.85 > total 16.24).
 - Evidence: count printed by `python -c "from data import ..."` during development; the evaluation reports how many SRD test receipts had a usable total.
+- Superseded (D24): SRD fields and items are now scored against hand labels. Against them, the derived totals were slightly optimistic: on the same 168 test receipts, the best classic total accuracy is 0.571 (not 0.610) and the VLM's 0.964 (not 1.000).
 
 ## D08. Traditional pipeline (classic CV + Tesseract) instead of an LLM/VLM
 - Decision: every stage is hand-written classic CV or rules on top of Tesseract. No learned layout model, no LLM, no VLM, no paid API.
@@ -198,3 +199,11 @@ Also worth doing before trusting any of the above: re-run the preprocessing sele
 - Why: the old checksum returned None whenever the subtotal was missing, which an interface would show as no warning.
 - Tradeoffs: the derived-subtotal pass is weaker evidence (one identity instead of two): on CORD test, pass precision 1.00 -> 0.96 and wrong totals flagged 1.00 -> 0.98, while receipts with a definite verdict rose 22% -> 49% and passes 12% -> 27%. Not yet wired into `pipeline.py`'s saved predictions.
 - Evidence: `results/midterm_iterations.md`.
+
+## D24. Hand labels are the SRD ground truth for items and fields
+- Decision: all 198 SRD receipts (30 validation, 168 test) were hand-labeled from the photos under `labels/GUIDE.md` v2: items `{name, qty, price}`, subtotal, order discount, tax, printed tip, printed total and handwritten tip. SRD item P/R/F1 and field accuracy are scored against these labels, with the same metrics and matching rule as CORD (D15). CER is still computed against the dataset's transcriptions.
+- Why: SRD had no field labels, so before this only CER and a rule-derived total (D07) could be measured on US receipts, and the item F1 target could only be checked on Indonesian receipts (CORD).
+- Tradeoffs: one labeler and no agreement study yet, so label noise is unmeasured. The labeling app pre-fills drafts from the transcriptions, which can anchor the labeler. Labels were checked against the photo, and 9% of draft items were changed (draft vs label item F1 0.915). The VLM's predictions were never shown during labeling, because the VLM is scored on these labels. Five receipts have items that do not add up to the subtotal and two do not add up to the total. These were kept because that is what is printed (`python src/labeling/check_labels.py`).
+- Alternatives considered: (a) keep the derived totals (cheap, but no item scores); (b) pre-fill from the VLM (faster labeling, but it biases the VLM's own score).
+- How to test it: blind relabel ~20 receipts with `streamlit run src/labeling/app.py -- --out labels/srd_relabel --no-prefill` and report agreement.
+- Evidence: SRD test, 168 receipts, 761 items: VLM item F1 0.913, total 0.964. Tesseract +rectify+preprocess+layout F1 0.609 (95% CI 0.55-0.66). EasyOCR +rectify+layout F1 0.439 (0.38-0.50). **EasyOCR, the best engine on CORD, is clearly worse at items on US receipts:** it matches the price of 58% of labeled items vs 67% for Tesseract, and the name of 67% vs 79% of those. The engine choice (D20, D21) should be revisited per dataset. With oracle corners, Tesseract reaches F1 0.699, so corner detection is still the largest gain available for the classic pipeline.

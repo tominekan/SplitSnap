@@ -3,16 +3,19 @@
 Tracks the plan from the proposal (Oct 9, 2026). Tick a box when the work is merged **and** measured.
 Owner in brackets. Targets for the final report: **CORD item F1 ≥ 0.65**, **SRD total accuracy ≥ 0.75**, and a checksum that reliably flags receipts for review.
 
-Last updated: Oct 26, 2026
+Last updated: Nov 27, 2026
 
 ## Where we are
 
 | Metric (test split) | B0 | Best classic now | Target | VLM reference |
 |---|---|---|---|---|
-| CORD item F1 | 0.213 | 0.512 | 0.65 | 0.934 |
-| CORD total accuracy | 0.126 | 0.474 | | 0.989 |
-| SRD CER (lower is better) | 0.393 | 0.250 | | 0.105 |
-| SRD total accuracy | 0.240 | 0.610 | 0.75 | 1.000 |
+| CORD item F1 | 0.213 | 0.523 (EasyOCR) | 0.65 | 0.934 |
+| CORD total accuracy | 0.126 | 0.474 (EasyOCR) | | 0.989 |
+| SRD item F1 (hand labels, 168 receipts) | 0.483 | 0.609 (Tesseract) | | 0.913 |
+| SRD total accuracy (hand labels) | 0.232 | 0.571 (EasyOCR) | 0.75 | 0.964 |
+| SRD CER (lower is better) | 0.393 | 0.245 (Tesseract) | | 0.105 |
+
+No single classic configuration is best everywhere: EasyOCR wins on CORD and on SRD totals, Tesseract on SRD items (D24).
 
 Plots: `notebooks/results.ipynb` (also saved to `figures/results/`).
 
@@ -40,17 +43,27 @@ Plots: `notebooks/results.ipynb` (also saved to `figures/results/`).
 - [x] Finding: some SRD transcriptions are garbled (e.g. receipt 1045), which inflates CER, so the text references aren't fully reliable
 - [x] SRD labeling tooling: labeling guide (`labels/GUIDE.md`), drafts from the transcriptions, Streamlit labeling app, label checker
 - [x] Results notebook with F1, CER and all assessments (`notebooks/results.ipynb`)
+- [x] All 198 SRD receipts hand-labeled (guide v2, with discounts); classic pipeline and VLM re-scored on them (D24)
+- [x] Iteration 7: payment-line filter in the layout parser (D22)
+- [x] Iteration 8: three-state checksum: pass / fail / could not check (D23)
+- [x] Midterm report (`Final Project Midterm Report.docx`)
 
 ---
 
 ## In progress / overdue
 
-### Hand-label SRD receipts (planned Oct 12–18) [Tomi]
+### Hand-label SRD receipts (planned Oct 12–18, finished Nov 27) [Tomi]
 - [x] Label the 30 validation receipts first
-- [ ] Label the test receipts, ~100 total for the proposal goal (all 198 eventually)
+- [x] Label all 168 test receipts (198 total)
+- [x] Re-score the classic pipeline and the VLM on the new labels
+- [ ] Add SRD item F1 and field accuracy to `src/evaluate.py` using the labels (one results table instead of two)
 - [ ] Blind relabel ~20 receipts and report self-agreement
-- [ ] Add SRD item F1 and subtotal/tax accuracy to `src/evaluate.py` using the labels
-- [ ] Re-score the classic pipeline and the VLM on the new labels
+- [ ] Recheck the 7 labels whose sums don't add up (1079, 1108, 1144, 1156, 1171, 1192): printed that way, or a typo?
+
+### Findings from the hand labels (Nov 27)
+- [ ] OCR engine: EasyOCR is best on CORD but much worse than Tesseract on SRD items (F1 0.44 vs 0.61). Decide per dataset, or find out why (it misses more prices and garbles more names)
+- [ ] VLM counts the handwritten tip as the tip and adds it to the total (3 of its 6 wrong totals). Optional: ask for the printed total and handwritten tip separately (needs new API calls)
+- [ ] Neither system reads discounts yet (6 test receipts have one)
 
 ### Compare other OCR models (planned Oct 19–25) [Connor, Makayla]
 - [ ] Run EasyOCR on CORD validation on a GPU (Colab)
@@ -106,7 +119,7 @@ Plots: `notebooks/results.ipynb` (also saved to `figures/results/`).
 - [ ] Dec 10: Final report, demo video and code release
 
 ## Housekeeping
-- [ ] Commit the VLM baseline, labeling tools, results notebook and TODOS.md
-- [ ] Add `google-genai` to `requirements.txt`
+- [x] Commit the VLM baseline, labeling tools, labels, results notebook and TODOS.md
+- [x] Add `google-genai` to `requirements.txt`
 - [ ] Rotate the Gemini API key (it was printed in a terminal session)
-- [ ] Update PRESENTATION.md, LOG.md and DECISIONS.md with the VLM baseline and labeling plan
+- [ ] Repo cleanup: remove outdated docs, `docs/` folder, README, one evaluation script, pinned requirements
