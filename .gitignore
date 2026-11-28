@@ -7,3 +7,5 @@ __pycache__/
 .ipynb_checkpoints/
 .DS_Store
 .env
+labels/srd_prefill/
+labels/srd_relabel/

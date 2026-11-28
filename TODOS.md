@@ -122,4 +122,4 @@ Plots: `notebooks/results.ipynb` (also saved to `figures/results/`).
 - [x] Commit the VLM baseline, labeling tools, labels, results notebook and TODOS.md
 - [x] Add `google-genai` to `requirements.txt`
 - [ ] Rotate the Gemini API key (it was printed in a terminal session)
-- [ ] Repo cleanup: remove outdated docs, `docs/` folder, README, one evaluation script, pinned requirements
+- [x] Repo cleanup (Nov 27): outdated docs removed, `docs/reports/`, README rewritten, one evaluation script, pinned requirements, drafts no longer tracked
