@@ -11,8 +11,8 @@
  "tip": null,
  "total": 13000.0,
  "raw_text": "jubur Polos Telur\n13.O0q 13.000\nSubtotal 13,O80\nYajak\n'otal 13.000",
- "checksum": null,
- "runtime_s": 4.647117541011539,
+ "checksum": "pass",
+ "runtime_s": 4.647138083048048,
  "rectify_info": {
   "fallback": false,
   "quad": [

@@ -11,8 +11,8 @@
  "tip": null,
  "total": 13000.0,
  "raw_text": "3\niubur Polos + Telur\n13.000 13.000\nJubtota] 13,000\n'ajak\notal 13,000",
- "checksum": true,
- "runtime_s": 3.55505091699888,
+ "checksum": "pass",
+ "runtime_s": 3.5550399158673827,
  "rectify_info": {
   "fallback": false,
   "quad": [

@@ -21,8 +21,8 @@
  "tip": 10260.0,
  "total": 113886.0,
  "raw_text": "SALMON PESTO 85, 500\nSALMON PESTO 85,500\nDisc -10O% ( ITMO6) -85, 500\nSUBTTL 85 , 500\nSVC CHG 67 10,260\nPBI 108 18 , 126\nTOTAL 113,886",
- "checksum": false,
- "runtime_s": 7.555079625002691,
+ "checksum": "fail",
+ "runtime_s": 7.555299208863289,
  "rectify_info": {
   "fallback": false,
   "quad": [

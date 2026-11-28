@@ -16,6 +16,6 @@
  "tip": null,
  "total": 111000.0,
  "raw_text": "Kupon 15 100,000\nADD CHICKEN BOX 909\nSubtotal 100,909\nPB1 (10%) 10,091\nTotal 111,000\nCash Rp.111,000",
- "checksum": true,
+ "checksum": "pass",
  "runtime_s": 7.172588291927241
 }

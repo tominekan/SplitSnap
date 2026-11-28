@@ -36,6 +36,6 @@
  "tip": null,
  "total": 125.99,
  "raw_text": "Trattoria Saporito\n328 WashingtonStreet\nHoboken, NJ 07030\n201-533-1801\n\nTABLE # 4\nCHECK# 27273\n\nDATE/TIME: 7/1/2018 5:53:48 PM\nSERVER: Gastone\nSTATION: 01\n\nItem Count: 4\n==================================\n1 STUFFED ARTICHOKE* $18.00\n  CCC222\n1 BK FETT AL PORCINI * $36.00\n1 COSTOLETTE/ALLA/PAP* $42.00\n1 BROCCOLI RABE W/ GA* $10.50\n1 ESPRESSO* $3.75\n1 DBLD ESPRESSO* $7.50\n==================================\nSubtotal $117.75\nTax $8.24\nGRAND TOTAL $125.99\n\nOpened: 7/1/2018 5:53:48 PM",
- "checksum": true,
+ "checksum": "pass",
  "runtime_s": 10.348847458022647
 }

@@ -16,8 +16,8 @@
  "tip": null,
  "total": null,
  "raw_text": "APPLE CINNAMON PASTRY 22,000\n2 ROYAL CHEESE TART 32 , 000\nTOTAL 52\n,888\nCARD 52",
- "checksum": null,
- "runtime_s": 6.294567957971594,
+ "checksum": "unchecked",
+ "runtime_s": 6.294620916174608,
  "rectify_info": {
   "fallback": false,
   "quad": [

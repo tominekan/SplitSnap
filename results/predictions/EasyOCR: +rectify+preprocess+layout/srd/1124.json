@@ -46,8 +46,8 @@
  "tip": null,
  "total": 983.64,
  "raw_text": "71noxctn\nEicFLQ\nFirefly AmerIcan Bistro\n5525 New Albany Road West\nNew Albany , OH 43054\nServer: Harry M 12/28/18 7854 PM\nCheck #140 Table 24\nMaIbec Trivento 88 . 00\nBlood Orange Marg 89,00\nCup-Ita) lan Wedding Soup 62.95\nSpaghett1 Marinara 817.95\nAdd One MeatbaI1\nAdd Two Meatba] 1\nFettuccine Alfredo 823.95\nAdd Steak\nSma 1 1 Wedge Salad (Dinner) 84.95\nCreme Brulee 84.00\nBal Ieys 87,00\nSubtotal 877,80\nTax 85.84\nTota] 983,64\nCome See Us AgaIn!",
- "checksum": false,
- "runtime_s": 5.958176918007666,
+ "checksum": "fail",
+ "runtime_s": 5.9583945418999065,
  "rectify_info": {
   "fallback": false,
   "quad": [

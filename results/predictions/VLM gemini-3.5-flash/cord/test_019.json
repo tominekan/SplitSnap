@@ -16,6 +16,6 @@
  "tip": null,
  "total": 176000.0,
  "raw_text": "4 AMBUSH DBL CHS 60000\n10 AMBUSH CHS BUR 100000\nNET SALES 160000\nTAX 16000\nAMOUNT DUE 176000",
- "checksum": true,
+ "checksum": "pass",
  "runtime_s": 7.900924292043783
 }

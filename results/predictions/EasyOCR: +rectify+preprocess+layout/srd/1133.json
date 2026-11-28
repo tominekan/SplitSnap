@@ -16,8 +16,8 @@
  "tip": null,
  "total": 146.57,
  "raw_text": "MOONSTAR RESTAURANT\n383 GELLERT BLVD_ DALY CITY CA 94015\n650-992-2888\nTab 424 IP 18:08 #2184\nQTY NAME U/p PRICE\n5 FRI-SUN DINNER $29.88 149,40\n29.88 SOXOFF BIRTHDAY ~0,50 -14.94\nSUBTOTAL: 134.46\nTax(98) ; 12.11\nTOTAL: 146.57\nTip Guide:\n158; 20 , 17= 166. 74\n185 : 24,20= 170,77\n20% : 26 . 89= 173,46",
- "checksum": true,
- "runtime_s": 3.9668691660044715,
+ "checksum": "pass",
+ "runtime_s": 3.9673941250366624,
  "rectify_info": {
   "fallback": false,
   "quad": [

@@ -1,6 +1,6 @@
 """The SplitSnap pipeline with switchable stages:
 
-    image -> [rectify] -> [preprocess] -> OCR (Tesseract) -> parse (regex | layout) -> checksum -> JSON
+    image -> [rectify] -> [preprocess] -> OCR (Tesseract | EasyOCR) -> parse (regex | layout) -> checksum -> JSON
 
     python src/pipeline.py --config B0     # run one configuration on CORD test + all SRD, save JSONs
 
@@ -46,30 +46,36 @@ def get_configs():
 
 
 def easyocr_configs(pre, psm):
-    """Optional task 8: the best configuration with Tesseract swapped for EasyOCR. Opt-in with
-    SPLITSNAP_EASYOCR=1 (and easyocr installed); run it with --workers 1, each worker loads its own model."""
+    """The best configuration with Tesseract swapped for EasyOCR (D20). Opt-in with SPLITSNAP_EASYOCR=1.
+    EasyOCR itself is only imported on an OCR cache miss; then run with --workers 1 (one model per worker).
+    The first EasyOCR row is iteration 5 (parser v2); the payment-line filter (iteration 7, D22) is on
+    everywhere else, so the row without it shows that step."""
     import os
     if os.environ.get("SPLITSNAP_EASYOCR") != "1":
         return {}
-    try:
-        import easyocr  # noqa: F401
-    except ImportError:
-        return {}
+    easy = dict(rectify="ours", psm=psm, parser="layout", engine="easyocr")
     return {
-        "EasyOCR: +rectify+preprocess+layout": dict(rectify="ours", pre=pre, psm=psm, parser="layout", engine="easyocr"),
-        "EasyOCR: +rectify+layout (no preprocess)": dict(rectify="ours", pre=None, psm=psm, parser="layout", engine="easyocr"),
+        "EasyOCR: +rectify+preprocess+layout": {**easy, "pre": pre},
+        "EasyOCR: +rectify+layout (no preprocess, no payment filter)": {**easy, "pre": None, "payment_filter": "none"},
+        "EasyOCR: +rectify+layout (no preprocess)": {**easy, "pre": None},
     }
 
 
 def checksum(r, rel_tol=0.005):
-    """Items sum to subtotal, and subtotal + tax (+ tip) = total, within 0.5% of total (D16).
-    Returns None when the fields needed are missing."""
-    if r["total"] is None or r["subtotal"] is None or not r["items"]:
-        return None
+    """Three-state checksum (D16, D23): 'pass', 'fail' or 'unchecked', within 0.5% of the total.
+    Identities: items = subtotal, and subtotal - discount + tax + tip = total. A missing subtotal is
+    derived from the items, so only the second identity is checked. With no total, or no subtotal and
+    no items, the receipt is 'unchecked': it needs review and never passes silently."""
+    if r["total"] is None:
+        return "unchecked"
+    items_sum = sum(i["price"] for i in r["items"]) if r["items"] else None
+    sub = r["subtotal"] if r["subtotal"] is not None else items_sum
+    if sub is None:
+        return "unchecked"
     tol = rel_tol * abs(r["total"])
-    items_ok = abs(sum(i["price"] for i in r["items"]) - r["subtotal"]) <= tol
-    total_ok = abs(r["subtotal"] + (r["tax"] or 0) + (r["tip"] or 0) - r["total"]) <= tol
-    return bool(items_ok and total_ok)
+    items_ok = items_sum is None or r["subtotal"] is None or abs(items_sum - r["subtotal"]) <= tol
+    total_ok = abs(sub - (r.get("discount") or 0) + (r.get("tax") or 0) + (r.get("tip") or 0) - r["total"]) <= tol
+    return "pass" if items_ok and total_ok else "fail"
 
 
 def _ocr_stage(rec, rectify, pre, psm, engine="tesseract"):
@@ -113,7 +119,8 @@ def _run_one(args):
     if cfg["parser"] == "regex":
         res = parse_regex(o["text"], rec["currency"])
     else:
-        res = parse_layout(o["words"], rec["currency"], raw_text=o["text"])
+        res = parse_layout(o["words"], rec["currency"], raw_text=o["text"],
+                           payment_filter=cfg.get("payment_filter", "both"))
     res["checksum"] = checksum(res)
     t_parse = time.perf_counter() - t0
     res["runtime_s"] = o["t_rectify"] + o["t_pre"] + o["t_ocr"] + t_parse

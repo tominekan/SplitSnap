@@ -1,0 +1,48 @@
+{
+ "items": [
+  {
+   "name": "G1 Karma Cab Sauv",
+   "qty": 1,
+   "price": 11.0
+  },
+  {
+   "name": "G1 Douglass Green SB",
+   "qty": 1,
+   "price": 27.95
+  },
+  {
+   "name": "PKLI Piri Piri Chicken",
+   "qty": 1,
+   "price": 23.75
+  }
+ ],
+ "subtotal": 74.7,
+ "tax": 6.0,
+ "tip": null,
+ "total": 83.5,
+ "raw_text": "1660 India Street\n12/17/2017\nServer : Jake 6;29 PM\nTable 24/1 20018\nGuests: 2\nG1 Karma Cab Sauv 12.00 11.00\nG1 Douglass Green SB_ 27.95\nPKLI Green Curry Sca] Iops\nPKLI Piri Piri Chicken 23.75\nSubtota] 74.70\nTax 6,00\nSurcharge 3.75% SC* 2.80\nTota] 83, 50\nBa Tance Due 83 50\n*3.75% SC In support\nof the increases to min Wage\nTo find out Why, Visit\nWWw . wnhosp . com/rttd",
+ "checksum": "fail",
+ "runtime_s": 2.7357756671553943,
+ "rectify_info": {
+  "fallback": false,
+  "quad": [
+   [
+    36.300018310546875,
+    0.0
+   ],
+   [
+    727.949951171875,
+    0.0
+   ],
+   [
+    749.0,
+    999.0
+   ],
+   [
+    20.4000244140625,
+    999.0
+   ]
+  ],
+  "method": "paper"
+ }
+}

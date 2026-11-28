@@ -56,9 +56,9 @@ Plots: `notebooks/results.ipynb` (also saved to `figures/results/`).
 - [x] Label the 30 validation receipts first
 - [x] Label all 168 test receipts (198 total)
 - [x] Re-score the classic pipeline and the VLM on the new labels
-- [ ] Add SRD item F1 and field accuracy to `src/evaluate.py` using the labels (one results table instead of two)
+- [x] Add SRD item F1 and field accuracy to `src/evaluate.py` using the labels (one results table instead of two)
 - [ ] Blind relabel ~20 receipts and report self-agreement
-- [ ] Recheck the 7 labels whose sums don't add up (1079, 1108, 1144, 1156, 1171, 1192): printed that way, or a typo?
+- [ ] Recheck the 6 labels whose sums don't add up (1079, 1108, 1144, 1156, 1171, 1192): printed that way, or a typo?
 
 ### Findings from the hand labels (Nov 27)
 - [ ] OCR engine: EasyOCR is best on CORD but much worse than Tesseract on SRD items (F1 0.44 vs 0.61). Decide per dataset, or find out why (it misses more prices and garbles more names)

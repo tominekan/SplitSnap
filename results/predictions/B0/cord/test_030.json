@@ -5,8 +5,8 @@
  "tip": null,
  "total": null,
  "raw_text": "Cash 50, O00\nChange ‘ 18, 500",
- "checksum": null,
- "runtime_s": 0.3418362919737774,
+ "checksum": "unchecked",
+ "runtime_s": 0.34183975006453693,
  "rectify_info": {
   "fallback": null,
   "quad": null

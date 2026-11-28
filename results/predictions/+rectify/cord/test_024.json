@@ -5,8 +5,8 @@
  "tip": null,
  "total": null,
  "raw_text": "Rp.06.000 x1 Rp56 . 000\nS003-Chakorete Cookies\nRp.62.000 xt Rp. 62 000\n6002-Flastic Bag Medium",
- "checksum": null,
- "runtime_s": 0.37530700012848683,
+ "checksum": "unchecked",
+ "runtime_s": 0.37530891597270966,
  "rectify_info": {
   "fallback": false,
   "quad": [

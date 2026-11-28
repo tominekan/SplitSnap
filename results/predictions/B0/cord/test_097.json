@@ -21,8 +21,8 @@
  "tip": null,
  "total": 55000.0,
  "raw_text": "2 #20.000\nBUBUR GO 40.000\nPUYUH GO 6.000\n3 93.000\nSATECATIZGO 9.000\n6 .OOxITEMS\nTOTAL 55.000\n55.000\nWalia)",
- "checksum": null,
- "runtime_s": 0.2908617091134147,
+ "checksum": "pass",
+ "runtime_s": 0.29093745816498995,
  "rectify_info": {
   "fallback": null,
   "quad": null

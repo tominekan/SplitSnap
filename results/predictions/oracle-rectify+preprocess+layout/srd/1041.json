@@ -21,8 +21,8 @@
  "tip": null,
  "total": 17.0,
  "raw_text": "lac Source\nF Be Acain Ure\nPath §7ORle\ntw OF) .2ieae ¢ le Of “255\nNOTE\n1 Pewee >.80 4.00\n1 C&a-Caa 5.00 205.60\na2 QS ORANGE 5@ 5.40\nTOTAL EURO *17 .00\nH.T TVA 10% os, 4s\nCONT TVA 10% 01.55\nTOTAL TTC 10% 017.00\nTen. 01,48.26.44.8)\nMERC] DE VOTRE VISITE",
- "checksum": null,
- "runtime_s": 1.5086366669856943,
+ "checksum": "fail",
+ "runtime_s": 1.5088080409914255,
  "rectify_info": {
   "fallback": false,
   "quad": [

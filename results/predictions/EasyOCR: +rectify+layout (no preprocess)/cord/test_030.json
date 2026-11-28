@@ -21,8 +21,8 @@
  "tip": null,
  "total": null,
  "raw_text": "Kupon 3 28,636\nSubtotal 28,636\nPBi (107) 2,864\nDine In Tatal 31,= 500\nCash 50,000\nChange 18, 500",
- "checksum": null,
- "runtime_s": 3.1405137080146233,
+ "checksum": "unchecked",
+ "runtime_s": 3.140522125075222,
  "rectify_info": {
   "fallback": false,
   "quad": [

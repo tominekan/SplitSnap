@@ -5,8 +5,8 @@
  "tip": null,
  "total": null,
  "raw_text": "36000\nSub Total\nDiscount (0 %)\nTunai\nKembalian",
- "checksum": null,
- "runtime_s": 0.2653790831986953,
+ "checksum": "unchecked",
+ "runtime_s": 0.2654794172849506,
  "rectify_info": {
   "fallback": null,
   "quad": null

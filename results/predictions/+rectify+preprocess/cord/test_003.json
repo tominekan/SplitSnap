@@ -11,8 +11,8 @@
  "tip": null,
  "total": 11000.0,
  "raw_text": "Bt\n1K @11000\nDONAT GULA 11,000\n1.00xITENs\nSUBTOTAL 11,000\nTOTAL 11,000\n11,000",
- "checksum": true,
- "runtime_s": 1.868521958029305,
+ "checksum": "pass",
+ "runtime_s": 1.8686856250278652,
  "rectify_info": {
   "fallback": false,
   "quad": [

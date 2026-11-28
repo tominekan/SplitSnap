@@ -5,8 +5,8 @@
  "tip": null,
  "total": null,
  "raw_text": "COLD OCHA\nBCA FROMO\n-ABURA UDON SPICY\n!-KAKE UDON\nSKEWERED SHUMAI\nSKEWERED TOFU ROLL\nE UDON (KIDS)\nPt tet et et",
- "checksum": null,
- "runtime_s": 0.490486166995197,
+ "checksum": "unchecked",
+ "runtime_s": 0.4904970000497997,
  "rectify_info": {
   "fallback": null,
   "quad": null

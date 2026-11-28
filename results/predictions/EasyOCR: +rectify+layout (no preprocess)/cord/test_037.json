@@ -5,8 +5,8 @@
  "tip": null,
  "total": 20000.0,
  "raw_text": "Popcorn Salt (S) 20 . 0O0\nTOTAL 20,000\nCASH 50 , 000\nCHANGED\n30 . 000",
- "checksum": null,
- "runtime_s": 1.909244917012984,
+ "checksum": "unchecked",
+ "runtime_s": 1.909424416924594,
  "rectify_info": {
   "fallback": false,
   "quad": [

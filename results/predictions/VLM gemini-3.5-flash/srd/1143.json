@@ -41,6 +41,6 @@
  "tip": null,
  "total": 84.78,
  "raw_text": "Arthurs\\n237 Washington\\nHoboken, NJ 07030\\n(201) 656-5009\\n\\n1058 Alexandr\\n---------------------------------------\\nChk 1844       TAB/62       Gst 3\\n         Oct01'17 01:44PM\\n---------------------------------------\\nBar\\n1 Arthur's Burger *ChsBleu    13.95\\n1 \"Our\" Burger **Avocado      15.95\\n1 Loaded Nachos               12.95\\n1 Pint Boston Lager            6.00\\n2 Pint Yeungling              12.00\\n1 Kona Longboard               6.00\\n1 Quesadilla                  13.95\\n\\nfood                          56.80\\nliquor                        24.00\\nTax                            3.98\\n02:29PM Total Due            84.78\\n\\n20% added to parties 8 or more\\nThank You for Dining with Us!\\n=======================================\\nPrivate Rooms\\nAvailable for\\nYour Next Party!",
- "checksum": null,
+ "checksum": "pass",
  "runtime_s": 10.110161499935202
 }

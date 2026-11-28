@@ -16,8 +16,8 @@
  "tip": null,
  "total": 25000.0,
  "raw_text": "IX S-HazeInut KOI Cafe @25,000 25 ,000\n258\nLess Ice\nPBI 2,272\nSubtotal 22,728\nTota] 25,000\nCash: 100,000\nCHANGE: 75,000",
- "checksum": false,
- "runtime_s": 3.4109457090235082,
+ "checksum": "fail",
+ "runtime_s": 3.411078749995795,
  "rectify_info": {
   "fallback": false,
   "quad": [

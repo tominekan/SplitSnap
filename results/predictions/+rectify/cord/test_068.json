@@ -5,8 +5,8 @@
  "tip": null,
  "total": null,
  "raw_text": "m2 0.0009\n£0, 00¢\nate oO\n34000\n30.009\n1ceo TT\nTOTAL\ncASH\nCHANGE",
- "checksum": null,
- "runtime_s": 0.32478995820747514,
+ "checksum": "unchecked",
+ "runtime_s": 0.3247945422772318,
  "rectify_info": {
   "fallback": false,
   "quad": [

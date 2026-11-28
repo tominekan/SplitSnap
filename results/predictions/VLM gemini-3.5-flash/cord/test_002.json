@@ -16,6 +16,6 @@
  "tip": null,
  "total": 28000.0,
  "raw_text": "1 JASMINE MT ( L ) 24,000\nCOCONUT JELLY ( L ) 4,000\nSUB TOTAL 28,000\nTOTAL SALES 28,000\nTOTAL ITEMS 1\nCASH 100,000\nCHANGE 72,000\nQueue No: 102",
- "checksum": true,
+ "checksum": "pass",
  "runtime_s": 8.75092866702471
 }

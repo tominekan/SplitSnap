@@ -5,8 +5,8 @@
  "tip": null,
  "total": 12.03,
  "raw_text": "a ae a\nime Pie, Car\n4s\na8\nSoft Orne 27\nfash icy\nsbtotal Na\nte O78\nTotal Paid 12.03",
- "checksum": null,
- "runtime_s": 0.2956580409027083,
+ "checksum": "unchecked",
+ "runtime_s": 0.2956583749037236,
  "rectify_info": {
   "fallback": false,
   "quad": [

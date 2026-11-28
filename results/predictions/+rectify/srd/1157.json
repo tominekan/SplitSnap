@@ -11,8 +11,8 @@
  "tip": null,
  "total": 9.7,
  "raw_text": "COLLEGE OF SOUTHERN NEVADA\nRUSSELL’S RESTAURANT\n108 SeRy 7\nTb) 55/1 chk 44g9 Sst\nOcto8'14 12:10PH\n1 LATTE 175\n#NO FLAVOR\n1 SALMON 7.95\n2:44PM Amount Due 9.70\nNOLLEGE OF SOUTHERN NEVavA\nWHERE HOSPITALITY EDUCATION\nTAKES LIFE\nPLEASE Pay casHieR\n‘Thank You",
- "checksum": null,
- "runtime_s": 0.37475358402389247,
+ "checksum": "fail",
+ "runtime_s": 0.3747618761844933,
  "rectify_info": {
   "fallback": false,
   "quad": [

@@ -51,6 +51,6 @@
  "tip": 42135.0,
  "total": 664329.0,
  "raw_text": "1 XLB Org Pork 10x 78,000\n1 Sicito Babi 65,000\n1 Hotplate Tahu 58,000\n1 DF Fish Fillet Garlic 108,000\n1 LM Pork Belly 88,000\n1 Siew Mai 38,800\n5 Kwan Yin Cup 50,000\n1 Herbal Jelly 38,000\n1 Onde-Onde 38,000\nITEMS :13 561,800\nService charge 42,135\nPB1 60,394\nTotal......... 664,329",
- "checksum": true,
+ "checksum": "pass",
  "runtime_s": 10.831687458907254
 }

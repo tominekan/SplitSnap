@@ -51,8 +51,8 @@
  "tip": null,
  "total": 56.5,
  "raw_text": "big Jo's\n1955 BROADWAY Jan 25. 2018\nSANTA MONICA, CA 90404 11*47 AM\n(310) 828-3191\nwwwbiglosburgers.com\nTlcket: Shlrley Cash\nReceipt Olxi\nPICKUP\nHB S4.00\nRegular Prlce\nFrench Fries x2 S5.00\n(52.50 each)\nTurkey Burger S8.85\nCombo\nHb S8.35\nCombo, Grilled Onion (50.75)\nCB x2 S15.70\n(57.85 each)\nCombo\nCB S5.00\nRegular Price, Grilled Onion ($0.75)\nChlll Frles 54.35\nSubtotal 551,25\nSales Tax S5.25\nTotal S56.50\nCash S60.00\nChange S3.50",
- "checksum": false,
- "runtime_s": 5.480145750014344,
+ "checksum": "fail",
+ "runtime_s": 5.480466834065737,
  "rectify_info": {
   "fallback": false,
   "quad": [

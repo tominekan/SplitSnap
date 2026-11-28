@@ -61,6 +61,6 @@
  "tip": null,
  "total": 313.49,
  "raw_text": "Gordon Ramsay Steak\nParis Las Vegas\n10/21/2014 19:41\n================================\nGordon Ramsay Steak\nCheck: 2042367 Table: T-35\nServer: Lomberto Guests: 2\nTerminal: 42\n================================\nRegular\n1 Pimm's Cup 14.00\n2 The Drifter 28.00\n @ 14.00\n1 Kobe Beef Slider 18.00\n1 New York 63.00\n1 Amer Kobe Filet 79.00\n1 Lobster Tail 38.00\n1 Potato Puree 12.00\n1 Grlld Asparagus 13.00\n1 Peppercorn 6.00\n1 Pepsi 6.00\n1 Choc Pot De Crem 13.00\nSubtotal 290.00\nTax 23.49\nTotal 313.49",
- "checksum": true,
+ "checksum": "pass",
  "runtime_s": 9.800272791995667
 }

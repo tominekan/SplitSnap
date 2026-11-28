@@ -16,8 +16,8 @@
  "tip": null,
  "total": null,
  "raw_text": "| 1X S-Bubble Wilk Tea 620,000 20,000\n100%\n1X S-Caramel Hilk Tea €20,000 20,000\n40 ,000\nCash: 40,000",
- "checksum": null,
- "runtime_s": 0.37336620789938024,
+ "checksum": "unchecked",
+ "runtime_s": 0.3734280418138951,
  "rectify_info": {
   "fallback": null,
   "quad": null

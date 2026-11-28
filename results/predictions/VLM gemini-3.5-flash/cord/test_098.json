@@ -21,6 +21,6 @@
  "tip": 12900.0,
  "total": 250690.0,
  "raw_text": "1 BLACK PEPPER MEATBALL PAS 79,000 1 TRUFFLE CREAM 77,000 1 EARL GREY MILK TEA 59,000 SUBTTL 215,000 Service Charge 6% 12,900 TAX 10% 22,790 TOTAL 250,690",
- "checksum": true,
+ "checksum": "pass",
  "runtime_s": 7.115592957939953
 }

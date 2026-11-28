@@ -4,16 +4,6 @@
    "name": "PBI",
    "qty": 1,
    "price": 25585.0
-  },
-  {
-   "name": "Eaypon",
-   "qty": 1,
-   "price": 288888.0
-  },
-  {
-   "name": "Chalige",
-   "qty": 1,
-   "price": 18565.0
   }
  ],
  "subtotal": null,
@@ -21,8 +11,8 @@
  "tip": 17850.0,
  "total": 281435.0,
  "raw_text": "1 RedVelvel Cheese Slc\n1 Chicken Baked Rice\nEushrooghiou Soup 1\nChamumile\n1 Iced Tea\nSWBTOTAL 238, Q00\nService 17, 850\nPBI 25,585\nTotaL 281,435\nEaypon 288,888\nChalige 18,565",
- "checksum": null,
- "runtime_s": 4.961049624995212,
+ "checksum": "fail",
+ "runtime_s": 4.961161667059059,
  "rectify_info": {
   "fallback": false,
   "quad": [

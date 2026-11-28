@@ -4,11 +4,6 @@
    "name": "Guac",
    "qty": 1,
    "price": 48.0
-  },
-  {
-   "name": "Delive y Charge",
-   "qty": 1,
-   "price": 5.0
   }
  ],
  "subtotal": null,
@@ -16,8 +11,8 @@
  "tip": null,
  "total": 64.0,
  "raw_text": "CHICO NEXICAN RESTARAHT\n7059680\n1050 Hore De\"\nTbi 1014/1 Chk 1958 Gst\nHoviz' 16 05:41PM\nHome DJelivry\nGuac 48.00\nGrande Chicken 64.00\nBuritto\nDelive y Charge 5.00\nAmount Due 117 00\n###Thank You For Comingttt\nHore Delivery No:600561112",
- "checksum": null,
- "runtime_s": 0.4549077919946285,
+ "checksum": "fail",
+ "runtime_s": 0.4553122081415495,
  "rectify_info": {
   "fallback": false,
   "quad": [

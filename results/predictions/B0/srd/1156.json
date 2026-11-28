@@ -5,8 +5,8 @@
  "tip": null,
  "total": null,
  "raw_text": "<p\nTKEA Fo0D\nTKEA MILTON KEYNES 185\nVAT: GB 527773320\nAddress4\nQty Name\nMeatballs 10\nFish & Chips Adult\nPetit Pain - White\nWine rose\nWine red",
- "checksum": null,
- "runtime_s": 0.2578508759347642,
+ "checksum": "unchecked",
+ "runtime_s": 0.2578513757325709,
  "rectify_info": {
   "fallback": null,
   "quad": null

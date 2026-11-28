@@ -5,8 +5,8 @@
  "tip": null,
  "total": null,
  "raw_text": "{ Ptgs Ee\n1 Choco Me\nSUBTOTAL\nDUE",
- "checksum": null,
- "runtime_s": 0.2625192498121578,
+ "checksum": "unchecked",
+ "runtime_s": 0.26251937495544553,
  "rectify_info": {
   "fallback": null,
   "quad": null

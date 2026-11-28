@@ -5,8 +5,8 @@
  "tip": null,
  "total": null,
  "raw_text": "te\ncad\ni SpePrice Cauburry\nFOLs\nee es |\nOULU UCdLs\nnes",
- "checksum": null,
- "runtime_s": 0.5181001240766818,
+ "checksum": "unchecked",
+ "runtime_s": 0.5181009580846876,
  "rectify_info": {
   "fallback": true,
   "quad": null,

@@ -21,6 +21,6 @@
  "tip": 6.12,
  "total": 38.86,
  "raw_text": "Araxi Burger Aventura\n17861 BISCAYNE BLVD\nAventura, FL 33160\n\nServer: Valerie P\n03/17/19 5:39 PM\nCheck #33\nTable 12\n\n2 Vanilla Bean $12.00\nClassic Burger 4oz $8.00\nRoute 66 Burger 8oz $14.00\n\n10% (10.00%) - $3.40\n\nSubtotal $30.60\nService Charge (18.00%) $6.12\nTax $2.14\nTotal $38.86\n\nPowered by Toast",
- "checksum": false,
+ "checksum": "fail",
  "runtime_s": 10.857151667005382
 }

@@ -5,8 +5,8 @@
  "tip": null,
  "total": null,
  "raw_text": "ZU\nee\nSoe Tax\n——EE\nTota",
- "checksum": null,
- "runtime_s": 0.2239895411444195,
+ "checksum": "unchecked",
+ "runtime_s": 0.2239782081451267,
  "rectify_info": {
   "fallback": false,
   "quad": [

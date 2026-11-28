@@ -26,6 +26,6 @@
  "tip": null,
  "total": 110000.0,
  "raw_text": "BASO TAHU *46000\nNASI PUTIH *6000\nBASO TAHU *46000\n2x 6000\nNASI PUTIH *12000\nITEMS 5Q-\nCASH\n*110000",
- "checksum": null,
+ "checksum": "pass",
  "runtime_s": 15.258342750021257
 }

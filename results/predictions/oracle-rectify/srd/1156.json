@@ -5,8 +5,8 @@
  "tip": null,
  "total": null,
  "raw_text": "Cmca)\nIKEA F000.\nTKEA MILTON KEYNES 185\nVAT: GB 527773320\n‘Address4\nMeatballs 10\nFish & Chips Adult 4\nPetit Pain - White 0\nWine rose: 2\nWine red 2",
- "checksum": null,
- "runtime_s": 0.3091761249988849,
+ "checksum": "unchecked",
+ "runtime_s": 0.3091778748203069,
  "rectify_info": {
   "fallback": false,
   "quad": [

@@ -5,8 +5,8 @@
  "tip": null,
  "total": null,
  "raw_text": "suede\nKopi Susu Kampung. x1\nIce\nKopi Susu Kampung Less Ice\nKopi Susu Kampung. x2\nIce\nCash\nChange",
- "checksum": null,
- "runtime_s": 0.5654153341133679,
+ "checksum": "unchecked",
+ "runtime_s": 0.5654166252352297,
  "rectify_info": {
   "fallback": true,
   "quad": null,

@@ -11,8 +11,8 @@
  "tip": null,
  "total": 13660.0,
  "raw_text": "{\n{ fubur Palas: + Telur\n.698 13.686\n* Subtotal 13.668\nt fajak -\n:otal 13,660\nme a a a solstenchaeieneantnnecedanten RMD",
- "checksum": true,
- "runtime_s": 3.235802499897545,
+ "checksum": "pass",
+ "runtime_s": 3.2358229579403996,
  "rectify_info": {
   "fallback": false,
   "quad": [

@@ -26,6 +26,6 @@
  "tip": null,
  "total": 9.5,
  "raw_text": "WINGS & THINGS\n1717 DUTCH BRDY ELMONT, NY 11003\nTHANKS CALL AGAIN 516-341-7075\n\n#168 OUT\n1 MAC&CHZ - SMALL 1.19\n1 COLL GRN - SMALL 1.19\n1 CORN BREAD .62\n1 5 WINGS 5.75\nSPCY FRY\n--------------------------------\nTXTL .75\nTOTL 9.50\nCASH 9.50\nCHNG .00\nTHANK YOU COME AGAIN\nPM #1\n0168 20:14 #04 MAR.19'17 REG0001",
- "checksum": null,
+ "checksum": "fail",
  "runtime_s": 12.93911100004334
 }

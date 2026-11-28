@@ -16,8 +16,8 @@
  "tip": null,
  "total": 40000.0,
  "raw_text": "J6\nTHAI ICED TEA 20 .000\n@20 . 000\nTHAI ICED TEA\n@20 . 000 20,000\nSUB-TOTAL 40 , 000\nGRAHDTOTAL 40,000\nCASH 100 , 000\nCHANGED 60 , 000",
- "checksum": true,
- "runtime_s": 3.885415542026749,
+ "checksum": "pass",
+ "runtime_s": 3.8855203750135843,
  "rectify_info": {
   "fallback": false,
   "quad": [

@@ -24,11 +24,6 @@
    "name": "Sublolal",
    "qty": 1,
    "price": 91000.0
-  },
-  {
-   "name": "Doblt",
-   "qty": 1,
-   "price": 91000.0
   }
  ],
  "subtotal": null,
@@ -36,8 +31,8 @@
  "tip": null,
  "total": 91000.0,
  "raw_text": "4\ndoblin& Maco 25,000\nMozArella Hot 38,000\nDog\nChll Pappor 14,000\nCroquelte\nClledao 14,000\nCroqiette\nPlnallk Amook\nPlaatik Putih\nTako Away\nSublolal 91,000\nDlacouni\nTOTAL Rp. 91,000\nDoblt 91,000\nXXXXXXXXX",
- "checksum": null,
- "runtime_s": 0.9554200420243433,
+ "checksum": "fail",
+ "runtime_s": 0.9554605001030723,
  "rectify_info": {
   "fallback": false,
   "quad": [

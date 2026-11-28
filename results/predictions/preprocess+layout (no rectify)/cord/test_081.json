@@ -16,8 +16,8 @@
  "tip": null,
  "total": 0.0,
  "raw_text": "4002-Kyoto Choco Kochi\n14.000 ue 78.000\n1001-Choro Bun\nfe.000 ul 22.000\né001-Plastic Bag Small\nif] “i 0\nTotal Ite: 4\nTotal. 00.000\n_ eee\n\\",
- "checksum": null,
- "runtime_s": 20.868264626013115,
+ "checksum": "fail",
+ "runtime_s": 20.868316501146182,
  "rectify_info": {
   "fallback": null,
   "quad": null

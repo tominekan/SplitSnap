@@ -5,8 +5,8 @@
  "tip": null,
  "total": 25000.0,
  "raw_text": "1 Viet Milk Coffee\n+Ice\n+H\nSubtotal 25.000\nTotal 25.000\nCASH\nKesbal ian & 0",
- "checksum": null,
- "runtime_s": 1.8600031671012403,
+ "checksum": "pass",
+ "runtime_s": 1.8600070839747787,
  "rectify_info": {
   "fallback": false,
   "quad": [

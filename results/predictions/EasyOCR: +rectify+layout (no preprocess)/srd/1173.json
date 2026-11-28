@@ -24,40 +24,15 @@
    "name": "Chihuahua Cheese",
    "qty": 1,
    "price": 81.25
-  },
-  {
-   "name": "IL Sales",
-   "qty": 1,
-   "price": 1.52
-  },
-  {
-   "name": "Restaurant",
-   "qty": 1,
-   "price": 50.04
-  },
-  {
-   "name": "Food",
-   "qty": 1,
-   "price": 12.4
-  },
-  {
-   "name": "Beverage",
-   "qty": 1,
-   "price": 2.45
-  },
-  {
-   "name": "EMVUS",
-   "qty": 1,
-   "price": 516.56
   }
  ],
  "subtotal": null,
  "tax": 0.15,
  "tip": null,
- "total": 814.85,
+ "total": 14.85,
  "raw_text": "600 E Grarid Ave\nLalo s Kexican at Navy Pier\nTable 0# Serv 1 Claudia\n8/24/2017 Trans 5:29 64142 PM Cust:\nQuan Descrpt Cost\nBottled Hater 82,45\nAdd Pollo Taco 84,95\nAdd Carnitas Taco 54,95\nSour Cream S1,25\nChihuahua Cheese 81,25\nNet Total: 814.85\nIL Sales S1,52\nMPEA Tax $0.15\nRestaurant 50,04\nTOTA: 516.56\nFood: $12.40\nBeverage; $2.45\nEMVUS 516.56\nA Robinson Hi] L Companv\nIt'$ Tlie ExpehHierce That Counts!\nTel| us dbout your visitl\nw, robirsonhi | Jusa , coHguest-survey",
- "checksum": null,
- "runtime_s": 1.1757375839806627,
+ "checksum": "fail",
+ "runtime_s": 1.1762053339043632,
  "rectify_info": {
   "fallback": false,
   "quad": [

@@ -16,8 +16,8 @@
  "tip": null,
  "total": null,
  "raw_text": "=\nTRAD kY TOAST CARTE 28 . 182\nITEHS 1.00\nSUBTTL 28 . 182\nPB- 1 103 2.818\nTOTal 31 0o0\nCASH 31 -000",
- "checksum": null,
- "runtime_s": 9.665561207992141,
+ "checksum": "unchecked",
+ "runtime_s": 9.666007750944118,
  "rectify_info": {
   "fallback": false,
   "quad": [

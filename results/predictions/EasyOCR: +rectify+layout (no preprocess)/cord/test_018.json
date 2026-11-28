@@ -11,8 +11,8 @@
  "tip": null,
  "total": null,
  "raw_text": "Propolis Cair 156000\n158000\nSub Tolal 156000\nTunai 156000\nKembalian Rp",
- "checksum": null,
- "runtime_s": 1.149789500006591,
+ "checksum": "unchecked",
+ "runtime_s": 1.1497691670811037,
  "rectify_info": {
   "fallback": false,
   "quad": [

@@ -5,8 +5,8 @@
  "tip": null,
  "total": 12.08,
  "raw_text": "ae\nahi soso\n\"fos orree 8B\nsuntotal M24\nTax 073\nime Pie, Car Total Paid 12.08\nstate Tax\n5",
- "checksum": null,
- "runtime_s": 0.23092199920347412,
+ "checksum": "unchecked",
+ "runtime_s": 0.23092641634866595,
  "rectify_info": {
   "fallback": null,
   "quad": null

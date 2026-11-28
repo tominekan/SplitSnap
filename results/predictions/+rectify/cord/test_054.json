@@ -11,8 +11,8 @@
  "tip": null,
  "total": 10000.0,
  "raw_text": "KACANG HERAH 10,000\nSUBTOTAL 10,000\nTOTAL 10,000",
- "checksum": true,
- "runtime_s": 0.433952958876489,
+ "checksum": "pass",
+ "runtime_s": 0.433957208879292,
  "rectify_info": {
   "fallback": false,
   "quad": [

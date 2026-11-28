@@ -5,8 +5,8 @@
  "tip": null,
  "total": null,
  "raw_text": "600 E Grand Ave\nLalo's Mexican at Navy Pier\nTable OT\nTrans #: Serv: Claudia\n8/24/2017 # Cust’\niter\nPollo Taco\nCarnitas Taco",
- "checksum": null,
- "runtime_s": 0.31550104101052057,
+ "checksum": "unchecked",
+ "runtime_s": 0.31550216721370816,
  "rectify_info": {
   "fallback": false,
   "quad": [

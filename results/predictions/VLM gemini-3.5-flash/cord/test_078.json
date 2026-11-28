@@ -16,6 +16,6 @@
  "tip": null,
  "total": 30000.0,
  "raw_text": "1 Lemon Tea (L) 25.000\n1 Extra Jelly Lychee 5.000\nTOTAL 30.000\nCASH 30.000\nCHANGED 0",
- "checksum": null,
+ "checksum": "pass",
  "runtime_s": 6.945886500063352
 }

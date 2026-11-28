@@ -11,8 +11,8 @@
  "tip": null,
  "total": null,
  "raw_text": "13° NET SD\nWONUT JELLY CL 4,000\nSUB [UT\nTOTAL SASS\nTOTAL TEMS\nCASH\nCHANGE &",
- "checksum": null,
- "runtime_s": 0.5463756240728799,
+ "checksum": "unchecked",
+ "runtime_s": 0.5466617911588401,
  "rectify_info": {
   "fallback": false,
   "quad": [

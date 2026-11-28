@@ -16,8 +16,8 @@
  "tip": null,
  "total": 7.55,
  "raw_text": "LANDFALL RESTAURANT\nAPRIL To DECEMBER\n0084 Table 31 #Party 3\nDWYER M SvrCk: 13 11;47a 06/10/17\nSeparate checks: 6-0f-6\nCUP CHOWDER 6 ,00\nSub Tota]; 6,00\nTax 0,40\nGRAT 18 1.15\n06/10 1;39pTOTAL: 7 55\nLUNCH & DINNER\nWE TAKE RESERVATIONS\nEST 1946\n508-548-1758",
- "checksum": false,
- "runtime_s": 2.292009083001176,
+ "checksum": "fail",
+ "runtime_s": 2.2920638739597052,
  "rectify_info": {
   "fallback": false,
   "quad": [

@@ -36,6 +36,6 @@
  "tip": 3.0,
  "total": 44.31,
  "raw_text": "OAHU, HAWAII\nLongboards\n92-161 Waipahe Place\nKapolei, HI 96707\n(808) 679-4700\nServer: Elijah J\nCheck: 24016\nTable: 44/0\n01/11/2019\n12:46 PM\nDine In\nItem Price\nGreen Salad 8.00\nRanch\nWagyu Cheeseburger 19.00\nMedium Well\nGarlic Fries 2.00\nADD RAW ONIONS& BACON PLZ\nDrink of the Day 9.75\nTea 4.00\nSubtotal $42.75\nOhana Discount Breakfast -3.30\nHI HNLKO 4.712% GET 1.86\nTotal $41.31\nGratuity 3.00\nTotal 44.31",
- "checksum": false,
+ "checksum": "fail",
  "runtime_s": 27.543711417005397
 }

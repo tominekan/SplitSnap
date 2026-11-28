@@ -11,8 +11,8 @@
  "tip": null,
  "total": 25.47,
  "raw_text": "Shake Shack\n1450 $ Dlzle #erur)\nHost: Ne Ison M\n12 7f*\nShackBurger 79\nSmoke Shack 2 8\ncheese fries 8\nREG Soda (2 @2.75) 55\n(2)REG Rootbeer\nREG Iced Tea Le\nSubtotal 0,5\nTax 1,39\nTo Stay Total 25.47\nVisa #XXXXXXXXXXXX9197 25.4\nAuth:130960\nWe Tweet\nYou Tueet _\nWle All Tweet\n@ShakeShack\nCheck Closed F",
- "checksum": null,
- "runtime_s": 10.48023279197514,
+ "checksum": "fail",
+ "runtime_s": 10.480214916839032,
  "rectify_info": {
   "fallback": false,
   "quad": [

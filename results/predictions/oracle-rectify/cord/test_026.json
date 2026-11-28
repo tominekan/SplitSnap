@@ -5,8 +5,8 @@
  "tip": null,
  "total": null,
  "raw_text": "thats | Ate\nrieney oe eevee\n—~ oe 7",
- "checksum": null,
- "runtime_s": 0.3944935421459377,
+ "checksum": "unchecked",
+ "runtime_s": 0.3944969172589481,
  "rectify_info": {
   "fallback": false,
   "quad": [

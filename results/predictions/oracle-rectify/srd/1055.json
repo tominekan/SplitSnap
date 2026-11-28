@@ -5,8 +5,8 @@
  "tip": null,
  "total": null,
  "raw_text": "WINGS & THINGS\n519 FULTON AVE. HEMPSTEAD NY\nTHANKS CALL AGAIN 516-483-0936\nIN",
- "checksum": null,
- "runtime_s": 0.36978395788628404,
+ "checksum": "unchecked",
+ "runtime_s": 0.36978508275933564,
  "rectify_info": {
   "fallback": false,
   "quad": [

@@ -46,8 +46,8 @@
  "tip": null,
  "total": 838.75,
  "raw_text": "kickin KAJUN KAPOLEI\nKa Makana Ali\"j\n91-5431 Kapolei Parkway Suite 426\nKapolei HI 96707\n(808) 628-4771\nServer ; Chenay B\nTable; Table 2\nDate: 7/18/19, 5.47 PM\nMargarita 86 , 00\nAdd Tequi la +84.00\nStrawberry Daiquiri 56 . 00\nAdd Vodca +84.00\nSnow Combo 854.00\nKickin Sauce +80,00\nMi ld +80.00\nSubtotal 874.00\nTotal Tax; 83.49\n877.49\nTota |\n838. 75\nReceipt Total:\nSuggested Gratuity Total\nLip",
- "checksum": false,
- "runtime_s": 1.5616350839991355,
+ "checksum": "fail",
+ "runtime_s": 1.5618953329249052,
  "rectify_info": {
   "fallback": false,
   "quad": [

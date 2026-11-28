@@ -5,8 +5,8 @@
  "tip": null,
  "total": null,
  "raw_text": "(9 Wonge B89\n46661 stanford Ranch Ra.\nRocklin, CA 95677\n916-632-8828\nsmongo-042441\nJan 28, 2018 5:48:07 PH\nManager\nPrice Value",
- "checksum": null,
- "runtime_s": 0.2725743329397119,
+ "checksum": "unchecked",
+ "runtime_s": 0.2725761670153588,
  "rectify_info": {
   "fallback": false,
   "quad": [

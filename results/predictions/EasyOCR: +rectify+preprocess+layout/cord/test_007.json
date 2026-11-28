@@ -11,8 +11,8 @@
  "tip": null,
  "total": null,
  "raw_text": "kupori 15 [W0, (CQ\nAD CHICKEN ED 908\njubtotal 100, ?69\nPD] '01, 10,091\nTotal 11J,00\nCash Rp.II, Oit",
- "checksum": null,
- "runtime_s": 5.274791000003461,
+ "checksum": "unchecked",
+ "runtime_s": 5.274912332854001,
  "rectify_info": {
   "fallback": false,
   "quad": [

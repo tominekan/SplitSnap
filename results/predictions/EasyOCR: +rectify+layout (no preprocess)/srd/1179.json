@@ -46,8 +46,8 @@
  "tip": null,
  "total": 54.2,
  "raw_text": "FourthStreetMill\n2124 BONITA AVENUE\nLA VERNE, CA 91750\n(909) 596-1564\nDine In\nServer: Chris D Sep 29,2018\nReceipt; 4J33 5.38 PM\nTable: P5\nItem(s)\nLamb Burger $13.00\nNO Goat Cheese\nNO Bread\nMedium\nSauce On Side\nKids Grilled Cheese S5.00\nKids Fries 53.00\nSweet Potato Fries s8.00\nKids Cheeseburger S7.00\nNO Ketchup\nNo bun\nSub sourdough\nBeef Burger S10.00\nMedium Rare\nSides $3.50\nBacon (2) Slices\nSubtotal S49.50\nSales Tax (Incl. 9.5%) 54.70\nTotal S54.20",
- "checksum": false,
- "runtime_s": 2.1903531669959193,
+ "checksum": "fail",
+ "runtime_s": 2.190261084077065,
  "rectify_info": {
   "fallback": false,
   "quad": [

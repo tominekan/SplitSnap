@@ -11,8 +11,8 @@
  "tip": null,
  "total": 22000.0,
  "raw_text": "1001-Choco Bun\n22.000 xi 22.000\n6001-Plastic Bag Small\n0 xl\nTotal Item:\nTotal. 22 .000\nCash\nTendered: 25 . 000\n3 .000\nChange:",
- "checksum": null,
- "runtime_s": 4.981983332982054,
+ "checksum": "pass",
+ "runtime_s": 4.981980082986411,
  "rectify_info": {
   "fallback": false,
   "quad": [

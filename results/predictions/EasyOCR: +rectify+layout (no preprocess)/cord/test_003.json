@@ -16,8 +16,8 @@
  "tip": null,
  "total": 11000.0,
  "raw_text": "\"8840769\nD\nIX 11000\nDONAT GULA 11,000\n1.OOxITEMs\nSUBTOTAL 11,000\nTotAl 11,000\ncasH 11,000",
- "checksum": false,
- "runtime_s": 2.562139749992639,
+ "checksum": "fail",
+ "runtime_s": 2.5621364589605946,
  "rectify_info": {
   "fallback": false,
   "quad": [

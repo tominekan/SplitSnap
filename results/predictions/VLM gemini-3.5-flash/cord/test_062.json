@@ -16,6 +16,6 @@
  "tip": null,
  "total": 48000.0,
  "raw_text": "XXI\ncafé\n1 XXI Java Tea (M) 18.000\n1 Combo 2 30.000\nTOTAL 48.000\nCASH 50.000\nCHANGED 2.000",
- "checksum": null,
+ "checksum": "pass",
  "runtime_s": 6.01519595796708
 }

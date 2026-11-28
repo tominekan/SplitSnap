@@ -17,7 +17,7 @@ import cv2
 import numpy as np
 from PIL import Image, ImageOps
 
-from common import DATA, parse_amount
+from common import DATA, ROOT, parse_amount
 
 CORD_DIR = DATA / "cord"
 SRD_DIR = DATA / "srd"
@@ -189,6 +189,17 @@ def srd_total_from_text(text):
     if subs and total < max(subs):
         return None
     return total
+
+
+def load_srd_labels(ids=None):
+    """Hand labels for SRD receipts (labels/srd, labels/GUIDE.md; DECISIONS.md D24), id -> schema dict.
+    Only labels with status 'done' are returned; optionally restricted to the given ids."""
+    out = {}
+    for f in sorted((ROOT / "labels" / "srd").glob("*.json")):
+        lab = json.loads(f.read_text())
+        if lab["status"] == "done" and (ids is None or lab["id"] in ids):
+            out[lab["id"]] = lab
+    return out
 
 
 def main():

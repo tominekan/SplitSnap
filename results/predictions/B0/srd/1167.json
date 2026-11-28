@@ -5,8 +5,8 @@
  "tip": null,
  "total": null,
  "raw_text": "$3.00\n$5100\n$275\nrourtan Sods\n$33.75",
- "checksum": null,
- "runtime_s": 0.19569170814338577,
+ "checksum": "unchecked",
+ "runtime_s": 0.1956971671897918,
  "rectify_info": {
   "fallback": null,
   "quad": null

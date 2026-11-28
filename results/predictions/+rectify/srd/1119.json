@@ -11,8 +11,8 @@
  "tip": null,
  "total": null,
  "raw_text": "1 PURCHIOE ay\nPanda Evyrese #14\nBrooklyn, jyy\n(718) 246-3898\n12/22/2017 4:58:01 py\nOrder: 196812\n1 Plate 9.10\nCHOW MEIN-1/2\nCHOW MEIN-1/2\nBROCCOLI BEEF\nBEIJING BEEF\nPlate\nCHOW MBIN-1/2\nCHOW MEIN-1/2\nCKN EGG’ROLL\n~T0 Go-\nServer: Cheryfia M\nGRILL, IYAKI CKN\n1 PEPST Do~UREVAKI\n1 PEPSI 20 02\nz\n‘SubTotal\nTAX\nTotal",
- "checksum": null,
- "runtime_s": 0.5965507079204144,
+ "checksum": "unchecked",
+ "runtime_s": 0.5965572919230908,
  "rectify_info": {
   "fallback": false,
   "quad": [

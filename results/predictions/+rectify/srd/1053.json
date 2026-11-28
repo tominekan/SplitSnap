@@ -5,8 +5,8 @@
  "tip": null,
  "total": null,
  "raw_text": "A\nPrimo}\nFamily Restaurant\n: bil",
- "checksum": null,
- "runtime_s": 0.20284929185891087,
+ "checksum": "unchecked",
+ "runtime_s": 0.2028486249037087,
  "rectify_info": {
   "fallback": false,
   "quad": [

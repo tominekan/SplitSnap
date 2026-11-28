@@ -11,8 +11,8 @@
  "tip": null,
  "total": 50000.0,
  "raw_text": "[REG] BLACK SAKURA 45,455\nCOOKIE DOH SAUCES\nNATA DE COCO\nSub Total 45,455\nPB1 (16%) 4,545\nRounding\nTotal 50,000\nCard Payment 50,00\n4#*",
- "checksum": true,
- "runtime_s": 4.001735457975883,
+ "checksum": "pass",
+ "runtime_s": 4.001832249050494,
  "rectify_info": {
   "fallback": false,
   "quad": [

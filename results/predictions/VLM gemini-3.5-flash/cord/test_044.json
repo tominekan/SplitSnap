@@ -11,6 +11,6 @@
  "tip": null,
  "total": 30000.0,
  "raw_text": "XXI\ncafé\n1 Combo 1 30.000\nTOTAL 30.000\nCASH 50.000\nCHANGED 20.000",
- "checksum": null,
+ "checksum": "pass",
  "runtime_s": 9.902099790982902
 }

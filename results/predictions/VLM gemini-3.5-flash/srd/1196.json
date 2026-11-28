@@ -21,6 +21,6 @@
  "tip": null,
  "total": 58.3,
  "raw_text": "*** TO GO ***\nNAME: CHARES\nCHECK# 71128.1\nClosed to Credit Card\nDATE/TIME: 12/31/2018 6:06:02 PM\nSERVER: Taj\nSTATION: 01\nSo happy about your visit!\nItem Count: 8\n-----------------------------------\n1 TIKKA MASALA $20.00\n CHICKEN (MURGH)\n1 PALAK (SPINACH) $18.00\n PANEER (CHEESE)\n1 VEGAN BENGAN BHARTA* $17.00\n-----------------------------------\nSubtotal $55.00\nTax $3.30\nTotal before tip: $58.30\nTip amount:",
- "checksum": true,
+ "checksum": "pass",
  "runtime_s": 15.124986332957633
 }

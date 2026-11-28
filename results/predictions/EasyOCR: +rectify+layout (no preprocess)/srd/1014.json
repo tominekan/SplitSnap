@@ -21,8 +21,8 @@
  "tip": null,
  "total": 48.53,
  "raw_text": "15700'Bel Loaded_Cafe if 1ower Blvd\nBe| If Tower CA 90706\n135 Nathalie\nTb] 34/1 Chk 2763 Gst 2\nFeb23' 19 10:23AM\nDine In\n2 Enchi Omelete 25.98\nSHREDDED BEEF\nOpen Food_ 3.19\nSHREDDED BEEG\nOpen Food 3.19\nHashbrowns Side 99\nHashbrowns Side 0\nCoffee Hot\nDiet Coke 99\nSUBTOTAL 44,32\nTAX 4,21\n10:51AM TOTAL DUE 48 53\nIhAnk YouFOR VISITING",
- "checksum": false,
- "runtime_s": 3.193379666976398,
+ "checksum": "fail",
+ "runtime_s": 3.1933948747755494,
  "rectify_info": {
   "fallback": true,
   "quad": null,

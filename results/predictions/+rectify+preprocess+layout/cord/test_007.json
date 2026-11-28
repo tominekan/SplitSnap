@@ -11,8 +11,8 @@
  "tip": null,
  "total": 11000.0,
  "raw_text": "Rupor 1S Lh, O00\nADL CHICKEN BO) Ri¢\nsubtotal 160, 70'9\nPHY Os 10,093\nTotal (11,000\nCash SC",
- "checksum": null,
- "runtime_s": 2.102321125945309,
+ "checksum": "fail",
+ "runtime_s": 2.1024227500893176,
  "rectify_info": {
   "fallback": false,
   "quad": [

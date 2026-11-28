@@ -1,4 +1,6 @@
-"""Scoring functions (DECISIONS.md D15 item matching, D17 metrics)."""
+"""Scoring functions (DECISIONS.md D15 item matching, D17 metrics, D24 SRD hand labels)."""
+import random
+
 import jiwer
 import numpy as np
 from rapidfuzz import fuzz
@@ -37,26 +39,42 @@ def prf(tp, n_pred, n_gt):
     return p, r, f
 
 
-def score_cord(preds, gts):
-    """preds, gts: dicts id -> schema dict. Micro-averaged item P/R/F1, field exact match,
-    checksum pass rate. Also returns per-receipt item F1."""
-    tp = n_pred = n_gt = 0
-    per = {}
+def bootstrap_f1(counts, n_boot=1000, seed=0):
+    """95% CI of micro item F1 by resampling receipts. counts: list of (tp, n_pred, n_gt) per receipt."""
+    rng, fs = random.Random(seed), []
+    for _ in range(n_boot):
+        s = [counts[rng.randrange(len(counts))] for _ in counts]
+        fs.append(prf(*(sum(c[k] for c in s) for k in range(3)))[2])
+    fs.sort()
+    return fs[int(0.025 * n_boot)], fs[int(0.975 * n_boot) - 1]
+
+
+def score_labeled(preds, gts):
+    """preds, gts: dicts id -> schema dict (CORD labels, or SRD hand labels). Micro-averaged item P/R/F1
+    with a bootstrap 95% CI, field exact match, and checksum verdicts: pass / unchecked rates and pass
+    precision (share of passing receipts whose total is right). Also returns per-receipt item F1."""
+    counts, per = [], {}
     field_hits = {k: [0, 0] for k in ["subtotal", "tax", "total"]}
-    checks = []
+    verdicts, total_ok = [], []
     for rid, g in gts.items():
         p = preds[rid]
         m = len(match_items(p["items"], g["items"]))
-        tp, n_pred, n_gt = tp + m, n_pred + len(p["items"]), n_gt + len(g["items"])
+        counts.append((m, len(p["items"]), len(g["items"])))
         per[rid] = prf(m, len(p["items"]), len(g["items"]))[2] if g["items"] else None
         for k in field_hits:
-            if g[k] is not None:
+            if g.get(k) is not None:
                 field_hits[k][1] += 1
-                field_hits[k][0] += same_amount(p[k], g[k])
-        checks.append(p.get("checksum") is True)
-    P, R, F = prf(tp, n_pred, n_gt)
-    out = {"item_P": P, "item_R": R, "item_F1": F,
-           "checksum_pass": float(np.mean(checks))}
+                field_hits[k][0] += same_amount(p.get(k), g[k])
+        verdicts.append(p.get("checksum"))
+        total_ok.append(same_amount(p.get("total"), g.get("total")))
+    P, R, F = prf(*(sum(c[k] for c in counts) for k in range(3)))
+    lo, hi = bootstrap_f1(counts)
+    passed = [ok for v, ok in zip(verdicts, total_ok) if v == "pass"]
+    out = {"item_P": P, "item_R": R, "item_F1": F, "item_F1_lo": lo, "item_F1_hi": hi,
+           "n_items": sum(c[2] for c in counts),
+           "checksum_pass": float(np.mean([v == "pass" for v in verdicts])),
+           "checksum_unchecked": float(np.mean([v == "unchecked" for v in verdicts])),
+           "checksum_pass_precision": float(np.mean(passed)) if passed else float("nan")}
     for k, (h, n) in field_hits.items():
         out[f"{k}_acc"] = h / n if n else float("nan")
         out[f"{k}_n"] = n
@@ -70,9 +88,7 @@ def cer(pred_text, gt_text):
     return jiwer.cer(g, p) if p else 1.0
 
 
-def score_srd(preds, texts, totals):
-    """preds: id -> schema dict; texts: id -> annotation; totals: id -> derived total or None."""
+def score_cer(preds, texts):
+    """SRD reading quality against the dataset's transcriptions. preds: id -> schema dict; texts: id -> text."""
     cers = [cer(preds[i]["raw_text"], t) for i, t in texts.items()]
-    tot = [same_amount(preds[i]["total"], v) for i, v in totals.items() if v is not None]
-    return {"CER": float(np.nanmean(cers)), "CER_median": float(np.nanmedian(cers)),
-            "total_acc": float(np.mean(tot)) if tot else float("nan"), "total_n": len(tot)}
+    return {"CER": float(np.nanmean(cers)), "CER_median": float(np.nanmedian(cers))}

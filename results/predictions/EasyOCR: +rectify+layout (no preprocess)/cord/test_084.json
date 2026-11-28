@@ -9,11 +9,6 @@
    "name": "Arem Arem",
    "qty": 2,
    "price": 24000.0
-  },
-  {
-   "name": "Other",
-   "qty": 1,
-   "price": 39600.0
   }
  ],
  "subtotal": null,
@@ -21,8 +16,8 @@
  "tip": null,
  "total": 39600.0,
  "raw_text": "Kroket\nIx @12.000 12.000\nArem Arem\n2x @12 . 000 24.000\nSubtotal Rp 36. 00O\nTax (10.03) Rp 3.600\nTotal Rp 39.600\nOther Rp 39.600",
- "checksum": null,
- "runtime_s": 1.1406263330136426,
+ "checksum": "pass",
+ "runtime_s": 1.1406522918550763,
  "rectify_info": {
   "fallback": false,
   "quad": [

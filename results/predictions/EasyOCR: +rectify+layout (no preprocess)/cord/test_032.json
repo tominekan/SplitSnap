@@ -11,8 +11,8 @@
  "tip": null,
  "total": 24000.0,
  "raw_text": "Ra1\nThai ICED GREEN TEA\n024 , 000 24.0Q0\nSUB-TOTAL 24.000\nGRANDTOTAL 24,000\nCASH 50 . @O0\nCHANGED 26 , Q00",
- "checksum": true,
- "runtime_s": 11.231007791007869,
+ "checksum": "pass",
+ "runtime_s": 11.23101700010011,
  "rectify_info": {
   "fallback": false,
   "quad": [

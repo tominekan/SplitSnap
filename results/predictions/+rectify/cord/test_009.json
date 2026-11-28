@@ -5,8 +5,8 @@
  "tip": null,
  "total": null,
  "raw_text": "Bumbu Kaldu Ayam 4\n36000\nSub Total\n* Discount (0 %)\nTunai\nKembalian",
- "checksum": null,
- "runtime_s": 0.3592995010503728,
+ "checksum": "unchecked",
+ "runtime_s": 0.3593060008715838,
  "rectify_info": {
   "fallback": false,
   "quad": [

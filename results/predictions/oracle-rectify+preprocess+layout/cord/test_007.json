@@ -4,11 +4,6 @@
    "name": "FAY widv",
    "qty": 1,
    "price": 10091.0
-  },
-  {
-   "name": "Gach",
-   "qty": 1,
-   "price": 111008.0
   }
  ],
  "subtotal": 16709.0,
@@ -16,8 +11,8 @@
  "tip": null,
  "total": 111006.0,
  "raw_text": "kupor 15\nGDG CHICKEN BO)\nsubtetal\nFAY widv,\nTotal\nGach\nLtr, O00\neithy\n16, 709\n10,091\n111,006\nRp. 111,008",
- "checksum": false,
- "runtime_s": 2.5992869589244947,
+ "checksum": "fail",
+ "runtime_s": 2.5989982921164483,
  "rectify_info": {
   "fallback": true,
   "quad": null,

@@ -5,8 +5,8 @@
  "tip": null,
  "total": null,
  "raw_text": "ALBETOS\nMEXICAN FOOD\n11732 ARTESIA BLYD.\nARTESIA ,CA.\nPh: (562) 860-2530\nPHONE ORDERS WELCOME\nORDER # 01029\n3 ASADA TACO\nATH CHARGE\nSUBTOTAL ;\nTAX TOTAL $\nTOTAL 5\nATH $\nRECALL :636",
- "checksum": null,
- "runtime_s": 0.5252563330000157,
+ "checksum": "unchecked",
+ "runtime_s": 0.52525750012137,
  "rectify_info": {
   "fallback": false,
   "quad": [

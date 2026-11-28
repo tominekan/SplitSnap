@@ -9,11 +9,6 @@
    "name": "Pbi",
    "qty": 1,
    "price": 25585.0
-  },
-  {
-   "name": "Chanige",
-   "qty": 1,
-   "price": 18565.0
   }
  ],
  "subtotal": null,
@@ -21,8 +16,8 @@
  "tip": null,
  "total": 281435.0,
  "raw_text": "1 RedVelvel Cheesk Slc Qo0\n1 Chicken Baked Rile Ooo\n1 Fish n Chips 8 Coo\n1 Hushroum Soup Qo0\n1 Chamomile Qoo\n1 Iced Tea 20 OCo\nSWbtotAL 238 , QoQ\nBervice 17,850\nPbi 25,585\nToTaL 281,435\nCaykon 200,g00\nChanige 18,565",
- "checksum": null,
- "runtime_s": 8.321008333019563,
+ "checksum": "fail",
+ "runtime_s": 8.321059666966903,
  "rectify_info": {
   "fallback": false,
   "quad": [

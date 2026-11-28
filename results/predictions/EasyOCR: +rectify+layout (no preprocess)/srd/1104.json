@@ -5,8 +5,8 @@
  "tip": null,
  "total": null,
  "raw_text": "Don Juan Hexican Restaurant\n124 East Park Ave\nLong Beach , NY 11561\n(516) 442-4944\nServer : Reqina Stat ion:",
- "checksum": null,
- "runtime_s": 0.5483342499792343,
+ "checksum": "unchecked",
+ "runtime_s": 0.5483062079438241,
  "rectify_info": {
   "fallback": false,
   "quad": [

@@ -5,8 +5,8 @@
  "tip": null,
  "total": null,
  "raw_text": "Dyin\n@11000\nix\nDONAT GULA\n1.00xITEMs\nSUBTOTAL\nTOTAL",
- "checksum": null,
- "runtime_s": 0.5858032918263234,
+ "checksum": "unchecked",
+ "runtime_s": 0.5858051667455584,
  "rectify_info": {
   "fallback": null,
   "quad": null

@@ -13,7 +13,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from data import load_cord, load_srd, srd_split, srd_total_from_text  # noqa: E402
-from metrics import same_amount, score_cord  # noqa: E402
+from metrics import same_amount, score_labeled  # noqa: E402
 from parse_layout import parse_layout  # noqa: E402
 from pipeline import best_preprocess, run_config  # noqa: E402
 
@@ -39,7 +39,7 @@ def score(name, cfg, recs, workers):
         o = _ocr_stage(r, cfg["rectify"], cfg["pre"], cfg["psm"], cfg.get("engine", "tesseract"))
         preds[(r["dataset"], r["id"])] = parse_layout(o["words"], r["currency"], raw_text=o["text"])
     cord = {i: g for i, g in cord.items() if ("cordval", i) in preds}
-    c, _ = score_cord({i: preds[("cordval", i)] for i in cord}, cord) if cord else ({k: float("nan") for k in
+    c, _ = score_labeled({i: preds[("cordval", i)] for i in cord}, cord) if cord else ({k: float("nan") for k in
                       ["item_F1", "item_P", "item_R", "subtotal_acc", "tax_acc", "total_acc"]}, None)
     t = [same_amount(preds[("srd", i)]["total"], v) for i, v in totals.items() if v is not None]
     print(f"{name:34s} CORD val F1 {c['item_F1']:.3f} (P {c['item_P']:.3f} R {c['item_R']:.3f}) "

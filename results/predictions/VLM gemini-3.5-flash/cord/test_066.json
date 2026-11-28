@@ -16,6 +16,6 @@
  "tip": null,
  "total": 40000.0,
  "raw_text": "PILLOW DURIA 36,364\nPLASTIK 25 0\nSUBTOTAL 36,364\nPB1 10% 10.000%\nAMOUNT 3,636\nTOTAL 40,000\nCASH 50,000\nCHANGE 10,000",
- "checksum": true,
+ "checksum": "pass",
  "runtime_s": 6.706141834030859
 }

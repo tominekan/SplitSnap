@@ -5,8 +5,8 @@
  "tip": null,
  "total": null,
  "raw_text": "a\nRihanna's Caribbean Restaurant\n12709 BEECHNUT ST STE100\nHOUSTON, TX 77072\n8328902382\nORDER: 12\nCashier. LeeLee\n12 Aug: 2018 3:01:40P\n1) Curry Chicken\n1 Beef Pattie\nSubtotal\nTax\nTotal\nOrdar C\\UIReEmerniin aecee —",
- "checksum": null,
- "runtime_s": 0.927547874947777,
+ "checksum": "unchecked",
+ "runtime_s": 0.9275756247807294,
  "rectify_info": {
   "fallback": false,
   "quad": [

@@ -7,7 +7,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 import numpy as np
 from data import load_cord, load_image, load_srd, srd_split
-from metrics import cer, score_cord
+from metrics import cer, score_labeled
 from ocr import run_tesseract
 from parse_layout import parse_layout
 from rectify import detect_quad, expand_quad, plausible_quad, warp
@@ -39,7 +39,7 @@ if __name__ == "__main__":
         for v in variants:
             margin, check, crop = (v + (False,))[:3]
             o = list(ex.map(run, [(r["path"], margin, check, crop) for r in cord]))
-            s, _ = score_cord({r["id"]: parse_layout(w, "IDR", t) for r, (t, w) in zip(cord, o)},
+            s, _ = score_labeled({r["id"]: parse_layout(w, "IDR", t) for r, (t, w) in zip(cord, o)},
                               {r["id"]: r["gt"] for r in cord})
             o2 = list(ex.map(run, [(r["path"], margin, check, crop) for r in val]))
             c = np.mean([cer(t, r["text"]) for r, (t, _) in zip(val, o2)])

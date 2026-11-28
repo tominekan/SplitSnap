@@ -36,8 +36,8 @@
  "tip": 22240.0,
  "total": null,
  "raw_text": "BLACKCURRANT 32 ,000\nSPRITE 32 ,000\n* BEVERAGE 64 , 000\nGRILLED CALAMARI 85, 000\nDINE FOR 2 129,000\nDANISH FISH & CHIPS DF\nNEW YORK FISH & CHIPS\n#* FooD 214,000\nSUBTTL 278,000\nService Charge 22,240\nTAX 30 ,024\nTOTAL 330 264",
- "checksum": null,
- "runtime_s": 6.501232209004229,
+ "checksum": "unchecked",
+ "runtime_s": 6.501287124934606,
  "rectify_info": {
   "fallback": false,
   "quad": [

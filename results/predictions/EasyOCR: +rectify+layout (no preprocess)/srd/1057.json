@@ -16,8 +16,8 @@
  "tip": null,
  "total": null,
  "raw_text": "CAFE PARISIEN LARCHMONT LLC\n242 N LARCHMONT BLVD\nLOS ANGELES, CA 90004\n(310) 815-8222\nDine In Jan 24, 2019\nServer: Kimberly L_ 10.29 AM\nReceipt: YWGS Table: 36\nItem(s)\nS4.00\nCROISSANT AUX RAISINS\nS4.75\nCappucino\ns8.,75\nSubtotal S0.83\nSales Tax (9.5%)\ns9.58\nTotal\nCustomer Copy",
- "checksum": null,
- "runtime_s": 2.639257415998145,
+ "checksum": "unchecked",
+ "runtime_s": 2.63939624982595,
  "rectify_info": {
   "fallback": false,
   "quad": [

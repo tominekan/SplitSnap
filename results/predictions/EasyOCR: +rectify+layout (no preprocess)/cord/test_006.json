@@ -14,16 +14,6 @@
    "name": "REDBEAN BIREAD",
    "qty": 1,
    "price": 9000.0
-  },
-  {
-   "name": "ZASH",
-   "qty": 1,
-   "price": 50000.0
-  },
-  {
-   "name": "CHANCE",
-   "qty": 1,
-   "price": 4000.0
   }
  ],
  "subtotal": null,
@@ -31,8 +21,8 @@
  "tip": null,
  "total": 46000.0,
  "raw_text": "Ha\nEGG TART 13,000\nL Hhoco CuS\" 'ARD PASTRY 24,800\nREDBEAN BIREAD 9,000\nTotAL 46 ,000\nZASH 50,000\nCHANCE 4,000",
- "checksum": null,
- "runtime_s": 4.566618291006307,
+ "checksum": "fail",
+ "runtime_s": 4.566654874928645,
  "rectify_info": {
   "fallback": false,
   "quad": [

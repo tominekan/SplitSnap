@@ -11,6 +11,6 @@
  "tip": null,
  "total": 10000.0,
  "raw_text": "Dynamic\nKACANG MERAH 10,000\nSUBTOTAL 10,000\nTOTAL 10,000\nCASH 10,000",
- "checksum": true,
+ "checksum": "pass",
  "runtime_s": 7.247985083959065
 }

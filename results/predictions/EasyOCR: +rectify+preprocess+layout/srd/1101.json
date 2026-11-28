@@ -31,8 +31,8 @@
  "tip": null,
  "total": 14.06,
  "raw_text": "KAZ RAMEN\n22413 BARTON ROAD\nGRAND TERRACE, CA 92313\n9094229532\nORDER: T4G1\nDINE IN\nCashier: Mickey\n04-Nov-2018 9.07:13P\nGuest 1\nT Tonkotsu S9.50\nTofu SO.00\nEgg S1.30\nCorn S0.50\nBamboo shoots S1.00\nNaruto S0.75\nSpicy SO.00\nSubtotal S13.05\nTax S1.01\nTotal S14.06\nOrdler 4AWAGSDFNMVRT",
- "checksum": true,
- "runtime_s": 6.1253445000184,
+ "checksum": "pass",
+ "runtime_s": 6.125431957814726,
  "rectify_info": {
   "fallback": false,
   "quad": [

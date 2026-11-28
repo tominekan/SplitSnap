@@ -16,8 +16,8 @@
  "tip": null,
  "total": 26250.0,
  "raw_text": "7\n|\n|\nrsi)\n1x 1.250 1.250 |\nBola Ubi Mini Original «14 Pes |\n2X 12.500 25,680 |\nsubtotal 26 250\nPajak -\nTotal 26.250 |\nt\nPembayaran GO-PAY\nb\noonae ath Aan lon Ye Van oalata tone, < Wi caiiaie © Sot iene Tote Oe ate Cosme }",
- "checksum": null,
- "runtime_s": 2.4904814169858582,
+ "checksum": "fail",
+ "runtime_s": 2.4905896249692887,
  "rectify_info": {
   "fallback": false,
   "quad": [

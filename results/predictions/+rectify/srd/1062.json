@@ -5,8 +5,8 @@
  "tip": null,
  "total": null,
  "raw_text": "oor\nsusror\nTax\nTora\nRIPIENE\nChicken\nSCampr MILAN\nLING vonG\n172 PASTA\nOrer son\n132-25\na 78\nadler",
- "checksum": null,
- "runtime_s": 0.2607120410380048,
+ "checksum": "unchecked",
+ "runtime_s": 0.2607127078808844,
  "rectify_info": {
   "fallback": false,
   "quad": [

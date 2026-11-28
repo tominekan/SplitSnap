@@ -5,8 +5,8 @@
  "tip": null,
  "total": null,
  "raw_text": "A\nlacSfource",
- "checksum": null,
- "runtime_s": 0.15900300007524493,
+ "checksum": "unchecked",
+ "runtime_s": 0.15900316601619124,
  "rectify_info": {
   "fallback": false,
   "quad": [

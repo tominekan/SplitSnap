@@ -5,8 +5,8 @@
  "tip": null,
  "total": null,
  "raw_text": "BOA\n(310) 278-2050\nONS ila TABLE 308 #Party 1\nBAR L SyrCk: 13 13:22 12/20\nSeparate checks: 1-of-3\n1 CRAB CAKE\n1 SKIRT STK LUNCH\nSub Total:\nTax:\nSub Total:\n12/20 14:29 TOTAL:\nSUGGESTED GRATUITY\n18% 8.48",
- "checksum": null,
- "runtime_s": 0.6472711668775446,
+ "checksum": "unchecked",
+ "runtime_s": 0.647274165879935,
  "rectify_info": {
   "fallback": false,
   "quad": [

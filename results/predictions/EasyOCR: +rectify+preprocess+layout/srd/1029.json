@@ -51,8 +51,8 @@
  "tip": null,
  "total": 30.98,
  "raw_text": "RINCON MEXICANO\n99 BROADWAY\nSOMERVILLE MA 02146\n6179661387\nORDER: 45\nDine In\n37 Cashier: LORENZO REYES\n0g-May-2017 7:19.46P\n2 Arroz\n2 Taco De Pescado 83,08\nTaco Tuesday Pollo S2.00\n1 Taco D Carne Asada S2.99\nTaco D Chorizo S2.99\n7 Taco Tuesday Pastor S1.00\nHorchata S2.99\ni Taco Tuesday Pollo S1.00\nTaco D Cochinita S2,99\nTaco D Carnitas S2.99\nSubtotal S28.95\nTax S2.03\nTotal S30.98\nOraler 7 ITOGZZXGANR8",
- "checksum": false,
- "runtime_s": 6.508869708995917,
+ "checksum": "fail",
+ "runtime_s": 6.5096221669373335,
  "rectify_info": {
   "fallback": false,
   "quad": [

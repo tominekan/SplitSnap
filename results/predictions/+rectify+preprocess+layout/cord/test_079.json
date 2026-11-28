@@ -11,8 +11,8 @@
  "tip": null,
  "total": 22000.0,
  "raw_text": "SLL ee LO Oe ee Se OE TS OS OY NE ES oie SS SD em Soe ee\n1001-Chorco Bun\n22.000 “1 22.000\n6001-Plastic Bag Small\n0 x1 0\n‘otal Itens: 2\notal. 22.000\n35h\na ae ae An nnn",
- "checksum": null,
- "runtime_s": 2.7616122919134796,
+ "checksum": "pass",
+ "runtime_s": 2.7616297090426087,
  "rectify_info": {
   "fallback": false,
   "quad": [

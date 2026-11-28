@@ -56,6 +56,6 @@
  "tip": 48982.0,
  "total": 365000.0,
  "raw_text": "Chicken Maryland 47619.00\nCappucino (Hot/Iced) 30303.00\nNaga Lychee Juice 34632.00\nCafe Latte 30303.00\nHot Chocolate Marshmallo 30303.00\nChicken Cesar Salad 43290.00\nMineral Water 12987.00\nMineral Water 12987.00\nLychee/Peach/Lemon/Mango 25974.00\nChicken Maryland 47619.00\nSubtotal 316017.00\nService Charge 5% + 48982.68\nTOTAL 365000.00",
- "checksum": true,
+ "checksum": "pass",
  "runtime_s": 10.406428916961886
 }

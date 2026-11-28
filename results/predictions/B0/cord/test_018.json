@@ -5,8 +5,8 @@
  "tip": null,
  "total": null,
  "raw_text": "Tunai\n156000\nambalian R",
- "checksum": null,
- "runtime_s": 0.20100316685329744,
+ "checksum": "unchecked",
+ "runtime_s": 0.20124525087885559,
  "rectify_info": {
   "fallback": null,
   "quad": null

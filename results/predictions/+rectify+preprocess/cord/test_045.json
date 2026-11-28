@@ -5,8 +5,8 @@
  "tip": null,
  "total": null,
  "raw_text": "Lemon Tea (L).\n1 Mike & Ike Original\n1 Mike & Berry\n1 Roti Keju Manis.\na\nCHANGED\n~ se",
- "checksum": null,
- "runtime_s": 2.350775582955521,
+ "checksum": "unchecked",
+ "runtime_s": 2.350777082843706,
  "rectify_info": {
   "fallback": false,
   "quad": [

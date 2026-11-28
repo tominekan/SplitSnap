@@ -11,8 +11,8 @@
  "tip": null,
  "total": null,
  "raw_text": "1 Viet Milk Coffee 25.000\n+Ice\na\nSubtotal\nTotal",
- "checksum": null,
- "runtime_s": 0.21983470806617333,
+ "checksum": "unchecked",
+ "runtime_s": 0.21988045796751976,
  "rectify_info": {
   "fallback": false,
   "quad": [

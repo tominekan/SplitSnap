@@ -5,8 +5,8 @@
  "tip": null,
  "total": null,
  "raw_text": "Drive Thru Total\nChange",
- "checksum": null,
- "runtime_s": 0.15769650102220112,
+ "checksum": "unchecked",
+ "runtime_s": 0.15769637492485344,
  "rectify_info": {
   "fallback": null,
   "quad": null

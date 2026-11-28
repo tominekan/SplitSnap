@@ -21,8 +21,8 @@
  "tip": null,
  "total": 55000.0,
  "raw_text": "2 20,000\nBUBUR GO 40 .000\nPUYUh GO 6,000\n3 3 , 000\nSATETATIcGO 9,000\n6 , OOxITEMS\nTOTAL 55. 000\nCASH 55, 000",
- "checksum": null,
- "runtime_s": 0.8842960000038147,
+ "checksum": "pass",
+ "runtime_s": 0.8842967090604361,
  "rectify_info": {
   "fallback": true,
   "quad": null,

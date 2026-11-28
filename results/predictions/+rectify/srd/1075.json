@@ -5,8 +5,8 @@
  "tip": null,
  "total": 14.36,
  "raw_text": "SmokeBoxBBQ\n2361 Whitney Ave\nHamden, CT 06518\n203 909 6545\nSUBTOTAL :\nTAX:\nSERVER T#0000074\nTOTAL : $14.36\nCash\nChange\nCLOSED",
- "checksum": null,
- "runtime_s": 0.44481745780467463,
+ "checksum": "unchecked",
+ "runtime_s": 0.44482270791195333,
  "rectify_info": {
   "fallback": false,
   "quad": [

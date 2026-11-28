@@ -5,8 +5,8 @@
  "tip": null,
  "total": null,
  "raw_text": "Jumlah item\nSub Total\nPajak Resto\nGrand Total",
- "checksum": null,
- "runtime_s": 0.4596164171634882,
+ "checksum": "unchecked",
+ "runtime_s": 0.45961737423203886,
  "rectify_info": {
   "fallback": true,
   "quad": null,

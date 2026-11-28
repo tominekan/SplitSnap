@@ -4,11 +4,6 @@
    "name": "TAK",
    "qty": 1,
    "price": 5455.0
-  },
-  {
-   "name": "EDC CIMB NIAGA No: xx7730",
-   "qty": 1,
-   "price": 60000.0
   }
  ],
  "subtotal": 60000.0,
@@ -16,8 +11,8 @@
  "tip": null,
  "total": 60000.0,
  "raw_text": "901016 -TICKET CP\n2 60.000 £0,000\nTOTAL BIS? $ -K0,000\nTAK 5,455\nSubtotal 60,000\nTOTAL caty 2.00 60,000\nome\n~ EDC CIMB NIAGA No: xx7730 60.000\nper ee rman esas ee seamen eeoesstEeene. es\neneroucoe THen",
- "checksum": false,
- "runtime_s": 2.3556066258752253,
+ "checksum": "fail",
+ "runtime_s": 2.355779876001179,
  "rectify_info": {
   "fallback": false,
   "quad": [

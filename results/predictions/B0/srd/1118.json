@@ -5,8 +5,8 @@
  "tip": null,
  "total": null,
  "raw_text": "Plain Potato\n‘0 Chives\nTotal Itess 3\nTex\nPUW Total\nBalance Due\nHow was your visit?\nCall us at 888-624-8140",
- "checksum": null,
- "runtime_s": 0.20442312496879822,
+ "checksum": "unchecked",
+ "runtime_s": 0.20442379196174443,
  "rectify_info": {
   "fallback": null,
   "quad": null

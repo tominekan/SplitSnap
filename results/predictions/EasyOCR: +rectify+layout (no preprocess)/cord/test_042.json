@@ -4,11 +4,6 @@
    "name": "P kest",
    "qty": 1,
    "price": 1500.0
-  },
-  {
-   "name": "Kembal",
-   "qty": 1,
-   "price": 38560.0
   }
  ],
  "subtotal": null,
@@ -16,8 +11,8 @@
  "tip": null,
  "total": 16500.0,
  "raw_text": "Lricker HcC, ipce 15 , U6jo)\nCub Total 15 , LO6\nP kest | 1 ,500\nTota 16,500\nCae 50 , Oco)\nKembal 38, 560\nItems,",
- "checksum": null,
- "runtime_s": 7.254455957983737,
+ "checksum": "fail",
+ "runtime_s": 7.255088291960419,
  "rectify_info": {
   "fallback": false,
   "quad": [

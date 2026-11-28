@@ -5,8 +5,8 @@
  "tip": null,
  "total": null,
  "raw_text": "c\n{ Choco Devil 15,905. |\naialatetan _™~",
- "checksum": null,
- "runtime_s": 19.11537154286634,
+ "checksum": "unchecked",
+ "runtime_s": 19.11537358397618,
  "rectify_info": {
   "fallback": false,
   "quad": [

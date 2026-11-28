@@ -5,8 +5,8 @@
  "tip": null,
  "total": null,
  "raw_text": "a“\n- “BANABERRY FR FRESH CREAN cK ES 00\nTOTAL 230 ,000\n730 .000\nCHANGE 0",
- "checksum": null,
- "runtime_s": 1.3367463330832834,
+ "checksum": "unchecked",
+ "runtime_s": 1.3367494998965412,
  "rectify_info": {
   "fallback": false,
   "quad": [

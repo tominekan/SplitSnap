@@ -21,8 +21,8 @@
  "tip": null,
  "total": 385000.0,
  "raw_text": "40\nChocolate Log Cake Ix 115,000 115,000\nSnowman Cake Chocolate Ix 60,000 60 ,000\nStrawberry Log Cake 2x 105, 000 210,000 RRA\nSub Total 385,000\nGRAND TOTAL 385, 000\nVISA MASTER 385,000\n8213\nCHANGE",
- "checksum": true,
- "runtime_s": 6.1388158749905415,
+ "checksum": "pass",
+ "runtime_s": 6.1390402918623295,
  "rectify_info": {
   "fallback": false,
   "quad": [

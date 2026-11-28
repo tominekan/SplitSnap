@@ -11,8 +11,8 @@
  "tip": null,
  "total": 17999.0,
  "raw_text": "a\n“A Nau age\n1 16,343 16,343\nJumilsh Item 1\nSub Tatal 14,363\nPajak Resto 1,434\nGrand Total 17,999\nMAAAMANAAAAAAA\nAAAAAAIDAASARAARADADAOAAAA DAA MAOADARAARDDP*",
- "checksum": false,
- "runtime_s": 6.335795833845623,
+ "checksum": "fail",
+ "runtime_s": 6.335823165718466,
  "rectify_info": {
   "fallback": null,
   "quad": null

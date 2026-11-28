@@ -26,8 +26,8 @@
  "tip": null,
  "total": 29.98,
  "raw_text": "MOD Pizza\n26902 92nd Ave HH\nSulte 4\nStanwood ,_ HA 98292\nPhone 360.205 9680\n5/19/2019 4:06:54 PM\nOrder Id: AABTAHnGACCH\n#77 HERE\nDraft Beer (2 4.97) {9.94\nFountaIn DrInk (160z) 62.17\nHOd PIzza S8.67\nMint MQD 56.67\nSub Total {27/ 45\nSa les Tax 82.53\n(Irder Total 829 98\nV |50 829 98\nip +*3352 J3 59\nd8",
- "checksum": false,
- "runtime_s": 3.8911725409998326,
+ "checksum": "fail",
+ "runtime_s": 3.891334416010068,
  "rectify_info": {
   "fallback": true,
   "quad": null,

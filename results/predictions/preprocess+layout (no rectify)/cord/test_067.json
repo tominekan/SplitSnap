@@ -11,8 +11,8 @@
  "tip": null,
  "total": 9900009.0,
  "raw_text": "‘ROR-EHEESE TOHK\n+. 708 09 | 7,906.46\n\"at3. ‘Tem\nTotal. 9,900,009\nCash\nar tet - 4s",
- "checksum": null,
- "runtime_s": 4.003921542054741,
+ "checksum": "fail",
+ "runtime_s": 4.003959499998018,
  "rectify_info": {
   "fallback": null,
   "quad": null

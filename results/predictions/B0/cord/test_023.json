@@ -5,8 +5,8 @@
  "tip": null,
  "total": null,
  "raw_text": "6 TWIST DONUT\n1 REDBEAN BREAD\nTOTAL\nCASH\nCHANGE",
- "checksum": null,
- "runtime_s": 0.3454006661195308,
+ "checksum": "unchecked",
+ "runtime_s": 0.3454018330667168,
  "rectify_info": {
   "fallback": null,
   "quad": null

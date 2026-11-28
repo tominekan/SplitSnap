@@ -46,6 +46,6 @@
  "tip": null,
  "total": 145900.0,
  "raw_text": "0\n\n----------------------------------\n\n----------------------------------\nCOLD OCHA 1 10,909\nBCA PROMO 1 54,455\n !-ABURA UDON SPICY 1 0\n !-KAKE UDON 1 0\nSKEWERED SHUMAI 1 12,727\nSKEWERED TOFU ROLL 1 12,727\nEBI TEMPURA 1 13,636\nKITSUNE UDON (KIDS) 1 28,182\n - -------\n SUB. TOTAL 132,636\n RESTAURANT TAX 13,264\n ------------------\n GRAND TOTAL\n~BCA EDC ..[145,900] 145,900\n----------------------------------",
- "checksum": true,
+ "checksum": "pass",
  "runtime_s": 11.491732249967754
 }

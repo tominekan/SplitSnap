@@ -51,8 +51,8 @@
  "tip": null,
  "total": 193.35,
  "raw_text": "TtKttt ####t# ####t###bt#+t+\n0193 Table 54 #Party 2\nWILLIAM L SvrCk: 10 8:07p 03/22/13\nDINING ROOM\nT5 MAIN DINING\nBEEFEATER-MARTINI 11,50\nROSEMARY CAIPIRINHA 13, 00\nCRARCAKES 17.00\nBLACK PEPPER BACON 12.00\nMi ] lenium 2# 52 . 00\nNy SIRLOIN 46 , 00\nBRUSSEL SPROUTS 13,00\nESPRESSO 4,50\nLAUREN'S HAZELNUT TORTE 9,00\nSub Total; 178 , 00\nTax 15.35\nSub Tota]: 193,35\n03/22 9:53pTOTAL: 193.35\nS",
- "checksum": true,
- "runtime_s": 6.8498134989786195,
+ "checksum": "pass",
+ "runtime_s": 6.851073290963541,
  "rectify_info": {
   "fallback": true,
   "quad": null,

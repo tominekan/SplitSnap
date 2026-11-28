@@ -26,8 +26,8 @@
  "tip": 11070.0,
  "total": 140127.0,
  "raw_text": "~A\nGRILLED BABY POTATO (R 50 , 500\nhot TUNA 67 , 000\nHot TUNA 67,000\nDisc - IOOX( ItMO6) 67,000\nSUBTTL 117,500\nSVC CHG 8X 11,070\nPBI ioX 19,557\nTOTAL 140 , 127",
- "checksum": false,
- "runtime_s": 3.9816216260078363,
+ "checksum": "fail",
+ "runtime_s": 3.9817342508758884,
  "rectify_info": {
   "fallback": false,
   "quad": [

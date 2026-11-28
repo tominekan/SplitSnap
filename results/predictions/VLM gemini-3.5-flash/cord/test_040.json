@@ -16,6 +16,6 @@
  "tip": null,
  "total": 68000.0,
  "raw_text": "Snack Lestari All\n 2 27,000 54,000\nBakery Aneka Sisir banana,Pizza,yoko,Mar\nmer,Daging,abon,keju,cokelat,dll\n 2 7,000 14,000\nTOTAL 68,000\nCASH 100,000\nCHANGE 32,000",
- "checksum": null,
+ "checksum": "pass",
  "runtime_s": 9.956310999928974
 }

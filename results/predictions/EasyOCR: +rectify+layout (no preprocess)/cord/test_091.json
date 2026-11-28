@@ -11,8 +11,8 @@
  "tip": null,
  "total": null,
  "raw_text": "BAKSO BNgrS O0o\nGorengan ~6 , Q0Q\n21 040\nGeshi 80.Q00\nC6 8. 000",
- "checksum": null,
- "runtime_s": 0.23913154200999998,
+ "checksum": "unchecked",
+ "runtime_s": 0.23911329187103547,
  "rectify_info": {
   "fallback": false,
   "quad": [

@@ -16,8 +16,8 @@
  "tip": null,
  "total": null,
  "raw_text": "Cuka Apel Tefes #S8000\n198000\nSub Tolal 193000\nTunai 200200\nKorribalian 22000",
- "checksum": null,
- "runtime_s": 3.0868609990138793,
+ "checksum": "unchecked",
+ "runtime_s": 3.086854165958357,
  "rectify_info": {
   "fallback": false,
   "quad": [

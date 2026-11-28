@@ -36,6 +36,6 @@
  "tip": 17850.0,
  "total": 281435.0,
  "raw_text": "1 RedVelvet Cheese Slc 38,000\n1 Chicken Baked Rice 55,000\n1 Fish n Chips 65,000\n1 Mushroom Soup 35,000\n1 Chamomile 25,000\n1 Iced Tea 20,000\nSUBTOTAL 238,000\nService 17,850\nPB1 25,585\nTOTAL 281,435\nCoupon 100,000\nCASH 200,000\nChange 18,565",
- "checksum": true,
+ "checksum": "pass",
  "runtime_s": 7.9777069999836385
 }

@@ -5,8 +5,8 @@
  "tip": null,
  "total": null,
  "raw_text": "",
- "checksum": null,
- "runtime_s": 0.16401012500182333,
+ "checksum": "unchecked",
+ "runtime_s": 0.16401062509976327,
  "rectify_info": {
   "fallback": null,
   "quad": null

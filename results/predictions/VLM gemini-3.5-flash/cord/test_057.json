@@ -16,6 +16,6 @@
  "tip": null,
  "total": 42000.0,
  "raw_text": "ICED TT .20,000\nICED GT .22,000\nCASH .42,000",
- "checksum": null,
+ "checksum": "pass",
  "runtime_s": 8.322241834015585
 }

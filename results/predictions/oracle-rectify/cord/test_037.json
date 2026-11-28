@@ -5,8 +5,8 @@
  "tip": null,
  "total": null,
  "raw_text": "CHANGED\n+> a) dem\na 7",
- "checksum": null,
- "runtime_s": 0.2708040829897982,
+ "checksum": "unchecked",
+ "runtime_s": 0.27080549905076623,
  "rectify_info": {
   "fallback": false,
   "quad": [

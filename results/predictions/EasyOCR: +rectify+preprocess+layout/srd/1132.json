@@ -21,8 +21,8 @@
  "tip": null,
  "total": 61.8,
  "raw_text": "VIA EMILIA 9\n1120 15th ST\nMiAMI BEACH, FL 33139\n7862167150\nORDER: Table 11\nCashier: V:\n27-Apr-2017 6.21.59P\nTagliatella al Ragu' S14.90\nCappellacci Di Zucca s18.90\nStufato Al Latte Di Ravenna S22.90\nSubtotal S56.70\nTax S5.10\notal S61.80\nIrder QGVRTHBNM28YC\nhow us your review on TripAdvisor or Yelp\nd you\"Il get a free qlass Of winel",
- "checksum": true,
- "runtime_s": 3.165699791017687,
+ "checksum": "pass",
+ "runtime_s": 3.1668335409485735,
  "rectify_info": {
   "fallback": false,
   "quad": [

@@ -21,8 +21,8 @@
  "tip": 18450.0,
  "total": null,
  "raw_text": "SAMGYOPSAL 2 194,000\nSUL LUNG TANG 1 75,000\nMAKOLI 1 100,000\nService 18,450\nVAT 38,745\nDiscount 0)",
- "checksum": null,
- "runtime_s": 0.8260657092018846,
+ "checksum": "unchecked",
+ "runtime_s": 0.8260657500941306,
  "rectify_info": {
   "fallback": true,
   "quad": null,

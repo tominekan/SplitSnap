@@ -5,8 +5,8 @@
  "tip": null,
  "total": null,
  "raw_text": "» 4 .\nTHAI ICED TEA\n1 @20,000\nSUB-TOTAL «=SSC«O\nGRANDTOTAL\nCASH 100,000\nCHANGED 60.000\na",
- "checksum": null,
- "runtime_s": 1.1657388341036494,
+ "checksum": "unchecked",
+ "runtime_s": 1.1657439169939607,
  "rectify_info": {
   "fallback": false,
   "quad": [

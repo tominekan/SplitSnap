@@ -31,6 +31,6 @@
  "tip": null,
  "total": 25.47,
  "raw_text": "SHAKE SHACK\n1450 S. Dixie Highway\nHost: Nelson\n12\n03/03/2015\n8:06 PM\n30143\n\nShackBurger\t5.19\nSmoke Shack\t6.69\ncheese fries\t3.95\nREG Soda (2 @2.75)\t5.50\n  (2)REG Rootbeer\nREG Iced Tea\t2.25\n\nSubtotal\t23.58\nTax\t1.89\n\nTo Stay Total\t25.47\n\nVisa #XXXXXXXXXXXX9197\t25.47\nAuth:130960\n\nWe Tweet.\nYou Tweet.\nWe All Tweet.\n@ShakeShack\n\n--- Check Closed ---",
- "checksum": true,
+ "checksum": "pass",
  "runtime_s": 6.242512624943629
 }

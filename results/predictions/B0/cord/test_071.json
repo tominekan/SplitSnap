@@ -11,8 +11,8 @@
  "tip": null,
  "total": null,
  "raw_text": "fg#000\nSub Total\n198000\nTuna\na 200200\nKernbalian 22000",
- "checksum": null,
- "runtime_s": 0.2581598749952718,
+ "checksum": "unchecked",
+ "runtime_s": 0.25824191700667143,
  "rectify_info": {
   "fallback": null,
   "quad": null

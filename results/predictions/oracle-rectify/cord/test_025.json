@@ -5,8 +5,8 @@
  "tip": null,
  "total": null,
  "raw_text": "an F\n— waar '",
- "checksum": null,
- "runtime_s": 0.45486845797768183,
+ "checksum": "unchecked",
+ "runtime_s": 0.4548718750011176,
  "rectify_info": {
   "fallback": true,
   "quad": null,

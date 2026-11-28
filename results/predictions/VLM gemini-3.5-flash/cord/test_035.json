@@ -26,6 +26,6 @@
  "tip": null,
  "total": 54000.0,
  "raw_text": "2 TWIST DONUT 18,000\n1 BANANA DONUT 11,000\n1 CREAMCHEESE BREAD 13,000\n1 FRANKFRUT SAUSAGE ROLL 12,000\nTOTAL 54,000\nCASH 104,000\nCHANGE 50,000",
- "checksum": null,
+ "checksum": "pass",
  "runtime_s": 7.07576949999202
 }

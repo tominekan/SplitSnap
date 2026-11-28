@@ -16,8 +16,8 @@
  "tip": null,
  "total": 88000.0,
  "raw_text": "Kad\nLemon Tea (L) 25. 28. 000 000\nMike & Ike Or iginal 28. 00O\nMike & Berry 7 . 000\nRoti Keju Manis:\nTOTAL BB, 000\n88, 000 ,\nCASH\nCHANGED",
- "checksum": null,
- "runtime_s": 4.165803500000038,
+ "checksum": "fail",
+ "runtime_s": 4.165883751047659,
  "rectify_info": {
   "fallback": false,
   "quad": [

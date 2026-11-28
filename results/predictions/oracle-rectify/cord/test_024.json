@@ -5,8 +5,8 @@
  "tip": null,
  "total": 118000.0,
  "raw_text": "Total. Rp.118.000\nDehet Card 142,000\nper ee",
- "checksum": null,
- "runtime_s": 0.2922641659542933,
+ "checksum": "unchecked",
+ "runtime_s": 0.292514749802649,
  "rectify_info": {
   "fallback": true,
   "quad": null,
