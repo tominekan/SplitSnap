@@ -186,3 +186,15 @@ Ranked by expected impact versus effort. Inputs: the ablation table (`results/su
 5. **Checksum-guided correction and smarter field selection** (revisits D16, D10). Low-medium effort. Use the arithmetic identities to choose among alternative readings (e.g. a misread digit in one item, or which of several "total" lines to keep) instead of first-occurrence rules. Expected impact is limited on CORD (ground truth passes only 54%), likely larger on US receipts. Test: field accuracy and checksum pass rate on SRD/CORD test.
 
 Also worth doing before trusting any of the above: re-run the preprocessing selection with 3 validation seeds (D13), since the winner changed between two runs.
+
+## D22. Midterm iteration 7: payment-line filter in the layout parser
+- Decision: in `parse_layout` (default `payment_filter="both"`), (a) a priced row containing a payment word (cash, change, tendered, visa, mastercard, amex, discover, debit, payment, ...) is never an item; a word matches if it is within one letter in length of the keyword and at least 75% similar (rapidfuzz ratio), so 'Chanqe' and 'VlSA' match and 'Cashew' does not; (b) priced rows after the total row are not items.
+- Why: the demo showed payment lines becoming items. Chosen on the 30 hand-labeled SRD validation receipts: item F1 0.476 (v2) / 0.478 (fuzzy) / 0.498 (after total) / 0.498 (both); 'both' tied for best and covers misread payment words before the total.
+- Tradeoffs: on the 20 hand-labeled SRD test receipts the fuzzy rule dropped 2 of 91 genuine items (F1 0.509 -> 0.503); CORD test precision 0.611 -> 0.654, F1 0.512 -> 0.523. On SRD validation receipt 1026 a junk 'TIME 19.24' item after the total had steered the '$'-misread tie-break to the right total; without it total accuracy fell 0.567 -> 0.533 (one receipt). The resolve() fallback when there is no arithmetic evidence should be revisited.
+- Evidence: `results/midterm_iterations.md` (`python src/midterm_eval.py --test`). `results/summary.md` and `results/predictions/` were produced before this change and were not regenerated.
+
+## D23. Midterm iteration 8: three-state checksum
+- Decision: `checksum3` in `src/midterm_eval.py` returns pass / fail / unchecked. A missing subtotal is derived from the items (items + tax + tip = total), the discount field is subtracted when present, and a receipt with no total (or no subtotal and no items) is 'unchecked', meaning needs review, never a silent pass.
+- Why: the old checksum returned None whenever the subtotal was missing, which an interface would show as no warning.
+- Tradeoffs: the derived-subtotal pass is weaker evidence (one identity instead of two): on CORD test, pass precision 1.00 -> 0.96 and wrong totals flagged 1.00 -> 0.98, while receipts with a definite verdict rose 22% -> 49% and passes 12% -> 27%. Not yet wired into `pipeline.py`'s saved predictions.
+- Evidence: `results/midterm_iterations.md`.

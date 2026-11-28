@@ -19,6 +19,9 @@
    - a price split into three tokens ('27 . 48') is joined; on subtotal/tax/tip/total rows a decimal
      point read as a space or junk ('$13 03', '$88 _ 62') is accepted;
    - 'UB TOTAL' (subtotal with the S dropped) is not taken as the total.
+6. Payment-line filter (midterm iteration, DECISIONS.md D22): payment and tender rows (cash, change,
+   card, tendered, ...) are never items, matched fuzzily so OCR misreads ('Chanqe', 'VlSA') are caught,
+   and priced rows after the total row are not items (they are payment, change or tip lines).
 """
 import re
 
@@ -106,6 +109,18 @@ def find_price(tokens, currency):
     return (cands[0], i) if cands else (None, None)
 
 
+PAYMENT_KEYWORDS = ["cash", "change", "tendered", "tender", "visa", "mastercard", "amex",
+                    "americanexpress", "discover", "creditcard", "debit", "payment", "chng"]
+
+
+def is_payment(text):
+    """Payment / tender row, robust to OCR errors: a word within one letter in length of a payment keyword
+    and at least 75% similar to it ('Chanqe', 'VlSA'); a longer word such as 'Cashew' does not match."""
+    words = [re.sub(r"[^a-z]", "", w) for w in text.lower().replace("|", "l").split()]
+    return any(w == kw or (len(w) >= 4 and len(kw) >= 4 and abs(len(w) - len(kw)) <= 1 and fuzz.ratio(w, kw) >= 75)
+               for w in words for kw in PAYMENT_KEYWORDS)
+
+
 FUZZY_KEYWORDS = [  # letters-only keyword, field; checked in order (subtotal before total)
     ("subtotal", "subtotal"), ("balancedue", "total"), ("amountdue", "total"), ("amtdue", "total"),
     ("grandtotal", "total"), ("total", "total"),
@@ -141,8 +156,10 @@ def name_tokens(tokens):
     return [t for t in tokens if re.search(r"[A-Za-z]{2,}", t) or (re.search(r"[A-Za-z]", t) and len(t) <= 3)]
 
 
-def parse_layout(words, currency, raw_text="", tol=ROW_TOL):
+def parse_layout(words, currency, raw_text="", tol=ROW_TOL, payment_filter="both"):
+    """payment_filter: 'none' (parser v2), 'fuzzy' (payment keywords), 'after_total', or 'both'."""
     out = empty_result(raw_text)
+    seen_total = False
     rows = [[w["text"] for w in r] for r in group_rows(words, tol)]
     pending_name = None  # previous text-only row, waiting for a price row
     field_cands = {}
@@ -159,6 +176,7 @@ def parse_layout(words, currency, raw_text="", tol=ROW_TOL):
                     cands = nxt
             if cands and kind not in field_cands:
                 field_cands[kind] = cands
+            seen_total = seen_total or (kind == "total" and bool(cands))
             pending_name = None
             continue
         if kind == "skip":
@@ -167,6 +185,10 @@ def parse_layout(words, currency, raw_text="", tol=ROW_TOL):
         if amount is None:
             nm = name_tokens(toks)
             pending_name = (toks, nm) if len("".join(nm)) >= 2 else pending_name
+            continue
+        if (payment_filter in ("fuzzy", "both") and is_payment(text)) or \
+                (payment_filter in ("after_total", "both") and seen_total):
+            pending_name = None
             continue
         left = toks[:pi]
         qty = 1
