@@ -1,0 +1,42 @@
+{
+ "subtotal": 14.85,
+ "discount": null,
+ "tax": 0.15,
+ "tip": 1.56,
+ "total": 16.56,
+ "tip_handwritten": null,
+ "id": "1173",
+ "status": "done",
+ "items": [
+  {
+   "name": "Bottled Water",
+   "qty": 1,
+   "price": 2.45
+  },
+  {
+   "name": "Add Pollo Taco",
+   "qty": 1,
+   "price": 4.95
+  },
+  {
+   "name": "Add Carnitas Taco",
+   "qty": 1,
+   "price": 4.95
+  },
+  {
+   "name": "Sour Cream",
+   "qty": 1,
+   "price": 1.25
+  },
+  {
+   "name": "Chihuahua Cheese",
+   "qty": 1,
+   "price": 1.25
+  }
+ ],
+ "flags": [],
+ "notes": "",
+ "guide_version": 2,
+ "prefill_source": "transcription",
+ "labeled_at": "2026-11-28T03:13:29+00:00"
+}

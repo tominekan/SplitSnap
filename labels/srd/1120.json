@@ -1,0 +1,32 @@
+{
+ "subtotal": 21.55,
+ "discount": null,
+ "tax": 1.91,
+ "tip": null,
+ "total": 23.46,
+ "tip_handwritten": null,
+ "id": "1120",
+ "status": "done",
+ "items": [
+  {
+   "name": "Vegetable Roll",
+   "qty": 1,
+   "price": 0.0
+  },
+  {
+   "name": "L35.Sesame chicken",
+   "qty": 2,
+   "price": 13.9
+  },
+  {
+   "name": "L)Veg Spare Ribs .BBS",
+   "qty": 1,
+   "price": 7.65
+  }
+ ],
+ "flags": [],
+ "notes": "",
+ "guide_version": 2,
+ "prefill_source": "transcription",
+ "labeled_at": "2026-11-28T02:47:38+00:00"
+}

@@ -1,0 +1,42 @@
+{
+ "subtotal": 22.98,
+ "discount": null,
+ "tax": 1.61,
+ "tip": 3.45,
+ "total": 28.04,
+ "tip_handwritten": null,
+ "id": "1040",
+ "status": "done",
+ "items": [
+  {
+   "name": "Chicken Fried Rice And Egg",
+   "qty": 1,
+   "price": 7.99
+  },
+  {
+   "name": "California Tropic And Miso",
+   "qty": 1,
+   "price": 7.99
+  },
+  {
+   "name": "Add Two Tostones",
+   "qty": 1,
+   "price": 1.0
+  },
+  {
+   "name": "Sprite",
+   "qty": 1,
+   "price": 2.5
+  },
+  {
+   "name": "Perrier Sparkling Water",
+   "qty": 1,
+   "price": 3.5
+  }
+ ],
+ "flags": [],
+ "notes": "",
+ "guide_version": 2,
+ "prefill_source": "transcription",
+ "labeled_at": "2026-11-28T01:23:43+00:00"
+}

@@ -1,0 +1,47 @@
+{
+ "subtotal": 69.5,
+ "discount": null,
+ "tax": 6.0,
+ "tip": null,
+ "total": 75.5,
+ "tip_handwritten": null,
+ "id": "1071",
+ "status": "done",
+ "items": [
+  {
+   "name": "Quesadilla",
+   "qty": 1,
+   "price": 11.0
+  },
+  {
+   "name": "Pot Roast",
+   "qty": 1,
+   "price": 18.0
+  },
+  {
+   "name": "Fish An Chips",
+   "qty": 1,
+   "price": 16.0
+  },
+  {
+   "name": "Side Salad",
+   "qty": 1,
+   "price": 4.0
+  },
+  {
+   "name": "Dft Shock top",
+   "qty": 1,
+   "price": 5.5
+  },
+  {
+   "name": "Dft Guiness",
+   "qty": 2,
+   "price": 15.0
+  }
+ ],
+ "flags": [],
+ "notes": "",
+ "guide_version": 2,
+ "prefill_source": "transcription",
+ "labeled_at": "2026-11-28T01:39:23+00:00"
+}

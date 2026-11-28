@@ -1,0 +1,57 @@
+{
+ "subtotal": 43.0,
+ "discount": null,
+ "tax": 2.58,
+ "tip": null,
+ "total": 45.58,
+ "tip_handwritten": null,
+ "id": "1019",
+ "status": "done",
+ "items": [
+  {
+   "name": "Ultra",
+   "qty": 1,
+   "price": 2.5
+  },
+  {
+   "name": "Bells Draft",
+   "qty": 1,
+   "price": 5.0
+  },
+  {
+   "name": "Cheese Bread",
+   "qty": 1,
+   "price": 6.0
+  },
+  {
+   "name": "APPS OUT FIRST",
+   "qty": 1,
+   "price": 0.0
+  },
+  {
+   "name": "Caprese",
+   "qty": 1,
+   "price": 7.0
+  },
+  {
+   "name": "SALAD OUT FIRST",
+   "qty": 1,
+   "price": 0.0
+  },
+  {
+   "name": "Reg Carnivore (s)",
+   "qty": 1,
+   "price": 12.5
+  },
+  {
+   "name": "Reg Margherita (s)",
+   "qty": 1,
+   "price": 10.0
+  }
+ ],
+ "flags": [],
+ "notes": "",
+ "guide_version": 2,
+ "prefill_source": "transcription",
+ "labeled_at": "2026-11-20T02:04:38+00:00"
+}

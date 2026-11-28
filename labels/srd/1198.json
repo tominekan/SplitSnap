@@ -1,0 +1,57 @@
+{
+ "subtotal": 142.0,
+ "discount": null,
+ "tax": 12.78,
+ "tip": null,
+ "total": 154.78,
+ "tip_handwritten": null,
+ "id": "1198",
+ "status": "done",
+ "items": [
+  {
+   "name": "Avion Silver RX",
+   "qty": 1,
+   "price": 16.0
+  },
+  {
+   "name": "1 1 Staub",
+   "qty": 1,
+   "price": 0.0
+  },
+  {
+   "name": "Avion Silver RX",
+   "qty": 1,
+   "price": 16.0
+  },
+  {
+   "name": "DA Delmonico 14",
+   "qty": 1,
+   "price": 62.0
+  },
+  {
+   "name": "Truffle Fries",
+   "qty": 1,
+   "price": 13.0
+  },
+  {
+   "name": "Mac/Cheese",
+   "qty": 1,
+   "price": 12.0
+  },
+  {
+   "name": "Asparagus",
+   "qty": 1,
+   "price": 13.0
+  },
+  {
+   "name": "BAKED COOKIE",
+   "qty": 1,
+   "price": 10.0
+  }
+ ],
+ "flags": [],
+ "notes": "",
+ "guide_version": 2,
+ "prefill_source": "transcription",
+ "labeled_at": "2026-11-28T03:27:37+00:00"
+}

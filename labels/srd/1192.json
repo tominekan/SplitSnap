@@ -1,0 +1,37 @@
+{
+ "subtotal": 33.9,
+ "discount": null,
+ "tax": 3.39,
+ "tip": null,
+ "total": 37.29,
+ "tip_handwritten": null,
+ "id": "1192",
+ "status": "done",
+ "items": [
+  {
+   "name": "CHICK TEND AP",
+   "qty": 1,
+   "price": 9.95
+  },
+  {
+   "name": "RIBS 1/2 ST",
+   "qty": 1,
+   "price": 18.95
+  },
+  {
+   "name": "BRG DELUXE",
+   "qty": 1,
+   "price": 14.95
+  },
+  {
+   "name": "K TIMING",
+   "qty": 1,
+   "price": 9.95
+  }
+ ],
+ "flags": [],
+ "notes": "",
+ "guide_version": 2,
+ "prefill_source": "none",
+ "labeled_at": "2026-11-28T03:22:57+00:00"
+}

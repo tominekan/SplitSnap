@@ -1,0 +1,37 @@
+{
+ "id": "1081",
+ "status": "done",
+ "items": [
+  {
+   "name": "Chicken Torta",
+   "qty": 1,
+   "price": 6.5
+  },
+  {
+   "name": "Horchata",
+   "qty": 1,
+   "price": 0.0
+  },
+  {
+   "name": "MD",
+   "qty": 1,
+   "price": 2.0
+  },
+  {
+   "name": "Custom Item",
+   "qty": 1,
+   "price": 0.5
+  }
+ ],
+ "subtotal": 9.0,
+ "tax": 0.97,
+ "tip": null,
+ "total": 9.97,
+ "tip_handwritten": null,
+ "flags": [],
+ "notes": "",
+ "guide_version": 2,
+ "prefill_source": "transcription",
+ "labeled_at": "2026-10-26T21:41:45+00:00",
+ "discount": null
+}

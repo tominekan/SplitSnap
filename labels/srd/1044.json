@@ -1,0 +1,22 @@
+{
+ "subtotal": 9.99,
+ "discount": null,
+ "tax": 0.95,
+ "tip": null,
+ "total": 10.94,
+ "tip_handwritten": null,
+ "id": "1044",
+ "status": "done",
+ "items": [
+  {
+   "name": "19PC LT",
+   "qty": 1,
+   "price": 9.99
+  }
+ ],
+ "flags": [],
+ "notes": "",
+ "guide_version": 2,
+ "prefill_source": "transcription",
+ "labeled_at": "2026-11-28T01:26:33+00:00"
+}

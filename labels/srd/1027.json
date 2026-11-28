@@ -1,0 +1,42 @@
+{
+ "subtotal": 42.75,
+ "discount": 3.3,
+ "tax": 1.86,
+ "tip": null,
+ "total": 41.31,
+ "tip_handwritten": 3.0,
+ "id": "1027",
+ "status": "done",
+ "items": [
+  {
+   "name": "Green Salad",
+   "qty": 1,
+   "price": 8.0
+  },
+  {
+   "name": "Wagyu Cheeseburger",
+   "qty": 1,
+   "price": 19.0
+  },
+  {
+   "name": "Garlic Fries",
+   "qty": 1,
+   "price": 2.0
+  },
+  {
+   "name": "Drink of the Day",
+   "qty": 1,
+   "price": 9.75
+  },
+  {
+   "name": "Tea",
+   "qty": 1,
+   "price": 4.0
+  }
+ ],
+ "flags": [],
+ "notes": "",
+ "guide_version": 2,
+ "prefill_source": "transcription",
+ "labeled_at": "2026-11-28T01:04:02+00:00"
+}

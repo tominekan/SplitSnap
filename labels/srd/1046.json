@@ -1,0 +1,37 @@
+{
+ "subtotal": 30.6,
+ "discount": null,
+ "tax": 2.14,
+ "tip": 6.12,
+ "total": 38.86,
+ "tip_handwritten": null,
+ "id": "1046",
+ "status": "done",
+ "items": [
+  {
+   "name": "Vanilla Bean",
+   "qty": 2,
+   "price": 12.0
+  },
+  {
+   "name": "Classic Burger 4oz",
+   "qty": 1,
+   "price": 8.0
+  },
+  {
+   "name": "Route 66 Burger 8oz",
+   "qty": 1,
+   "price": 14.0
+  },
+  {
+   "name": "10%",
+   "qty": 1,
+   "price": -3.4
+  }
+ ],
+ "flags": [],
+ "notes": "",
+ "guide_version": 2,
+ "prefill_source": "transcription",
+ "labeled_at": "2026-11-28T01:29:20+00:00"
+}

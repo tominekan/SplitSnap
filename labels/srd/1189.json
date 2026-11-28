@@ -1,0 +1,32 @@
+{
+ "subtotal": 25.3,
+ "discount": null,
+ "tax": 1.78,
+ "tip": null,
+ "total": 27.08,
+ "tip_handwritten": null,
+ "id": "1189",
+ "status": "done",
+ "items": [
+  {
+   "name": "WATER",
+   "qty": 2,
+   "price": 0.0
+  },
+  {
+   "name": "ENCH VERDE",
+   "qty": 1,
+   "price": 12.5
+  },
+  {
+   "name": "ENCH MANUEL",
+   "qty": 1,
+   "price": 12.8
+  }
+ ],
+ "flags": [],
+ "notes": "",
+ "guide_version": 2,
+ "prefill_source": "transcription",
+ "labeled_at": "2026-11-28T03:18:04+00:00"
+}

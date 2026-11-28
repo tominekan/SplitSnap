@@ -1,0 +1,57 @@
+{
+ "subtotal": 24.25,
+ "discount": null,
+ "tax": 2.13,
+ "tip": null,
+ "total": 26.38,
+ "tip_handwritten": null,
+ "id": "1035",
+ "status": "done",
+ "items": [
+  {
+   "name": "Coffee",
+   "qty": 1,
+   "price": 1.45
+  },
+  {
+   "name": "Tea",
+   "qty": 1,
+   "price": 1.45
+  },
+  {
+   "name": "Waffle",
+   "qty": 1,
+   "price": 5.5
+  },
+  {
+   "name": "Old Fashion French Toast",
+   "qty": 1,
+   "price": 4.5
+  },
+  {
+   "name": "Side Home Fries",
+   "qty": 1,
+   "price": 2.95
+  },
+  {
+   "name": "Banana",
+   "qty": 1,
+   "price": 2.95
+  },
+  {
+   "name": "Whipped Cream",
+   "qty": 1,
+   "price": 2.5
+  },
+  {
+   "name": "W/ 2 EGGS",
+   "qty": 1,
+   "price": 2.95
+  }
+ ],
+ "flags": [],
+ "notes": "",
+ "guide_version": 2,
+ "prefill_source": "transcription",
+ "labeled_at": "2026-11-28T01:19:56+00:00"
+}

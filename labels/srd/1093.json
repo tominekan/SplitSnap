@@ -1,0 +1,37 @@
+{
+ "subtotal": null,
+ "discount": null,
+ "tax": 2.37,
+ "tip": null,
+ "total": 38.23,
+ "tip_handwritten": null,
+ "id": "1093",
+ "status": "done",
+ "items": [
+  {
+   "name": "5 5 WING COMBO",
+   "qty": 1,
+   "price": 9.99
+  },
+  {
+   "name": "11/ POP SHRMP/COMBO",
+   "qty": 1,
+   "price": 8.49
+  },
+  {
+   "name": "#6 3 TENDER ML",
+   "qty": 1,
+   "price": 8.69
+  },
+  {
+   "name": "#6 3 TENDER ML",
+   "qty": 1,
+   "price": 8.69
+  }
+ ],
+ "flags": [],
+ "notes": "",
+ "guide_version": 2,
+ "prefill_source": "transcription",
+ "labeled_at": "2026-11-28T01:54:13+00:00"
+}

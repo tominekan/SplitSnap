@@ -1,0 +1,42 @@
+{
+ "subtotal": 63.0,
+ "discount": null,
+ "tax": 5.99,
+ "tip": null,
+ "total": 68.99,
+ "tip_handwritten": null,
+ "id": "1128",
+ "status": "done",
+ "items": [
+  {
+   "name": "Classic Michelada",
+   "qty": 1,
+   "price": 12.0
+  },
+  {
+   "name": "Classic Michelada",
+   "qty": 1,
+   "price": 12.0
+  },
+  {
+   "name": "Don Julio Anejo",
+   "qty": 1,
+   "price": 15.0
+  },
+  {
+   "name": "Classic Michelada",
+   "qty": 1,
+   "price": 12.0
+  },
+  {
+   "name": "Balam Madurado",
+   "qty": 1,
+   "price": 12.0
+  }
+ ],
+ "flags": [],
+ "notes": "",
+ "guide_version": 2,
+ "prefill_source": "transcription",
+ "labeled_at": "2026-11-28T02:49:41+00:00"
+}

@@ -1,0 +1,37 @@
+{
+ "subtotal": 74.7,
+ "discount": null,
+ "tax": 6.0,
+ "tip": 2.8,
+ "total": 83.5,
+ "tip_handwritten": null,
+ "id": "1060",
+ "status": "done",
+ "items": [
+  {
+   "name": "Gl Karma Cab Sauv",
+   "qty": 1,
+   "price": 12.0
+  },
+  {
+   "name": "Gl Douglass Green SB",
+   "qty": 1,
+   "price": 11.0
+  },
+  {
+   "name": "PKLI Green Curry Scallops",
+   "qty": 1,
+   "price": 27.95
+  },
+  {
+   "name": "PKLI Piri Piri Chicken",
+   "qty": 1,
+   "price": 23.75
+  }
+ ],
+ "flags": [],
+ "notes": "",
+ "guide_version": 2,
+ "prefill_source": "transcription",
+ "labeled_at": "2026-11-28T01:35:36+00:00"
+}

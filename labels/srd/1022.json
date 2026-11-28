@@ -1,0 +1,22 @@
+{
+ "subtotal": 29.88,
+ "discount": null,
+ "tax": 3.01,
+ "tip": 4.48,
+ "total": 37.37,
+ "tip_handwritten": null,
+ "id": "1022",
+ "status": "done",
+ "items": [
+  {
+   "name": "WEEKDAY DINNER $29.88",
+   "qty": 1,
+   "price": 29.88
+  }
+ ],
+ "flags": [],
+ "notes": "",
+ "guide_version": 2,
+ "prefill_source": "transcription",
+ "labeled_at": "2026-11-28T00:57:01+00:00"
+}

@@ -1,0 +1,27 @@
+{
+ "subtotal": 11.88,
+ "discount": null,
+ "tax": 1.19,
+ "tip": null,
+ "total": 13.07,
+ "tip_handwritten": null,
+ "id": "1148",
+ "status": "done",
+ "items": [
+  {
+   "name": "Combo",
+   "qty": 1,
+   "price": 6.79
+  },
+  {
+   "name": "Prem Dog Combo",
+   "qty": 1,
+   "price": 5.09
+  }
+ ],
+ "flags": [],
+ "notes": "",
+ "guide_version": 2,
+ "prefill_source": "transcription",
+ "labeled_at": "2026-11-20T01:39:46+00:00"
+}

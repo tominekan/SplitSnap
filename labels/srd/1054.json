@@ -1,0 +1,52 @@
+{
+ "subtotal": 51.25,
+ "discount": null,
+ "tax": 5.25,
+ "tip": null,
+ "total": 56.5,
+ "tip_handwritten": null,
+ "id": "1054",
+ "status": "done",
+ "items": [
+  {
+   "name": "HB",
+   "qty": 1,
+   "price": 4.0
+  },
+  {
+   "name": "French Fries x 2",
+   "qty": 1,
+   "price": 5.0
+  },
+  {
+   "name": "Turkey Burger",
+   "qty": 1,
+   "price": 8.85
+  },
+  {
+   "name": "HB",
+   "qty": 1,
+   "price": 8.35
+  },
+  {
+   "name": "CAx2",
+   "qty": 1,
+   "price": 15.7
+  },
+  {
+   "name": "CB",
+   "qty": 1,
+   "price": 5.0
+  },
+  {
+   "name": "Chill Fries",
+   "qty": 1,
+   "price": 4.35
+  }
+ ],
+ "flags": [],
+ "notes": "",
+ "guide_version": 2,
+ "prefill_source": "transcription",
+ "labeled_at": "2026-11-28T01:32:28+00:00"
+}

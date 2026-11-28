@@ -1,0 +1,52 @@
+{
+ "subtotal": 49.5,
+ "discount": null,
+ "tax": 4.7,
+ "tip": null,
+ "total": 54.2,
+ "tip_handwritten": null,
+ "id": "1179",
+ "status": "done",
+ "items": [
+  {
+   "name": "Lamb Burger",
+   "qty": 1,
+   "price": 13.0
+  },
+  {
+   "name": "Kids Grilled Cheese",
+   "qty": 1,
+   "price": 5.0
+  },
+  {
+   "name": "Kids Fries",
+   "qty": 1,
+   "price": 3.0
+  },
+  {
+   "name": "Sweet Potato Fries",
+   "qty": 1,
+   "price": 8.0
+  },
+  {
+   "name": "Kids Cheeseburger",
+   "qty": 1,
+   "price": 7.0
+  },
+  {
+   "name": "Beef Burger",
+   "qty": 1,
+   "price": 10.0
+  },
+  {
+   "name": "Sides",
+   "qty": 1,
+   "price": 3.5
+  }
+ ],
+ "flags": [],
+ "notes": "",
+ "guide_version": 2,
+ "prefill_source": "transcription",
+ "labeled_at": "2026-11-28T03:14:54+00:00"
+}

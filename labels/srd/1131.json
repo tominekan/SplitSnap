@@ -1,0 +1,47 @@
+{
+ "subtotal": 25.85,
+ "discount": null,
+ "tax": 2.46,
+ "tip": null,
+ "total": 28.31,
+ "tip_handwritten": null,
+ "id": "1131",
+ "status": "done",
+ "items": [
+  {
+   "name": "MISC",
+   "qty": 1,
+   "price": 0.01
+  },
+  {
+   "name": "B CHZ B SPC",
+   "qty": 1,
+   "price": 8.8
+  },
+  {
+   "name": "F FRIES - LRG",
+   "qty": 1,
+   "price": 3.66
+  },
+  {
+   "name": "F FRIES - LRG",
+   "qty": 1,
+   "price": 3.66
+  },
+  {
+   "name": "PREM MED DRINK",
+   "qty": 1,
+   "price": 2.15
+  },
+  {
+   "name": "CHZ BURGER SPEC",
+   "qty": 1,
+   "price": 7.57
+  }
+ ],
+ "flags": [],
+ "notes": "",
+ "guide_version": 2,
+ "prefill_source": "transcription",
+ "labeled_at": "2026-11-28T02:50:32+00:00"
+}

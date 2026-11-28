@@ -1,0 +1,32 @@
+{
+ "subtotal": 11.24,
+ "discount": null,
+ "tax": 0.79,
+ "tip": null,
+ "total": 12.03,
+ "tip_handwritten": null,
+ "id": "1180",
+ "status": "done",
+ "items": [
+  {
+   "name": "Chips y Salsa",
+   "qty": 1,
+   "price": 4.95
+  },
+  {
+   "name": "Red Bull",
+   "qty": 1,
+   "price": 3.5
+  },
+  {
+   "name": "Soft Drink",
+   "qty": 1,
+   "price": 2.79
+  }
+ ],
+ "flags": [],
+ "notes": "",
+ "guide_version": 2,
+ "prefill_source": "transcription",
+ "labeled_at": "2026-11-28T03:15:23+00:00"
+}

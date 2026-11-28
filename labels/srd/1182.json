@@ -1,0 +1,22 @@
+{
+ "subtotal": 40.0,
+ "discount": null,
+ "tax": 3.6,
+ "tip": 7.2,
+ "total": 50.8,
+ "tip_handwritten": null,
+ "id": "1182",
+ "status": "done",
+ "items": [
+  {
+   "name": "SOBE MOJITO'S",
+   "qty": 4,
+   "price": 40.0
+  }
+ ],
+ "flags": [],
+ "notes": "",
+ "guide_version": 2,
+ "prefill_source": "transcription",
+ "labeled_at": "2026-11-28T03:16:40+00:00"
+}

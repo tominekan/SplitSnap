@@ -1,0 +1,22 @@
+{
+ "subtotal": 5.99,
+ "discount": null,
+ "tax": 0.57,
+ "tip": null,
+ "total": 6.56,
+ "tip_handwritten": null,
+ "id": "1082",
+ "status": "done",
+ "items": [
+  {
+   "name": "Chole Samosa *** TO GO ***",
+   "qty": 1,
+   "price": 5.99
+  }
+ ],
+ "flags": [],
+ "notes": "",
+ "guide_version": 2,
+ "prefill_source": "transcription",
+ "labeled_at": "2026-11-28T01:47:42+00:00"
+}

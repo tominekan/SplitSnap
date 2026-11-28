@@ -1,0 +1,22 @@
+{
+ "subtotal": 17.8,
+ "discount": null,
+ "tax": null,
+ "tip": null,
+ "total": 17.8,
+ "tip_handwritten": null,
+ "id": "1038",
+ "status": "done",
+ "items": [
+  {
+   "name": "Tota",
+   "qty": 1,
+   "price": 17.8
+  }
+ ],
+ "flags": [],
+ "notes": "",
+ "guide_version": 2,
+ "prefill_source": "transcription",
+ "labeled_at": "2026-11-28T01:23:34+00:00"
+}

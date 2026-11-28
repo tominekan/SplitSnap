@@ -1,0 +1,32 @@
+{
+ "subtotal": 51.9,
+ "discount": null,
+ "tax": 4.48,
+ "tip": null,
+ "total": 56.38,
+ "tip_handwritten": null,
+ "id": "1104",
+ "status": "done",
+ "items": [
+  {
+   "name": "Red Sangria Glass",
+   "qty": 2,
+   "price": 14.0
+  },
+  {
+   "name": "4-COMBO FAJITAS",
+   "qty": 1,
+   "price": 22.95
+  },
+  {
+   "name": "34-BURRITO SUPREME",
+   "qty": 1,
+   "price": 14.95
+  }
+ ],
+ "flags": [],
+ "notes": "",
+ "guide_version": 2,
+ "prefill_source": "transcription",
+ "labeled_at": "2026-11-28T02:00:37+00:00"
+}

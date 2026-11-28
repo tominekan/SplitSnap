@@ -1,0 +1,47 @@
+{
+ "subtotal": 108.8,
+ "discount": null,
+ "tax": 9.66,
+ "tip": null,
+ "total": 118.46,
+ "tip_handwritten": 35.54,
+ "id": "1190",
+ "status": "done",
+ "items": [
+  {
+   "name": "Onion Bhajia",
+   "qty": 1,
+   "price": 5.95
+  },
+  {
+   "name": "Lamb Vindaloo",
+   "qty": 1,
+   "price": 14.95
+  },
+  {
+   "name": "Konkan Fish Curry",
+   "qty": 1,
+   "price": 16.95
+  },
+  {
+   "name": "Shrimp Briyani",
+   "qty": 1,
+   "price": 16.95
+  },
+  {
+   "name": "Hess Cabernet",
+   "qty": 1,
+   "price": 50.0
+  },
+  {
+   "name": "Garlic Naan",
+   "qty": 1,
+   "price": 4.0
+  }
+ ],
+ "flags": [],
+ "notes": "",
+ "guide_version": 2,
+ "prefill_source": "transcription",
+ "labeled_at": "2026-11-28T03:19:23+00:00"
+}

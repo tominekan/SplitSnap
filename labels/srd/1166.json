@@ -1,0 +1,32 @@
+{
+ "subtotal": 38.95,
+ "discount": null,
+ "tax": 3.21,
+ "tip": null,
+ "total": 42.16,
+ "tip_handwritten": null,
+ "id": "1166",
+ "status": "done",
+ "items": [
+  {
+   "name": "Side Craw Etouffee 4oz",
+   "qty": 1,
+   "price": 10.98
+  },
+  {
+   "name": "Pan Seared Tilapia",
+   "qty": 1,
+   "price": 21.99
+  },
+  {
+   "name": "Tea",
+   "qty": 2,
+   "price": 5.98
+  }
+ ],
+ "flags": [],
+ "notes": "",
+ "guide_version": 2,
+ "prefill_source": "transcription",
+ "labeled_at": "2026-11-28T03:09:31+00:00"
+}

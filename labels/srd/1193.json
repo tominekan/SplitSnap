@@ -1,0 +1,42 @@
+{
+ "subtotal": 17.77,
+ "discount": null,
+ "tax": 1.42,
+ "tip": 0.0,
+ "total": 19.19,
+ "tip_handwritten": null,
+ "id": "1193",
+ "status": "done",
+ "items": [
+  {
+   "name": "TRIO- POT PIE @ 9.99",
+   "qty": 2,
+   "price": 19.98
+  },
+  {
+   "name": "C- PIE SLICE",
+   "qty": 2,
+   "price": 0.0
+  },
+  {
+   "name": "NO BEVERAGE",
+   "qty": 1,
+   "price": 0.0
+  },
+  {
+   "name": "SOFT DRINK",
+   "qty": 1,
+   "price": 2.79
+  },
+  {
+   "name": "BDAY CLUB $5",
+   "qty": 1,
+   "price": -5.0
+  }
+ ],
+ "flags": [],
+ "notes": "",
+ "guide_version": 2,
+ "prefill_source": "transcription",
+ "labeled_at": "2026-11-28T03:23:35+00:00"
+}

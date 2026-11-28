@@ -1,0 +1,42 @@
+{
+ "subtotal": 44.94,
+ "discount": 8.99,
+ "tax": 2.98,
+ "tip": 8.09,
+ "total": 47.02,
+ "tip_handwritten": null,
+ "id": "1020",
+ "status": "done",
+ "items": [
+  {
+   "name": "Dal Fry",
+   "qty": 1,
+   "price": 10.99
+  },
+  {
+   "name": "Paneer Butter Masala",
+   "qty": 1,
+   "price": 12.99
+  },
+  {
+   "name": "rice",
+   "qty": 2,
+   "price": 3.98
+  },
+  {
+   "name": "Deccan Special Biryani",
+   "qty": 1,
+   "price": 14.99
+  },
+  {
+   "name": "rice",
+   "qty": 1,
+   "price": 1.99
+  }
+ ],
+ "flags": [],
+ "notes": "",
+ "guide_version": 2,
+ "prefill_source": "transcription",
+ "labeled_at": "2026-11-20T02:06:31+00:00"
+}

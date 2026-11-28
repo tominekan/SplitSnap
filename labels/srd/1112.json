@@ -1,0 +1,32 @@
+{
+ "subtotal": 143.0,
+ "discount": null,
+ "tax": 12.87,
+ "tip": 28.6,
+ "total": 184.47,
+ "tip_handwritten": null,
+ "id": "1112",
+ "status": "done",
+ "items": [
+  {
+   "name": "FBD BLUE MARGARI",
+   "qty": 2,
+   "price": 110.0
+  },
+  {
+   "name": "CHEESE BURGER",
+   "qty": 1,
+   "price": 14.5
+  },
+  {
+   "name": "CHICKEN MARSALA",
+   "qty": 1,
+   "price": 18.5
+  }
+ ],
+ "flags": [],
+ "notes": "",
+ "guide_version": 2,
+ "prefill_source": "transcription",
+ "labeled_at": "2026-11-20T01:11:02+00:00"
+}

@@ -1,0 +1,32 @@
+{
+ "subtotal": 11.0,
+ "discount": null,
+ "tax": 0.91,
+ "tip": null,
+ "total": 11.91,
+ "tip_handwritten": null,
+ "id": "1178",
+ "status": "done",
+ "items": [
+  {
+   "name": "FREEBIRD",
+   "qty": 1,
+   "price": 5.5
+  },
+  {
+   "name": "ICE CREAM",
+   "qty": 1,
+   "price": 2.0
+  },
+  {
+   "name": "LONESTAR",
+   "qty": 1,
+   "price": 3.5
+  }
+ ],
+ "flags": [],
+ "notes": "",
+ "guide_version": 2,
+ "prefill_source": "transcription",
+ "labeled_at": "2026-11-28T03:14:44+00:00"
+}

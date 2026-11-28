@@ -1,0 +1,32 @@
+{
+ "subtotal": 117.0,
+ "discount": null,
+ "tax": null,
+ "tip": null,
+ "total": 117.0,
+ "tip_handwritten": null,
+ "id": "1165",
+ "status": "done",
+ "items": [
+  {
+   "name": "Ts Guac",
+   "qty": 1,
+   "price": 48.0
+  },
+  {
+   "name": "Grande Chicken",
+   "qty": 1,
+   "price": 64.0
+  },
+  {
+   "name": "Delivery Charge",
+   "qty": 1,
+   "price": 5.0
+  }
+ ],
+ "flags": [],
+ "notes": "",
+ "guide_version": 2,
+ "prefill_source": "transcription",
+ "labeled_at": "2026-11-28T03:09:15+00:00"
+}

@@ -1,0 +1,62 @@
+{
+ "subtotal": 131.0,
+ "discount": null,
+ "tax": 12.71,
+ "tip": null,
+ "total": 143.71,
+ "tip_handwritten": null,
+ "id": "1007",
+ "status": "done",
+ "items": [
+  {
+   "name": "Hamachi Collar",
+   "qty": 1,
+   "price": 12.0
+  },
+  {
+   "name": "Mega Poke Bowl",
+   "qty": 1,
+   "price": 17.0
+  },
+  {
+   "name": "Hamachi - Sashimi",
+   "qty": 1,
+   "price": 12.0
+  },
+  {
+   "name": "Maguro - Sashimi",
+   "qty": 1,
+   "price": 11.0
+  },
+  {
+   "name": "Salmon - Sashimi",
+   "qty": 1,
+   "price": 10.0
+  },
+  {
+   "name": "Hamachi Jalapeno",
+   "qty": 1,
+   "price": 12.0
+  },
+  {
+   "name": "Salmon Collar",
+   "qty": 1,
+   "price": 10.0
+  },
+  {
+   "name": "Escolar - Sashimi",
+   "qty": 1,
+   "price": 11.0
+  },
+  {
+   "name": "Sockeye Salmon - Sashimi",
+   "qty": 3,
+   "price": 36.0
+  }
+ ],
+ "flags": [],
+ "notes": "",
+ "guide_version": 2,
+ "prefill_source": "transcription",
+ "labeled_at": "2026-11-20T01:49:40+00:00"
+}

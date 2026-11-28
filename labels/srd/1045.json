@@ -1,0 +1,37 @@
+{
+ "subtotal": 20.78,
+ "discount": null,
+ "tax": 1.25,
+ "tip": null,
+ "total": 22.03,
+ "tip_handwritten": null,
+ "id": "1045",
+ "status": "done",
+ "items": [
+  {
+   "name": "Steak Cheese Egg Rolls (2)",
+   "qty": 1,
+   "price": 4.49
+  },
+  {
+   "name": "4 Wings w French Fries",
+   "qty": 1,
+   "price": 7.2
+  },
+  {
+   "name": "4 Wings w French Fries",
+   "qty": 1,
+   "price": 7.2
+  },
+  {
+   "name": "Homemade Half Half",
+   "qty": 1,
+   "price": 1.89
+  }
+ ],
+ "flags": [],
+ "notes": "",
+ "guide_version": 2,
+ "prefill_source": "transcription",
+ "labeled_at": "2026-11-28T01:28:24+00:00"
+}

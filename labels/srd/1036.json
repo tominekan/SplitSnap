@@ -1,0 +1,32 @@
+{
+ "subtotal": 48.85,
+ "discount": null,
+ "tax": 3.91,
+ "tip": null,
+ "total": 52.76,
+ "tip_handwritten": null,
+ "id": "1036",
+ "status": "done",
+ "items": [
+  {
+   "name": "Lump Crab & Spinach Dip",
+   "qty": 1,
+   "price": 15.95
+  },
+  {
+   "name": "Cajum Combo",
+   "qty": 1,
+   "price": 18.95
+  },
+  {
+   "name": "Lunch Shrimp & Andouille",
+   "qty": 1,
+   "price": 13.95
+  }
+ ],
+ "flags": [],
+ "notes": "",
+ "guide_version": 2,
+ "prefill_source": "transcription",
+ "labeled_at": "2026-11-28T01:21:00+00:00"
+}

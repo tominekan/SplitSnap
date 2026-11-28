@@ -1,0 +1,32 @@
+{
+ "subtotal": 4.67,
+ "discount": null,
+ "tax": 0.32,
+ "tip": null,
+ "total": 4.99,
+ "tip_handwritten": null,
+ "id": "1118",
+ "status": "done",
+ "items": [
+  {
+   "name": "Veggie Sandwich",
+   "qty": 1,
+   "price": 0.99
+  },
+  {
+   "name": "Small Fries",
+   "qty": 1,
+   "price": 1.89
+  },
+  {
+   "name": "Plain Potato",
+   "qty": 1,
+   "price": 1.79
+  }
+ ],
+ "flags": [],
+ "notes": "",
+ "guide_version": 2,
+ "prefill_source": "transcription",
+ "labeled_at": "2026-11-28T02:47:01+00:00"
+}

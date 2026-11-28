@@ -1,0 +1,32 @@
+{
+ "subtotal": 31.45,
+ "discount": null,
+ "tax": 1.89,
+ "tip": null,
+ "total": 33.34,
+ "tip_handwritten": null,
+ "id": "1160",
+ "status": "done",
+ "items": [
+  {
+   "name": "Sprite",
+   "qty": 1,
+   "price": 2.55
+  },
+  {
+   "name": "Chicken Caesar Salad",
+   "qty": 1,
+   "price": 8.95
+  },
+  {
+   "name": "Chefs Special",
+   "qty": 1,
+   "price": 19.95
+  }
+ ],
+ "flags": [],
+ "notes": "",
+ "guide_version": 2,
+ "prefill_source": "transcription",
+ "labeled_at": "2026-11-20T01:41:44+00:00"
+}

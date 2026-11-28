@@ -1,0 +1,22 @@
+{
+ "id": "1070",
+ "status": "done",
+ "items": [
+  {
+   "name": "Ribeye Steak Lunch 10",
+   "qty": 1,
+   "price": 10.0
+  }
+ ],
+ "subtotal": 10.0,
+ "tax": 0.95,
+ "tip": 0.0,
+ "total": 10.95,
+ "tip_handwritten": null,
+ "flags": [],
+ "notes": "",
+ "guide_version": 2,
+ "prefill_source": "transcription",
+ "labeled_at": "2026-10-26T21:39:10+00:00",
+ "discount": null
+}

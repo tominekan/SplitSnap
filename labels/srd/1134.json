@@ -1,0 +1,22 @@
+{
+ "subtotal": 20.0,
+ "discount": null,
+ "tax": 1.73,
+ "tip": null,
+ "total": 21.73,
+ "tip_handwritten": null,
+ "id": "1134",
+ "status": "done",
+ "items": [
+  {
+   "name": "Family Fill Up",
+   "qty": 1,
+   "price": 20.0
+  }
+ ],
+ "flags": [],
+ "notes": "",
+ "guide_version": 2,
+ "prefill_source": "transcription",
+ "labeled_at": "2026-11-20T01:37:22+00:00"
+}

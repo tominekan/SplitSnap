@@ -1,0 +1,42 @@
+{
+ "subtotal": 69.9,
+ "discount": 17.95,
+ "tax": 3.44,
+ "tip": null,
+ "total": 55.39,
+ "tip_handwritten": null,
+ "id": "1042",
+ "status": "done",
+ "items": [
+  {
+   "name": "Guaca Chicharron",
+   "qty": 1,
+   "price": 13.95
+  },
+  {
+   "name": "EMPANADA",
+   "qty": 2,
+   "price": 3.0
+  },
+  {
+   "name": "PARGO FRITO",
+   "qty": 1,
+   "price": 19.95
+  },
+  {
+   "name": "MAR Y CHICKEN",
+   "qty": 1,
+   "price": 17.0
+  },
+  {
+   "name": "SALMON A LA PLANCHA",
+   "qty": 1,
+   "price": 16.0
+  }
+ ],
+ "flags": [],
+ "notes": "",
+ "guide_version": 2,
+ "prefill_source": "transcription",
+ "labeled_at": "2026-11-28T01:25:33+00:00"
+}

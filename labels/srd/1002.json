@@ -1,0 +1,27 @@
+{
+ "subtotal": 6.98,
+ "discount": null,
+ "tax": 0.63,
+ "tip": null,
+ "total": 7.61,
+ "tip_handwritten": null,
+ "id": "1002",
+ "status": "done",
+ "items": [
+  {
+   "name": "Power Veg Bowl",
+   "qty": 1,
+   "price": 4.99
+  },
+  {
+   "name": "Rg Orange Crsh Fz",
+   "qty": 1,
+   "price": 1.99
+  }
+ ],
+ "flags": [],
+ "notes": "",
+ "guide_version": 2,
+ "prefill_source": "transcription",
+ "labeled_at": "2026-11-20T01:44:48+00:00"
+}

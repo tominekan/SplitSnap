@@ -1,0 +1,102 @@
+{
+ "subtotal": 30.31,
+ "discount": null,
+ "tax": 2.35,
+ "tip": null,
+ "total": 32.66,
+ "tip_handwritten": null,
+ "id": "1090",
+ "status": "done",
+ "items": [
+  {
+   "name": "Little Hamburger",
+   "qty": 1,
+   "price": 5.19
+  },
+  {
+   "name": "Lettuce",
+   "qty": 1,
+   "price": 0.0
+  },
+  {
+   "name": "Pickles",
+   "qty": 1,
+   "price": 0.0
+  },
+  {
+   "name": "Tomatoes",
+   "qty": 1,
+   "price": 0.0
+  },
+  {
+   "name": "Grilled Onions",
+   "qty": 1,
+   "price": 0.0
+  },
+  {
+   "name": "Grilled Mushroors",
+   "qty": 1,
+   "price": 0.0
+  },
+  {
+   "name": "Mustard",
+   "qty": 1,
+   "price": 0.0
+  },
+  {
+   "name": "Ketchup",
+   "qty": 1,
+   "price": 0.0
+  },
+  {
+   "name": "Jalapeno Peppers",
+   "qty": 1,
+   "price": 0.0
+  },
+  {
+   "name": "Large Fry (@5.79)",
+   "qty": 2,
+   "price": 11.58
+  },
+  {
+   "name": "Mayo",
+   "qty": 1,
+   "price": 0.0
+  },
+  {
+   "name": "Lettuce",
+   "qty": 1,
+   "price": 0.0
+  },
+  {
+   "name": "Pickles",
+   "qty": 1,
+   "price": 0.0
+  },
+  {
+   "name": "BBQ Sauce",
+   "qty": 1,
+   "price": 0.0
+  },
+  {
+   "name": "Regular Soda",
+   "qty": 1,
+   "price": 2.7
+  },
+  {
+   "name": "Large Soda",
+   "qty": 1,
+   "price": 2.99
+  },
+  {
+   "name": "Cheeseburger",
+   "qty": 1,
+   "price": 7.85
+  }
+ ],
+ "flags": [],
+ "notes": "",
+ "guide_version": 2,
+ "prefill_source": "transcription",
+ "labeled_at": "2026-11-28T01:51:46+00:00"
+}

@@ -1,0 +1,47 @@
+{
+ "subtotal": 129.75,
+ "discount": null,
+ "tax": null,
+ "tip": null,
+ "total": 129.75,
+ "tip_handwritten": null,
+ "id": "1155",
+ "status": "done",
+ "items": [
+  {
+   "name": "1 8oz Fill Bearn",
+   "qty": 1,
+   "price": 35.95
+  },
+  {
+   "name": "1 9oz Fill Au Po",
+   "qty": 1,
+   "price": 35.95
+  },
+  {
+   "name": "Onion Ring",
+   "qty": 1,
+   "price": 4.95
+  },
+  {
+   "name": "Haricots Vert",
+   "qty": 1,
+   "price": 4.95
+  },
+  {
+   "name": "Choc Truf Cake",
+   "qty": 1,
+   "price": 8.95
+  },
+  {
+   "name": "Lunta",
+   "qty": 1,
+   "price": 39.0
+  }
+ ],
+ "flags": [],
+ "notes": "",
+ "guide_version": 2,
+ "prefill_source": "transcription",
+ "labeled_at": "2026-11-28T03:01:17+00:00"
+}

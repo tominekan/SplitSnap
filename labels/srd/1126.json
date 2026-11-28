@@ -1,0 +1,32 @@
+{
+ "subtotal": 41.0,
+ "discount": 11.0,
+ "tax": 1.8,
+ "tip": 7.38,
+ "total": 39.18,
+ "tip_handwritten": null,
+ "id": "1126",
+ "status": "done",
+ "items": [
+  {
+   "name": "SAUV BLANC JB",
+   "qty": 2,
+   "price": 18.0
+  },
+  {
+   "name": "VEGGIE SANDWICH",
+   "qty": 1,
+   "price": 11.0
+  },
+  {
+   "name": "QUICHE LORAINE",
+   "qty": 1,
+   "price": 12.0
+  }
+ ],
+ "flags": [],
+ "notes": "",
+ "guide_version": 2,
+ "prefill_source": "transcription",
+ "labeled_at": "2026-11-28T02:49:31+00:00"
+}

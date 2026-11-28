@@ -1,0 +1,27 @@
+{
+ "subtotal": 31.16,
+ "discount": null,
+ "tax": 2.57,
+ "tip": null,
+ "total": 33.73,
+ "tip_handwritten": null,
+ "id": "1074",
+ "status": "done",
+ "items": [
+  {
+   "name": "Weekend Buffet",
+   "qty": 2,
+   "price": 27.18
+  },
+  {
+   "name": "Drink",
+   "qty": 2,
+   "price": 3.98
+  }
+ ],
+ "flags": [],
+ "notes": "",
+ "guide_version": 2,
+ "prefill_source": "transcription",
+ "labeled_at": "2026-11-28T01:40:50+00:00"
+}

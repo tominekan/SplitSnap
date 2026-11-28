@@ -1,0 +1,27 @@
+{
+ "subtotal": 13.5,
+ "discount": null,
+ "tax": 0.86,
+ "tip": null,
+ "total": 14.36,
+ "tip_handwritten": null,
+ "id": "1075",
+ "status": "done",
+ "items": [
+  {
+   "name": "FXN DIET BIRCH",
+   "qty": 1,
+   "price": 1.5
+  },
+  {
+   "name": "FULL BOX",
+   "qty": 1,
+   "price": 12.0
+  }
+ ],
+ "flags": [],
+ "notes": "",
+ "guide_version": 2,
+ "prefill_source": "transcription",
+ "labeled_at": "2026-11-28T01:41:00+00:00"
+}

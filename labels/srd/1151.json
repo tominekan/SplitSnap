@@ -1,0 +1,22 @@
+{
+ "subtotal": 11.69,
+ "discount": null,
+ "tax": 1.14,
+ "tip": 0.7,
+ "total": 13.53,
+ "tip_handwritten": null,
+ "id": "1151",
+ "status": "done",
+ "items": [
+  {
+   "name": "Twisted Rueben",
+   "qty": 1,
+   "price": 11.69
+  }
+ ],
+ "flags": [],
+ "notes": "",
+ "guide_version": 2,
+ "prefill_source": "transcription",
+ "labeled_at": "2026-11-28T02:59:51+00:00"
+}

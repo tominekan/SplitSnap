@@ -1,0 +1,27 @@
+{
+ "subtotal": 8.99,
+ "discount": null,
+ "tax": 0.74,
+ "tip": 0.27,
+ "total": 10.0,
+ "tip_handwritten": null,
+ "id": "1183",
+ "status": "done",
+ "items": [
+  {
+   "name": "Water",
+   "qty": 1,
+   "price": 0.0
+  },
+  {
+   "name": "Caldo de Camaron",
+   "qty": 1,
+   "price": 8.99
+  }
+ ],
+ "flags": [],
+ "notes": "",
+ "guide_version": 2,
+ "prefill_source": "transcription",
+ "labeled_at": "2026-11-28T03:17:02+00:00"
+}

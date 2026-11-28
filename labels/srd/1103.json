@@ -1,0 +1,27 @@
+{
+ "subtotal": 38.5,
+ "discount": null,
+ "tax": 2.31,
+ "tip": 1.93,
+ "total": 42.74,
+ "tip_handwritten": null,
+ "id": "1103",
+ "status": "done",
+ "items": [
+  {
+   "name": "Crisfield Special Platter",
+   "qty": 1,
+   "price": 27.0
+  },
+  {
+   "name": "Pint Bisque",
+   "qty": 1,
+   "price": 11.5
+  }
+ ],
+ "flags": [],
+ "notes": "",
+ "guide_version": 2,
+ "prefill_source": "transcription",
+ "labeled_at": "2026-11-28T01:58:53+00:00"
+}

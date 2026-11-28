@@ -1,0 +1,27 @@
+{
+ "subtotal": 9.95,
+ "discount": null,
+ "tax": 0.86,
+ "tip": null,
+ "total": 10.81,
+ "tip_handwritten": null,
+ "id": "1087",
+ "status": "done",
+ "items": [
+  {
+   "name": "Chicharron",
+   "qty": 1,
+   "price": 6.0
+  },
+  {
+   "name": "Maduros",
+   "qty": 1,
+   "price": 3.95
+  }
+ ],
+ "flags": [],
+ "notes": "",
+ "guide_version": 2,
+ "prefill_source": "transcription",
+ "labeled_at": "2026-11-28T01:49:35+00:00"
+}

@@ -1,0 +1,18 @@
+{
+ "id": "1076",
+ "status": "done",
+ "items": [],
+ "subtotal": 20.0,
+ "tax": 2.18,
+ "tip": 3.6,
+ "total": 25.78,
+ "tip_handwritten": null,
+ "flags": [
+  "other"
+ ],
+ "notes": "no actual items for what was bought",
+ "guide_version": 2,
+ "prefill_source": "transcription",
+ "labeled_at": "2026-10-26T21:40:11+00:00",
+ "discount": null
+}

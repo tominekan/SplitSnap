@@ -1,0 +1,22 @@
+{
+ "id": "1095",
+ "status": "done",
+ "items": [
+  {
+   "name": "Plt Lunch 2 Choices",
+   "qty": 1,
+   "price": 9.79
+  }
+ ],
+ "subtotal": 9.79,
+ "tax": 0.46,
+ "tip": null,
+ "total": 10.25,
+ "tip_handwritten": null,
+ "flags": [],
+ "notes": "",
+ "guide_version": 2,
+ "prefill_source": "transcription",
+ "labeled_at": "2026-11-20T00:52:24+00:00",
+ "discount": null
+}

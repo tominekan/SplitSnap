@@ -1,0 +1,47 @@
+{
+ "subtotal": 44.2,
+ "discount": null,
+ "tax": 3.5,
+ "tip": null,
+ "total": 47.7,
+ "tip_handwritten": null,
+ "id": "1122",
+ "status": "done",
+ "items": [
+  {
+   "name": "SOPA DE TORTILA BOWL",
+   "qty": 1,
+   "price": 5.5
+  },
+  {
+   "name": "TACO SALAD",
+   "qty": 1,
+   "price": 9.5
+  },
+  {
+   "name": "HOUSE MARGARITA JUMBO",
+   "qty": 1,
+   "price": 12.5
+  },
+  {
+   "name": "Dr Pepper",
+   "qty": 1,
+   "price": 2.65
+  },
+  {
+   "name": "SIDE CHEESE",
+   "qty": 1,
+   "price": 1.55
+  },
+  {
+   "name": "HOUSE MARGARITA JUMBO",
+   "qty": 1,
+   "price": 12.5
+  }
+ ],
+ "flags": [],
+ "notes": "",
+ "guide_version": 2,
+ "prefill_source": "transcription",
+ "labeled_at": "2026-11-28T02:48:12+00:00"
+}

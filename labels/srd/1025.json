@@ -1,0 +1,32 @@
+{
+ "subtotal": 6.64,
+ "discount": null,
+ "tax": 0.63,
+ "tip": null,
+ "total": 7.27,
+ "tip_handwritten": null,
+ "id": "1025",
+ "status": "done",
+ "items": [
+  {
+   "name": "Dbl Qtr Cheese",
+   "qty": 1,
+   "price": 5.99
+  },
+  {
+   "name": "ADD Leaf Lettuce",
+   "qty": 1,
+   "price": 0.25
+  },
+  {
+   "name": "ADD Mac Sauce",
+   "qty": 1,
+   "price": 0.4
+  }
+ ],
+ "flags": [],
+ "notes": "",
+ "guide_version": 2,
+ "prefill_source": "none",
+ "labeled_at": "2026-11-28T00:59:37+00:00"
+}

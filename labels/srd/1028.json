@@ -1,0 +1,67 @@
+{
+ "subtotal": 31.24,
+ "discount": null,
+ "tax": 2.97,
+ "tip": null,
+ "total": 34.21,
+ "tip_handwritten": null,
+ "id": "1028",
+ "status": "done",
+ "items": [
+  {
+   "name": "BUGER COMBO",
+   "qty": 1,
+   "price": 9.99
+  },
+  {
+   "name": "american ch",
+   "qty": 1,
+   "price": 0.7
+  },
+  {
+   "name": "add bacon",
+   "qty": 1,
+   "price": 1.99
+  },
+  {
+   "name": "SUB ZUCCHINI",
+   "qty": 1,
+   "price": 2.49
+  },
+  {
+   "name": "Burger (1/4)",
+   "qty": 1,
+   "price": 5.99
+  },
+  {
+   "name": "add bacon",
+   "qty": 1,
+   "price": 1.99
+  },
+  {
+   "name": "add avocado",
+   "qty": 1,
+   "price": 1.99
+  },
+  {
+   "name": "MAKE SPECIAL",
+   "qty": 1,
+   "price": 3.0
+  },
+  {
+   "name": "onion rings",
+   "qty": 1,
+   "price": 2.49
+  },
+  {
+   "name": "SERV. CHARGE",
+   "qty": 1,
+   "price": 0.61
+  }
+ ],
+ "flags": [],
+ "notes": "",
+ "guide_version": 2,
+ "prefill_source": "transcription",
+ "labeled_at": "2026-11-28T01:12:34+00:00"
+}

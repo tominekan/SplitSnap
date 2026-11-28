@@ -1,0 +1,32 @@
+{
+ "subtotal": 55.0,
+ "discount": null,
+ "tax": 3.3,
+ "tip": 0.0,
+ "total": 58.3,
+ "tip_handwritten": null,
+ "id": "1196",
+ "status": "done",
+ "items": [
+  {
+   "name": "TIKKA MASALA",
+   "qty": 1,
+   "price": 20.0
+  },
+  {
+   "name": "PALAK (SPINACH)",
+   "qty": 1,
+   "price": 18.0
+  },
+  {
+   "name": "VEGAN BENGAN BHARTA",
+   "qty": 1,
+   "price": 17.0
+  }
+ ],
+ "flags": [],
+ "notes": "",
+ "guide_version": 2,
+ "prefill_source": "transcription",
+ "labeled_at": "2026-11-28T03:26:23+00:00"
+}

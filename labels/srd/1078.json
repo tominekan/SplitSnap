@@ -1,0 +1,22 @@
+{
+ "subtotal": 12.95,
+ "discount": null,
+ "tax": 1.23,
+ "tip": null,
+ "total": 14.18,
+ "tip_handwritten": null,
+ "id": "1078",
+ "status": "done",
+ "items": [
+  {
+   "name": "19-D.B.B.V. - Special Combo Pho",
+   "qty": 1,
+   "price": 12.95
+  }
+ ],
+ "flags": [],
+ "notes": "",
+ "guide_version": 2,
+ "prefill_source": "transcription",
+ "labeled_at": "2026-11-28T01:41:37+00:00"
+}

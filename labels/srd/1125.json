@@ -1,0 +1,32 @@
+{
+ "subtotal": 17.85,
+ "discount": null,
+ "tax": 1.25,
+ "tip": null,
+ "total": 19.1,
+ "tip_handwritten": null,
+ "id": "1125",
+ "status": "done",
+ "items": [
+  {
+   "name": "6.5 Chicken Korma",
+   "qty": 1,
+   "price": 11.95
+  },
+  {
+   "name": "10.1 Naan (Plain Naan)",
+   "qty": 1,
+   "price": 1.95
+  },
+  {
+   "name": "13.1 Kheer",
+   "qty": 1,
+   "price": 3.95
+  }
+ ],
+ "flags": [],
+ "notes": "",
+ "guide_version": 2,
+ "prefill_source": "transcription",
+ "labeled_at": "2026-11-20T01:11:39+00:00"
+}

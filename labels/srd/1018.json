@@ -1,0 +1,22 @@
+{
+ "id": "1018",
+ "status": "done",
+ "items": [
+  {
+   "name": "HAMB",
+   "qty": 1,
+   "price": 2.0
+  }
+ ],
+ "subtotal": 2.0,
+ "tax": 0.17,
+ "tip": null,
+ "total": 2.17,
+ "tip_handwritten": null,
+ "flags": [],
+ "notes": "",
+ "guide_version": 2,
+ "prefill_source": "transcription",
+ "labeled_at": "2026-10-26T21:28:36+00:00",
+ "discount": null
+}

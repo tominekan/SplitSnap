@@ -1,0 +1,22 @@
+{
+ "subtotal": 5.0,
+ "discount": null,
+ "tax": 0.35,
+ "tip": null,
+ "total": 5.35,
+ "tip_handwritten": null,
+ "id": "1003",
+ "status": "done",
+ "items": [
+  {
+   "name": "Miller Lite",
+   "qty": 1,
+   "price": 5.0
+  }
+ ],
+ "flags": [],
+ "notes": "",
+ "guide_version": 2,
+ "prefill_source": "transcription",
+ "labeled_at": "2026-11-20T01:44:59+00:00"
+}

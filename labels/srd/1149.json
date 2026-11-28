@@ -1,0 +1,32 @@
+{
+ "subtotal": 3.99,
+ "discount": null,
+ "tax": 0.3,
+ "tip": 1.0,
+ "total": 5.29,
+ "tip_handwritten": null,
+ "id": "1149",
+ "status": "done",
+ "items": [
+  {
+   "name": "No Beverage",
+   "qty": 1,
+   "price": 0.0
+  },
+  {
+   "name": "No Beverage",
+   "qty": 1,
+   "price": 0.0
+  },
+  {
+   "name": "Milk Shake",
+   "qty": 1,
+   "price": 3.99
+  }
+ ],
+ "flags": [],
+ "notes": "",
+ "guide_version": 2,
+ "prefill_source": "transcription",
+ "labeled_at": "2026-11-28T02:58:41+00:00"
+}

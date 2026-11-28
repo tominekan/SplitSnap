@@ -1,0 +1,27 @@
+{
+ "subtotal": 12.25,
+ "discount": null,
+ "tax": 1.01,
+ "tip": null,
+ "total": 13.26,
+ "tip_handwritten": null,
+ "id": "1146",
+ "status": "done",
+ "items": [
+  {
+   "name": "Curry Chicken",
+   "qty": 1,
+   "price": 10.0
+  },
+  {
+   "name": "Beef Pattie",
+   "qty": 1,
+   "price": 2.25
+  }
+ ],
+ "flags": [],
+ "notes": "",
+ "guide_version": 2,
+ "prefill_source": "transcription",
+ "labeled_at": "2026-11-28T02:57:08+00:00"
+}

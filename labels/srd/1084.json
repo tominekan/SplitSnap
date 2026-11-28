@@ -1,0 +1,47 @@
+{
+ "subtotal": 117.75,
+ "discount": null,
+ "tax": 8.24,
+ "tip": null,
+ "total": 125.99,
+ "tip_handwritten": null,
+ "id": "1084",
+ "status": "done",
+ "items": [
+  {
+   "name": "STUFFED ARTICHOKE",
+   "qty": 1,
+   "price": 18.0
+  },
+  {
+   "name": "BK FETT AL PORCINI",
+   "qty": 1,
+   "price": 36.0
+  },
+  {
+   "name": "COSTOLETTE/ALLA/PAP",
+   "qty": 1,
+   "price": 42.0
+  },
+  {
+   "name": "BROCCOLI RABE W/ GA",
+   "qty": 1,
+   "price": 10.5
+  },
+  {
+   "name": "ESPRESSO",
+   "qty": 1,
+   "price": 3.75
+  },
+  {
+   "name": "DBLD ESPRESSO",
+   "qty": 1,
+   "price": 7.5
+  }
+ ],
+ "flags": [],
+ "notes": "",
+ "guide_version": 2,
+ "prefill_source": "transcription",
+ "labeled_at": "2026-11-28T01:47:56+00:00"
+}

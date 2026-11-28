@@ -1,0 +1,32 @@
+{
+ "subtotal": 19.75,
+ "discount": null,
+ "tax": 2.01,
+ "tip": null,
+ "total": 21.76,
+ "tip_handwritten": null,
+ "id": "1123",
+ "status": "done",
+ "items": [
+  {
+   "name": "Fajita Vegetable",
+   "qty": 1,
+   "price": 7.75
+  },
+  {
+   "name": "Taco Shrimp Fresh Catch 3",
+   "qty": 1,
+   "price": 12.0
+  },
+  {
+   "name": "Water",
+   "qty": 1,
+   "price": 0.0
+  }
+ ],
+ "flags": [],
+ "notes": "",
+ "guide_version": 2,
+ "prefill_source": "transcription",
+ "labeled_at": "2026-11-28T02:49:04+00:00"
+}

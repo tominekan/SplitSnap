@@ -1,0 +1,27 @@
+{
+ "subtotal": 27.36,
+ "discount": null,
+ "tax": 2.6,
+ "tip": null,
+ "total": 29.96,
+ "tip_handwritten": null,
+ "id": "1113",
+ "status": "done",
+ "items": [
+  {
+   "name": "Adult Dinner 2",
+   "qty": 1,
+   "price": 23.98
+  },
+  {
+   "name": "Soda 2",
+   "qty": 1,
+   "price": 3.38
+  }
+ ],
+ "flags": [],
+ "notes": "",
+ "guide_version": 2,
+ "prefill_source": "transcription",
+ "labeled_at": "2026-11-28T02:43:51+00:00"
+}

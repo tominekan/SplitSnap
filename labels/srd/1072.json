@@ -1,0 +1,32 @@
+{
+ "subtotal": 19.9,
+ "discount": null,
+ "tax": 1.79,
+ "tip": null,
+ "total": 21.69,
+ "tip_handwritten": null,
+ "id": "1072",
+ "status": "done",
+ "items": [
+  {
+   "name": "1 1/2 AND 1/2 COMBO",
+   "qty": 1,
+   "price": 8.45
+  },
+  {
+   "name": "1 1/2 AND 1/2 COMBO",
+   "qty": 1,
+   "price": 7.95
+  },
+  {
+   "name": "FOUNTAIN MEDIUM",
+   "qty": 2,
+   "price": 3.5
+  }
+ ],
+ "flags": [],
+ "notes": "",
+ "guide_version": 2,
+ "prefill_source": "transcription",
+ "labeled_at": "2026-11-28T01:39:47+00:00"
+}

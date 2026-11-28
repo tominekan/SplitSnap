@@ -1,0 +1,47 @@
+{
+ "subtotal": 59.11,
+ "discount": null,
+ "tax": 5.32,
+ "tip": null,
+ "total": 64.43,
+ "tip_handwritten": null,
+ "id": "1011",
+ "status": "done",
+ "items": [
+  {
+   "name": "Beef Ribs",
+   "qty": 1,
+   "price": 36.86
+  },
+  {
+   "name": "Creamed Corn[Small]",
+   "qty": 1,
+   "price": 3.35
+  },
+  {
+   "name": "Longhorn Mac & Cheese[sm]",
+   "qty": 1,
+   "price": 4.2
+  },
+  {
+   "name": "Chocolate Cake[Slice]",
+   "qty": 1,
+   "price": 3.95
+  },
+  {
+   "name": "Fountain Soda",
+   "qty": 1,
+   "price": 2.25
+  },
+  {
+   "name": "Pulled Pork Sand",
+   "qty": 1,
+   "price": 8.5
+  }
+ ],
+ "flags": [],
+ "notes": "",
+ "guide_version": 2,
+ "prefill_source": "transcription",
+ "labeled_at": "2026-11-20T01:53:58+00:00"
+}

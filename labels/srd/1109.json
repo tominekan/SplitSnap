@@ -1,0 +1,37 @@
+{
+ "subtotal": 25.34,
+ "discount": null,
+ "tax": 2.28,
+ "tip": null,
+ "total": 27.62,
+ "tip_handwritten": null,
+ "id": "1109",
+ "status": "done",
+ "items": [
+  {
+   "name": "Popcorn Chicken",
+   "qty": 1,
+   "price": 4.39
+  },
+  {
+   "name": "Eraisec Beef flee/Noodle",
+   "qty": 1,
+   "price": 6.75
+  },
+  {
+   "name": "Cold Noodle With Chicken",
+   "qty": 1,
+   "price": 6.25
+  },
+  {
+   "name": "Beef Noodles",
+   "qty": 1,
+   "price": 7.95
+  }
+ ],
+ "flags": [],
+ "notes": "",
+ "guide_version": 2,
+ "prefill_source": "none",
+ "labeled_at": "2026-11-28T02:06:19+00:00"
+}

@@ -1,0 +1,37 @@
+{
+ "subtotal": 36.8,
+ "discount": null,
+ "tax": 3.5,
+ "tip": null,
+ "total": 40.3,
+ "tip_handwritten": null,
+ "id": "1067",
+ "status": "done",
+ "items": [
+  {
+   "name": "Ghee Dosa",
+   "qty": 1,
+   "price": 7.95
+  },
+  {
+   "name": "Anjappar Mutton Meals",
+   "qty": 1,
+   "price": 14.95
+  },
+  {
+   "name": "Kaldosa",
+   "qty": 1,
+   "price": 6.95
+  },
+  {
+   "name": "Plain Dosa",
+   "qty": 1,
+   "price": 6.95
+  }
+ ],
+ "flags": [],
+ "notes": "",
+ "guide_version": 2,
+ "prefill_source": "transcription",
+ "labeled_at": "2026-11-28T01:38:50+00:00"
+}

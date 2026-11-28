@@ -1,0 +1,42 @@
+{
+ "subtotal": 82.95,
+ "discount": null,
+ "tax": 8.5,
+ "tip": null,
+ "total": 91.45,
+ "tip_handwritten": null,
+ "id": "1048",
+ "status": "done",
+ "items": [
+  {
+   "name": "Coke",
+   "qty": 1,
+   "price": 3.65
+  },
+  {
+   "name": "Short Rib",
+   "qty": 1,
+   "price": 27.95
+  },
+  {
+   "name": "Diet Coke",
+   "qty": 1,
+   "price": 3.65
+  },
+  {
+   "name": "Rib Eye Steak",
+   "qty": 1,
+   "price": 35.75
+  },
+  {
+   "name": "Crispy Naked Wings",
+   "qty": 1,
+   "price": 11.95
+  }
+ ],
+ "flags": [],
+ "notes": "",
+ "guide_version": 2,
+ "prefill_source": "transcription",
+ "labeled_at": "2026-11-28T01:30:48+00:00"
+}

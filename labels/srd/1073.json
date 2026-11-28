@@ -1,0 +1,22 @@
+{
+ "subtotal": 11.99,
+ "discount": null,
+ "tax": 1.23,
+ "tip": null,
+ "total": 13.22,
+ "tip_handwritten": null,
+ "id": "1073",
+ "status": "done",
+ "items": [
+  {
+   "name": "SMS $11.99 Any 2 FtLong",
+   "qty": 1,
+   "price": 11.99
+  }
+ ],
+ "flags": [],
+ "notes": "",
+ "guide_version": 2,
+ "prefill_source": "transcription",
+ "labeled_at": "2026-11-28T01:40:02+00:00"
+}

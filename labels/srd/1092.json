@@ -1,0 +1,37 @@
+{
+ "subtotal": 39.85,
+ "discount": null,
+ "tax": 3.45,
+ "tip": null,
+ "total": 43.3,
+ "tip_handwritten": null,
+ "id": "1092",
+ "status": "done",
+ "items": [
+  {
+   "name": "Sushi Dinner",
+   "qty": 1,
+   "price": 18.95
+  },
+  {
+   "name": "Lady Gaga",
+   "qty": 1,
+   "price": 13.95
+  },
+  {
+   "name": "Ginger Ale",
+   "qty": 1,
+   "price": 2.0
+  },
+  {
+   "name": "Fried Cheese Cake",
+   "qty": 1,
+   "price": 4.95
+  }
+ ],
+ "flags": [],
+ "notes": "",
+ "guide_version": 2,
+ "prefill_source": "transcription",
+ "labeled_at": "2026-11-28T01:52:19+00:00"
+}

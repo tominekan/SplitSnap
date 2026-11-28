@@ -1,0 +1,32 @@
+{
+ "subtotal": 146.85,
+ "discount": null,
+ "tax": 13.22,
+ "tip": 0.0,
+ "total": 160.07,
+ "tip_handwritten": null,
+ "id": "1110",
+ "status": "done",
+ "items": [
+  {
+   "name": "Koobideh x7",
+   "qty": 1,
+   "price": 115.5
+  },
+  {
+   "name": "Nan-O-Sabzi",
+   "qty": 1,
+   "price": 8.95
+  },
+  {
+   "name": "18% Gratuity",
+   "qty": 1,
+   "price": 22.4
+  }
+ ],
+ "flags": [],
+ "notes": "",
+ "guide_version": 2,
+ "prefill_source": "transcription",
+ "labeled_at": "2026-11-28T02:08:27+00:00"
+}

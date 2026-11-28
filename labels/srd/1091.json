@@ -1,0 +1,42 @@
+{
+ "subtotal": 27.15,
+ "discount": null,
+ "tax": 1.63,
+ "tip": null,
+ "total": 28.78,
+ "tip_handwritten": null,
+ "id": "1091",
+ "status": "done",
+ "items": [
+  {
+   "name": "Philadelphia Roll",
+   "qty": 1,
+   "price": 4.85
+  },
+  {
+   "name": "1 13. Shrimp Tempura Roll",
+   "qty": 1,
+   "price": 4.25
+  },
+  {
+   "name": "Rich / Famous Roll",
+   "qty": 1,
+   "price": 4.85
+  },
+  {
+   "name": "1 16. Spicy Salmon Roll",
+   "qty": 1,
+   "price": 4.25
+  },
+  {
+   "name": "Veg / Tofu Pad Thai",
+   "qty": 1,
+   "price": 8.95
+  }
+ ],
+ "flags": [],
+ "notes": "",
+ "guide_version": 2,
+ "prefill_source": "transcription",
+ "labeled_at": "2026-11-28T01:52:06+00:00"
+}

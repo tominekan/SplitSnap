@@ -1,0 +1,77 @@
+{
+ "id": "1026",
+ "status": "done",
+ "items": [
+  {
+   "name": "TAXABLE T1",
+   "qty": 1,
+   "price": 21.49
+  },
+  {
+   "name": "TAXABLE T1",
+   "qty": 1,
+   "price": 0.5
+  },
+  {
+   "name": "TAXABLE T1",
+   "qty": 1,
+   "price": 0.5
+  },
+  {
+   "name": "TAXABLE T1",
+   "qty": 1,
+   "price": 0.5
+  },
+  {
+   "name": "TAXABLE T1",
+   "qty": 1,
+   "price": 0.5
+  },
+  {
+   "name": "TAXABLE T1",
+   "qty": 1,
+   "price": 7.89
+  },
+  {
+   "name": "TAXABLE T1",
+   "qty": 1,
+   "price": 3.09
+  },
+  {
+   "name": "TAXABLE T1",
+   "qty": 1,
+   "price": 5.49
+  },
+  {
+   "name": "TAXABLE T1",
+   "qty": 1,
+   "price": 5.49
+  },
+  {
+   "name": "TAXABLE T1",
+   "qty": 1,
+   "price": 0.99
+  },
+  {
+   "name": "TAXABLE T1",
+   "qty": 1,
+   "price": 0.99
+  },
+  {
+   "name": "TAXABLE T1",
+   "qty": 1,
+   "price": 4.39
+  }
+ ],
+ "subtotal": 51.82,
+ "tax": 0.0,
+ "tip": null,
+ "total": 51.82,
+ "tip_handwritten": null,
+ "flags": [],
+ "notes": "",
+ "guide_version": 2,
+ "prefill_source": "transcription",
+ "labeled_at": "2026-10-26T21:35:43+00:00",
+ "discount": null
+}

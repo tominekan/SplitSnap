@@ -1,0 +1,32 @@
+{
+ "subtotal": 33.68,
+ "discount": 10.18,
+ "tax": 2.32,
+ "tip": 0.94,
+ "total": 26.76,
+ "tip_handwritten": null,
+ "id": "1127",
+ "status": "done",
+ "items": [
+  {
+   "name": "$FiveLU",
+   "qty": 1,
+   "price": 12.49
+  },
+  {
+   "name": "$FiveLU",
+   "qty": 1,
+   "price": 7.69
+  },
+  {
+   "name": "PiTcher",
+   "qty": 1,
+   "price": 13.5
+  }
+ ],
+ "flags": [],
+ "notes": "",
+ "guide_version": 2,
+ "prefill_source": "transcription",
+ "labeled_at": "2026-11-20T01:32:36+00:00"
+}

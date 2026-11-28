@@ -1,0 +1,32 @@
+{
+ "subtotal": 17.0,
+ "discount": null,
+ "tax": null,
+ "tip": null,
+ "total": 17.0,
+ "tip_handwritten": null,
+ "id": "1114",
+ "status": "done",
+ "items": [
+  {
+   "name": "PERRIER 5.80",
+   "qty": 1,
+   "price": 5.8
+  },
+  {
+   "name": "COCA-COLA 5.80",
+   "qty": 1,
+   "price": 5.8
+  },
+  {
+   "name": "JUS ORANGE 5.40",
+   "qty": 1,
+   "price": 5.4
+  }
+ ],
+ "flags": [],
+ "notes": "",
+ "guide_version": 2,
+ "prefill_source": "transcription",
+ "labeled_at": "2026-11-28T02:44:05+00:00"
+}

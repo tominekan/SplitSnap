@@ -1,0 +1,42 @@
+{
+ "subtotal": 84.02,
+ "discount": null,
+ "tax": 8.2,
+ "tip": null,
+ "total": 92.22,
+ "tip_handwritten": null,
+ "id": "1080",
+ "status": "done",
+ "items": [
+  {
+   "name": "WEEKEND DINNER BUFFET 19.99",
+   "qty": 2,
+   "price": 39.98
+  },
+  {
+   "name": "WEEKEND DINNER KIDS (3-5Y)",
+   "qty": 1,
+   "price": 7.99
+  },
+  {
+   "name": "SODA DRINK 1.99",
+   "qty": 4,
+   "price": 7.96
+  },
+  {
+   "name": "WEEKEND SENIOR DINNER",
+   "qty": 1,
+   "price": 18.09
+  },
+  {
+   "name": "WEEKEND DINNER KIDS (6-10Y)",
+   "qty": 1,
+   "price": 10.0
+  }
+ ],
+ "flags": [],
+ "notes": "",
+ "guide_version": 2,
+ "prefill_source": "transcription",
+ "labeled_at": "2026-11-28T01:46:27+00:00"
+}

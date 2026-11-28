@@ -1,0 +1,27 @@
+{
+ "subtotal": 12.06,
+ "discount": null,
+ "tax": 1.06,
+ "tip": null,
+ "total": 13.12,
+ "tip_handwritten": null,
+ "id": "1097",
+ "status": "done",
+ "items": [
+  {
+   "name": "Burrito Cmb",
+   "qty": 1,
+   "price": 8.28
+  },
+  {
+   "name": "Bur-BRC @ 1.89",
+   "qty": 2,
+   "price": 3.78
+  }
+ ],
+ "flags": [],
+ "notes": "",
+ "guide_version": 2,
+ "prefill_source": "transcription",
+ "labeled_at": "2026-11-28T01:55:14+00:00"
+}

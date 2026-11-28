@@ -1,0 +1,27 @@
+{
+ "id": "1024",
+ "status": "done",
+ "items": [
+  {
+   "name": "Weeken Dinner",
+   "qty": 2,
+   "price": 27.96
+  },
+  {
+   "name": "Coke",
+   "qty": 2,
+   "price": 3.16
+  }
+ ],
+ "subtotal": 31.12,
+ "tax": 2.8,
+ "tip": 0.0,
+ "total": 33.92,
+ "tip_handwritten": null,
+ "flags": [],
+ "notes": "",
+ "guide_version": 2,
+ "prefill_source": "transcription",
+ "labeled_at": "2026-10-26T21:31:46+00:00",
+ "discount": null
+}

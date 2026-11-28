@@ -1,0 +1,27 @@
+{
+ "subtotal": 15.9,
+ "discount": null,
+ "tax": 1.28,
+ "tip": null,
+ "total": 17.18,
+ "tip_handwritten": null,
+ "id": "1129",
+ "status": "done",
+ "items": [
+  {
+   "name": "(L) Ton Katsu",
+   "qty": 1,
+   "price": 8.95
+  },
+  {
+   "name": "(L) Makimono",
+   "qty": 1,
+   "price": 6.95
+  }
+ ],
+ "flags": [],
+ "notes": "",
+ "guide_version": 2,
+ "prefill_source": "transcription",
+ "labeled_at": "2026-11-20T01:36:51+00:00"
+}

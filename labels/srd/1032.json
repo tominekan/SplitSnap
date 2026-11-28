@@ -1,0 +1,37 @@
+{
+ "subtotal": 8.75,
+ "discount": null,
+ "tax": 0.75,
+ "tip": null,
+ "total": 9.5,
+ "tip_handwritten": null,
+ "id": "1032",
+ "status": "done",
+ "items": [
+  {
+   "name": "MAC&CHZ - SMALL",
+   "qty": 1,
+   "price": 1.19
+  },
+  {
+   "name": "COLL GRN - SMALL",
+   "qty": 1,
+   "price": 1.19
+  },
+  {
+   "name": "1 5 WINGS",
+   "qty": 1,
+   "price": 5.75
+  },
+  {
+   "name": "CORN BREAD",
+   "qty": 1,
+   "price": 0.62
+  }
+ ],
+ "flags": [],
+ "notes": "",
+ "guide_version": 2,
+ "prefill_source": "transcription",
+ "labeled_at": "2026-11-28T01:16:06+00:00"
+}

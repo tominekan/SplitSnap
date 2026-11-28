@@ -1,0 +1,37 @@
+{
+ "subtotal": 32.7,
+ "discount": null,
+ "tax": 2.82,
+ "tip": null,
+ "total": 35.52,
+ "tip_handwritten": null,
+ "id": "1016",
+ "status": "done",
+ "items": [
+  {
+   "name": "Scallion Pancake",
+   "qty": 1,
+   "price": 5.25
+  },
+  {
+   "name": "Little Juicy Pork Buns",
+   "qty": 1,
+   "price": 9.95
+  },
+  {
+   "name": "Beef w Bak Choy (L)",
+   "qty": 1,
+   "price": 8.75
+  },
+  {
+   "name": "Hunan Beef (L)",
+   "qty": 1,
+   "price": 8.75
+  }
+ ],
+ "flags": [],
+ "notes": "",
+ "guide_version": 2,
+ "prefill_source": "transcription",
+ "labeled_at": "2026-11-20T02:03:18+00:00"
+}

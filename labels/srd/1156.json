@@ -1,0 +1,42 @@
+{
+ "subtotal": 12.37,
+ "discount": null,
+ "tax": 2.48,
+ "tip": null,
+ "total": 14.85,
+ "tip_handwritten": null,
+ "id": "1156",
+ "status": "done",
+ "items": [
+  {
+   "name": "Meatballs 10 3.80",
+   "qty": 1,
+   "price": 3.8
+  },
+  {
+   "name": "Fish & Chips Adult 4.95",
+   "qty": 1,
+   "price": 4.95
+  },
+  {
+   "name": "Petit Pain - White 0.50",
+   "qty": 1,
+   "price": 0.5
+  },
+  {
+   "name": "Wine rose 2.80",
+   "qty": 1,
+   "price": 2.8
+  },
+  {
+   "name": "Wine red 2.80",
+   "qty": 1,
+   "price": 2.8
+  }
+ ],
+ "flags": [],
+ "notes": "",
+ "guide_version": 2,
+ "prefill_source": "transcription",
+ "labeled_at": "2026-11-28T03:04:25+00:00"
+}

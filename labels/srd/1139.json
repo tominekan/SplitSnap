@@ -1,0 +1,32 @@
+{
+ "subtotal": 617.0,
+ "discount": null,
+ "tax": null,
+ "tip": null,
+ "total": 617.0,
+ "tip_handwritten": null,
+ "id": "1139",
+ "status": "done",
+ "items": [
+  {
+   "name": "TANDOORI CHICKEN 179 1.00",
+   "qty": 1,
+   "price": 179.0
+  },
+  {
+   "name": "MUTTON RAGON JOSH 209 1.00",
+   "qty": 1,
+   "price": 209.0
+  },
+  {
+   "name": "FISH BIRIYANI 229 1.00",
+   "qty": 1,
+   "price": 229.0
+  }
+ ],
+ "flags": [],
+ "notes": "",
+ "guide_version": 2,
+ "prefill_source": "transcription",
+ "labeled_at": "2026-11-28T02:52:20+00:00"
+}

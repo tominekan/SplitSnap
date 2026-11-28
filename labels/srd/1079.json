@@ -1,0 +1,52 @@
+{
+ "subtotal": 219.81,
+ "discount": null,
+ "tax": 15.38,
+ "tip": null,
+ "total": 235.19,
+ "tip_handwritten": null,
+ "id": "1079",
+ "status": "done",
+ "items": [
+  {
+   "name": "1..6 Oysters",
+   "qty": 1,
+   "price": 19.0
+  },
+  {
+   "name": "1..Fish and Chips",
+   "qty": 1,
+   "price": 22.0
+  },
+  {
+   "name": "3..MONSTAH roll",
+   "qty": 1,
+   "price": 114.0
+  },
+  {
+   "name": "1..Chicken Wings",
+   "qty": 1,
+   "price": 12.0
+  },
+  {
+   "name": "3..*Patron",
+   "qty": 1,
+   "price": 28.5
+  },
+  {
+   "name": "2..*Sparkling Wine",
+   "qty": 1,
+   "price": 22.0
+  },
+  {
+   "name": "1..*Open Liquor",
+   "qty": 1,
+   "price": 6.0
+  }
+ ],
+ "flags": [],
+ "notes": "",
+ "guide_version": 2,
+ "prefill_source": "transcription",
+ "labeled_at": "2026-11-28T03:29:44+00:00"
+}

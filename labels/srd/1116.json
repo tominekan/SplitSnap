@@ -1,0 +1,42 @@
+{
+ "subtotal": 31.01,
+ "discount": null,
+ "tax": 3.11,
+ "tip": null,
+ "total": 34.12,
+ "tip_handwritten": null,
+ "id": "1116",
+ "status": "done",
+ "items": [
+  {
+   "name": "P-VILLAGIO BREEZE",
+   "qty": 1,
+   "price": 0.01
+  },
+  {
+   "name": "ADD SALAD",
+   "qty": 1,
+   "price": 3.0
+  },
+  {
+   "name": "LUNCH SEAFOOD PASTA",
+   "qty": 1,
+   "price": 14.0
+  },
+  {
+   "name": "KID PEPERONI PIZZA",
+   "qty": 1,
+   "price": 7.0
+  },
+  {
+   "name": "KID ALFREDO",
+   "qty": 1,
+   "price": 7.0
+  }
+ ],
+ "flags": [],
+ "notes": "",
+ "guide_version": 2,
+ "prefill_source": "transcription",
+ "labeled_at": "2026-11-28T02:45:43+00:00"
+}

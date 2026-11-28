@@ -1,0 +1,27 @@
+{
+ "subtotal": 49.5,
+ "discount": null,
+ "tax": 2.97,
+ "tip": null,
+ "total": 52.47,
+ "tip_handwritten": null,
+ "id": "1053",
+ "status": "done",
+ "items": [
+  {
+   "name": "Prem Glass @7.50",
+   "qty": 3,
+   "price": 22.5
+  },
+  {
+   "name": "MED Veggie @27.00",
+   "qty": 1,
+   "price": 27.0
+  }
+ ],
+ "flags": [],
+ "notes": "",
+ "guide_version": 2,
+ "prefill_source": "transcription",
+ "labeled_at": "2026-11-28T01:32:17+00:00"
+}

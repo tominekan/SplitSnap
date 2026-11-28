@@ -1,0 +1,37 @@
+{
+ "subtotal": 45.15,
+ "discount": null,
+ "tax": 2.75,
+ "tip": null,
+ "total": 47.9,
+ "tip_handwritten": null,
+ "id": "1177",
+ "status": "done",
+ "items": [
+  {
+   "name": "Coors Light",
+   "qty": 1,
+   "price": 5.0
+  },
+  {
+   "name": "Ice Tea",
+   "qty": 1,
+   "price": 3.25
+  },
+  {
+   "name": "Shrimp Fajita",
+   "qty": 1,
+   "price": 18.95
+  },
+  {
+   "name": "Stuffed Chicken",
+   "qty": 1,
+   "price": 17.95
+  }
+ ],
+ "flags": [],
+ "notes": "",
+ "guide_version": 2,
+ "prefill_source": "transcription",
+ "labeled_at": "2026-11-28T03:14:21+00:00"
+}

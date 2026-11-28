@@ -1,0 +1,42 @@
+{
+ "subtotal": 16.39,
+ "discount": null,
+ "tax": 1.36,
+ "tip": null,
+ "total": 17.75,
+ "tip_handwritten": null,
+ "id": "1172",
+ "status": "done",
+ "items": [
+  {
+   "name": "GUACAMOLE DIP",
+   "qty": 1,
+   "price": 3.99
+  },
+  {
+   "name": "DIET COKE",
+   "qty": 1,
+   "price": 2.15
+  },
+  {
+   "name": "LUNCH FAJITAS",
+   "qty": 1,
+   "price": 7.75
+  },
+  {
+   "name": "TORTILLAS (3)",
+   "qty": 1,
+   "price": 1.25
+  },
+  {
+   "name": "SOUR CREAM",
+   "qty": 1,
+   "price": 1.25
+  }
+ ],
+ "flags": [],
+ "notes": "",
+ "guide_version": 2,
+ "prefill_source": "transcription",
+ "labeled_at": "2026-11-28T03:12:38+00:00"
+}

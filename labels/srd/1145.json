@@ -1,0 +1,52 @@
+{
+ "subtotal": 60.87,
+ "discount": null,
+ "tax": 4.27,
+ "tip": null,
+ "total": 65.14,
+ "tip_handwritten": null,
+ "id": "1145",
+ "status": "done",
+ "items": [
+  {
+   "name": "WATER",
+   "qty": 3,
+   "price": 0.0
+  },
+  {
+   "name": "CRAB SUIZA",
+   "qty": 1,
+   "price": 13.25
+  },
+  {
+   "name": "SHRIMP VERACRUZ",
+   "qty": 1,
+   "price": 14.95
+  },
+  {
+   "name": "ENCHILADA",
+   "qty": 1,
+   "price": 4.95
+  },
+  {
+   "name": "FAJITA BF",
+   "qty": 1,
+   "price": 13.95
+  },
+  {
+   "name": "TAKE OUT",
+   "qty": 1,
+   "price": 0.25
+  },
+  {
+   "name": "HH MIGUELS MARGARIT @ 3.38",
+   "qty": 4,
+   "price": 13.52
+  }
+ ],
+ "flags": [],
+ "notes": "",
+ "guide_version": 2,
+ "prefill_source": "transcription",
+ "labeled_at": "2026-11-28T02:56:50+00:00"
+}

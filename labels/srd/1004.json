@@ -1,0 +1,32 @@
+{
+ "subtotal": 13.63,
+ "discount": null,
+ "tax": 1.4,
+ "tip": null,
+ "total": 15.03,
+ "tip_handwritten": null,
+ "id": "1004",
+ "status": "done",
+ "items": [
+  {
+   "name": "1 CHKN PLATE",
+   "qty": 1,
+   "price": 9.39
+  },
+  {
+   "name": "AVOCADO",
+   "qty": 1,
+   "price": 1.95
+  },
+  {
+   "name": "MD. DRINK",
+   "qty": 1,
+   "price": 2.29
+  }
+ ],
+ "flags": [],
+ "notes": "",
+ "guide_version": 2,
+ "prefill_source": "transcription",
+ "labeled_at": "2026-11-20T01:46:20+00:00"
+}

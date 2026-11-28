@@ -1,0 +1,37 @@
+{
+ "id": "1088",
+ "status": "done",
+ "items": [
+  {
+   "name": "Little MOO Shake",
+   "qty": 1,
+   "price": 2.99
+  },
+  {
+   "name": "MOOYAH Burger",
+   "qty": 1,
+   "price": 4.99
+  },
+  {
+   "name": "MOOYAH American Cheese",
+   "qty": 1,
+   "price": 0.7
+  },
+  {
+   "name": "Regular Fries",
+   "qty": 1,
+   "price": 3.29
+  }
+ ],
+ "subtotal": 11.97,
+ "tax": 1.06,
+ "tip": null,
+ "total": 13.03,
+ "tip_handwritten": null,
+ "flags": [],
+ "notes": "",
+ "guide_version": 2,
+ "prefill_source": "transcription",
+ "labeled_at": "2026-10-28T00:57:47+00:00",
+ "discount": null
+}

@@ -1,0 +1,22 @@
+{
+ "subtotal": 6.25,
+ "discount": null,
+ "tax": 1.31,
+ "tip": null,
+ "total": 7.56,
+ "tip_handwritten": null,
+ "id": "1175",
+ "status": "done",
+ "items": [
+  {
+   "name": "Whiskey",
+   "qty": 1,
+   "price": 6.25
+  }
+ ],
+ "flags": [],
+ "notes": "",
+ "guide_version": 2,
+ "prefill_source": "transcription",
+ "labeled_at": "2026-11-20T01:43:04+00:00"
+}

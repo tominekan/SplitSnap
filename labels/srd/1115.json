@@ -1,0 +1,22 @@
+{
+ "subtotal": 79.17,
+ "discount": null,
+ "tax": null,
+ "tip": null,
+ "total": 79.17,
+ "tip_handwritten": null,
+ "id": "1115",
+ "status": "done",
+ "items": [
+  {
+   "name": "ITEM",
+   "qty": 1,
+   "price": 79.17
+  }
+ ],
+ "flags": [],
+ "notes": "",
+ "guide_version": 2,
+ "prefill_source": "transcription",
+ "labeled_at": "2026-11-28T02:45:33+00:00"
+}

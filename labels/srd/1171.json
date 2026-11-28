@@ -1,0 +1,37 @@
+{
+ "subtotal": 498.0,
+ "discount": null,
+ "tax": 24.6,
+ "tip": null,
+ "total": 523.0,
+ "tip_handwritten": null,
+ "id": "1171",
+ "status": "done",
+ "items": [
+  {
+   "name": "FRENCH FRIES",
+   "qty": 2,
+   "price": 190.0
+  },
+  {
+   "name": "OPEN FOOD",
+   "qty": 1,
+   "price": 60.0
+  },
+  {
+   "name": "MANESH SAUS",
+   "qty": 1,
+   "price": 60.0
+  },
+  {
+   "name": "PANEER TIKKA",
+   "qty": 1,
+   "price": 248.0
+  }
+ ],
+ "flags": [],
+ "notes": "",
+ "guide_version": 2,
+ "prefill_source": "transcription",
+ "labeled_at": "2026-11-28T03:12:21+00:00"
+}

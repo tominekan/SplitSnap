@@ -1,0 +1,42 @@
+{
+ "subtotal": 40.5,
+ "discount": null,
+ "tax": 3.85,
+ "tip": null,
+ "total": 44.35,
+ "tip_handwritten": null,
+ "id": "1031",
+ "status": "done",
+ "items": [
+  {
+   "name": "BTL BEER",
+   "qty": 1,
+   "price": 5.0
+  },
+  {
+   "name": "BRUSSELS SPROUTS",
+   "qty": 1,
+   "price": 8.0
+  },
+  {
+   "name": "GRILLED CHEESE",
+   "qty": 1,
+   "price": 12.0
+  },
+  {
+   "name": "ADD GARLIC FRIES",
+   "qty": 1,
+   "price": 4.5
+  },
+  {
+   "name": "CANTONESE TENDERS",
+   "qty": 1,
+   "price": 11.0
+  }
+ ],
+ "flags": [],
+ "notes": "",
+ "guide_version": 2,
+ "prefill_source": "transcription",
+ "labeled_at": "2026-11-28T01:14:23+00:00"
+}

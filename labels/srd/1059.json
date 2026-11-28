@@ -1,0 +1,22 @@
+{
+ "subtotal": 6.0,
+ "discount": null,
+ "tax": 0.4,
+ "tip": 1.15,
+ "total": 7.55,
+ "tip_handwritten": null,
+ "id": "1059",
+ "status": "done",
+ "items": [
+  {
+   "name": "CUP CHOWDER",
+   "qty": 1,
+   "price": 6.0
+  }
+ ],
+ "flags": [],
+ "notes": "",
+ "guide_version": 2,
+ "prefill_source": "transcription",
+ "labeled_at": "2026-11-28T01:35:21+00:00"
+}

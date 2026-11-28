@@ -1,0 +1,57 @@
+{
+ "subtotal": 167.0,
+ "discount": null,
+ "tax": 12.94,
+ "tip": null,
+ "total": 179.94,
+ "tip_handwritten": null,
+ "id": "1005",
+ "status": "done",
+ "items": [
+  {
+   "name": "Draft Blackhouse",
+   "qty": 1,
+   "price": 7.0
+  },
+  {
+   "name": "Cowboy” 16oz Ribeye",
+   "qty": 1,
+   "price": 45.0
+  },
+  {
+   "name": "Make It Blue",
+   "qty": 1,
+   "price": 5.0
+  },
+  {
+   "name": "Add Lobster",
+   "qty": 1,
+   "price": 21.0
+  },
+  {
+   "name": "CK Manhayyam (2 @5.00)",
+   "qty": 1,
+   "price": 10.0
+  },
+  {
+   "name": "Whistle Pig Rye 10yr (2 @20.00)",
+   "qty": 1,
+   "price": 40.0
+  },
+  {
+   "name": "Duke” 16oz Top Sirloin",
+   "qty": 1,
+   "price": 34.0
+  },
+  {
+   "name": "Make It Blue",
+   "qty": 1,
+   "price": 5.0
+  }
+ ],
+ "flags": [],
+ "notes": "",
+ "guide_version": 2,
+ "prefill_source": "transcription",
+ "labeled_at": "2026-11-20T01:47:03+00:00"
+}

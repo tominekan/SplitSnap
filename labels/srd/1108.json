@@ -1,0 +1,29 @@
+{
+ "subtotal": 48.54,
+ "discount": null,
+ "tax": 3.52,
+ "tip": null,
+ "total": 52.06,
+ "tip_handwritten": null,
+ "id": "1108",
+ "status": "done",
+ "items": [
+  {
+   "name": "BBQ Dinner $10.99 x4",
+   "qty": 1,
+   "price": 47.15
+  },
+  {
+   "name": "beverage",
+   "qty": 2,
+   "price": 4.91
+  }
+ ],
+ "flags": [
+  "other"
+ ],
+ "notes": "reciept makes no sense",
+ "guide_version": 2,
+ "prefill_source": "transcription",
+ "labeled_at": "2026-11-28T03:29:59+00:00"
+}

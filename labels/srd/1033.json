@@ -1,0 +1,32 @@
+{
+ "subtotal": 43.47,
+ "discount": null,
+ "tax": 3.26,
+ "tip": null,
+ "total": 46.73,
+ "tip_handwritten": null,
+ "id": "1033",
+ "status": "done",
+ "items": [
+  {
+   "name": "Taco Salad",
+   "qty": 1,
+   "price": 15.49
+  },
+  {
+   "name": "Add Chicken Fajita",
+   "qty": 1,
+   "price": 8.99
+  },
+  {
+   "name": "Pechuga de Pollo",
+   "qty": 1,
+   "price": 18.99
+  }
+ ],
+ "flags": [],
+ "notes": "",
+ "guide_version": 2,
+ "prefill_source": "transcription",
+ "labeled_at": "2026-11-28T01:16:39+00:00"
+}

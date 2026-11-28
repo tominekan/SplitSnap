@@ -1,0 +1,27 @@
+{
+ "subtotal": 8.85,
+ "discount": null,
+ "tax": 0.73,
+ "tip": null,
+ "total": 9.58,
+ "tip_handwritten": null,
+ "id": "1013",
+ "status": "done",
+ "items": [
+  {
+   "name": "ASADA TACO",
+   "qty": 3,
+   "price": 8.1
+  },
+  {
+   "name": "ATM CHARGE",
+   "qty": 1,
+   "price": 0.75
+  }
+ ],
+ "flags": [],
+ "notes": "",
+ "guide_version": 2,
+ "prefill_source": "transcription",
+ "labeled_at": "2026-11-20T01:59:40+00:00"
+}

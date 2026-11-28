@@ -1,0 +1,42 @@
+{
+ "id": "1010",
+ "status": "done",
+ "items": [
+  {
+   "name": "Cadillac Margarita (2 @14.00)",
+   "qty": 1,
+   "price": 28.0
+  },
+  {
+   "name": "Maryland Crab Cakes",
+   "qty": 1,
+   "price": 14.0
+  },
+  {
+   "name": "Chicken Caprese",
+   "qty": 1,
+   "price": 12.0
+  },
+  {
+   "name": "Chix Parm Sandwich",
+   "qty": 1,
+   "price": 10.0
+  },
+  {
+   "name": "Bud Light (2 @3.70)",
+   "qty": 1,
+   "price": 7.4
+  }
+ ],
+ "subtotal": 71.4,
+ "tax": 6.43,
+ "tip": null,
+ "total": 77.83,
+ "tip_handwritten": null,
+ "flags": [],
+ "notes": "Cadillac Margarita (qty=2)",
+ "guide_version": 2,
+ "prefill_source": "transcription",
+ "labeled_at": "2026-10-26T21:27:43+00:00",
+ "discount": null
+}

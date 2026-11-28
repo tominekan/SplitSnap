@@ -1,0 +1,52 @@
+{
+ "subtotal": 74.0,
+ "discount": null,
+ "tax": 3.49,
+ "tip": null,
+ "total": 77.49,
+ "tip_handwritten": null,
+ "id": "1049",
+ "status": "done",
+ "items": [
+  {
+   "name": "Margarita",
+   "qty": 1,
+   "price": 6.0
+  },
+  {
+   "name": "Add Tequila",
+   "qty": 1,
+   "price": 4.0
+  },
+  {
+   "name": "Strawberry Daiquiri",
+   "qty": 1,
+   "price": 6.0
+  },
+  {
+   "name": "Add Vodca",
+   "qty": 1,
+   "price": 4.0
+  },
+  {
+   "name": "Snow Combo",
+   "qty": 1,
+   "price": 54.0
+  },
+  {
+   "name": "Kickin Sauce",
+   "qty": 1,
+   "price": 0.0
+  },
+  {
+   "name": "Mild",
+   "qty": 1,
+   "price": 0.0
+  }
+ ],
+ "flags": [],
+ "notes": "",
+ "guide_version": 2,
+ "prefill_source": "transcription",
+ "labeled_at": "2026-11-28T01:30:59+00:00"
+}

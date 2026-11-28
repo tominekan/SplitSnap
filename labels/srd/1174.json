@@ -1,0 +1,22 @@
+{
+ "subtotal": 41.95,
+ "discount": null,
+ "tax": 2.94,
+ "tip": 10.49,
+ "total": 55.38,
+ "tip_handwritten": null,
+ "id": "1174",
+ "status": "done",
+ "items": [
+  {
+   "name": "DINNER RODIZIO",
+   "qty": 1,
+   "price": 41.95
+  }
+ ],
+ "flags": [],
+ "notes": "",
+ "guide_version": 2,
+ "prefill_source": "transcription",
+ "labeled_at": "2026-11-28T03:13:40+00:00"
+}

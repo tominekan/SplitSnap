@@ -1,0 +1,37 @@
+{
+ "subtotal": 26.3,
+ "discount": null,
+ "tax": 2.1,
+ "tip": null,
+ "total": 28.4,
+ "tip_handwritten": null,
+ "id": "1185",
+ "status": "done",
+ "items": [
+  {
+   "name": "Coffee (2 @2.95)",
+   "qty": 1,
+   "price": 5.9
+  },
+  {
+   "name": "Two Eggs Any Style",
+   "qty": 1,
+   "price": 6.95
+  },
+  {
+   "name": "Whole-Wheat Pancakes",
+   "qty": 1,
+   "price": 8.95
+  },
+  {
+   "name": "Hawaiian Sausage",
+   "qty": 1,
+   "price": 4.5
+  }
+ ],
+ "flags": [],
+ "notes": "",
+ "guide_version": 2,
+ "prefill_source": "transcription",
+ "labeled_at": "2026-11-20T01:43:13+00:00"
+}

@@ -1,0 +1,42 @@
+{
+ "subtotal": 28.15,
+ "discount": null,
+ "tax": 2.43,
+ "tip": null,
+ "total": 30.58,
+ "tip_handwritten": null,
+ "id": "1055",
+ "status": "done",
+ "items": [
+  {
+   "name": "7 2PC R&B MEAL",
+   "qty": 1,
+   "price": 5.99
+  },
+  {
+   "name": "3 SWING MEAL",
+   "qty": 1,
+   "price": 6.99
+  },
+  {
+   "name": "3 3WING MEAL",
+   "qty": 1,
+   "price": 6.99
+  },
+  {
+   "name": "3 3WING MEAL",
+   "qty": 1,
+   "price": 6.99
+  },
+  {
+   "name": "COLL GRN - SMALL",
+   "qty": 1,
+   "price": 1.19
+  }
+ ],
+ "flags": [],
+ "notes": "",
+ "guide_version": 2,
+ "prefill_source": "transcription",
+ "labeled_at": "2026-11-28T01:33:22+00:00"
+}

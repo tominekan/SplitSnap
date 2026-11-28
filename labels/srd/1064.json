@@ -1,0 +1,52 @@
+{
+ "subtotal": 18.0,
+ "discount": null,
+ "tax": 1.44,
+ "tip": null,
+ "total": 19.44,
+ "tip_handwritten": null,
+ "id": "1064",
+ "status": "done",
+ "items": [
+  {
+   "name": "DblDbl",
+   "qty": 1,
+   "price": 3.3
+  },
+  {
+   "name": "FF",
+   "qty": 1,
+   "price": 1.6
+  },
+  {
+   "name": "FF animal",
+   "qty": 1,
+   "price": 3.5
+  },
+  {
+   "name": "Lg Coke",
+   "qty": 1,
+   "price": 1.7
+  },
+  {
+   "name": "Med Coke",
+   "qty": 1,
+   "price": 1.5
+  },
+  {
+   "name": "C Shk",
+   "qty": 1,
+   "price": 2.05
+  },
+  {
+   "name": "3x3",
+   "qty": 1,
+   "price": 4.35
+  }
+ ],
+ "flags": [],
+ "notes": "",
+ "guide_version": 2,
+ "prefill_source": "transcription",
+ "labeled_at": "2026-11-28T01:37:18+00:00"
+}

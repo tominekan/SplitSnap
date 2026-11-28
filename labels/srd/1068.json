@@ -1,0 +1,37 @@
+{
+ "id": "1068",
+ "status": "done",
+ "items": [
+  {
+   "name": "Pork",
+   "qty": 1,
+   "price": 17.0
+  },
+  {
+   "name": "Pancakes",
+   "qty": 1,
+   "price": 12.0
+  },
+  {
+   "name": "Side Bacon",
+   "qty": 1,
+   "price": 4.0
+  },
+  {
+   "name": "Regular",
+   "qty": 2,
+   "price": 6.0
+  }
+ ],
+ "subtotal": 39.0,
+ "tax": 3.9,
+ "tip": null,
+ "total": 42.9,
+ "tip_handwritten": null,
+ "flags": [],
+ "notes": "",
+ "guide_version": 2,
+ "prefill_source": "transcription",
+ "labeled_at": "2026-10-26T21:38:18+00:00",
+ "discount": null
+}
