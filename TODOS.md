@@ -46,7 +46,7 @@ Plots: `notebooks/results.ipynb` (also saved to `figures/results/`).
 - [x] All 198 SRD receipts hand-labeled (guide v2, with discounts); classic pipeline and VLM re-scored on them (D24)
 - [x] Iteration 7: payment-line filter in the layout parser (D22)
 - [x] Iteration 8: three-state checksum: pass / fail / could not check (D23)
-- [x] Midterm report (`Final Project Midterm Report.docx`)
+- [x] Midterm report (`docs/reports/midterm_report.docx`)
 
 ---
 
