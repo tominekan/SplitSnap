@@ -13,11 +13,11 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))  # src/, for the pr
 from common import ROOT  # noqa: E402
 from data import load_srd, srd_split  # noqa: E402
 
-GUIDE_VERSION = 1
+GUIDE_VERSION = 2   # 2: added the order-level `discount` field (see labels/GUIDE.md, changelog)
 LABELS = ROOT / "labels"
 LABEL_DIR = LABELS / "srd"
 PREFILL_DIR = LABELS / "srd_prefill"
-FIELDS = ["subtotal", "tax", "tip", "total", "tip_handwritten"]
+FIELDS = ["subtotal", "discount", "tax", "tip", "total", "tip_handwritten"]
 FLAG_OPTIONS = ["cropped", "illegible", "multiple_receipts", "not_a_receipt", "handwritten_items", "other"]
 
 
@@ -42,9 +42,14 @@ def load_label(rid, label_dir=LABEL_DIR, use_prefill=True):
     """Saved label if there is one, else the pre-filled draft, else a blank label."""
     saved = read_json(Path(label_dir) / f"{rid}.json")
     if saved:
-        return saved
+        return with_all_fields(saved)
     draft = read_json(PREFILL_DIR / f"{rid}.json") if use_prefill else None
-    return draft or blank_label(rid)
+    return with_all_fields(draft) if draft else blank_label(rid)
+
+
+def with_all_fields(label):
+    """Older files lack fields added later (e.g. `discount`); fill them with None."""
+    return {**{k: None for k in FIELDS}, **label}
 
 
 def save_label(label, label_dir=LABEL_DIR):

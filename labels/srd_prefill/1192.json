@@ -3,12 +3,13 @@
  "status": "todo",
  "items": [],
  "subtotal": null,
+ "discount": null,
  "tax": null,
  "tip": null,
  "total": null,
  "tip_handwritten": null,
  "flags": [],
  "notes": "",
- "guide_version": 1,
+ "guide_version": 2,
  "prefill_source": "none"
 }

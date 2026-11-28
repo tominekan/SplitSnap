@@ -41,13 +41,13 @@ def problems(label):
 
 
 def arithmetic(label):
-    """(items add up to subtotal, subtotal + tax + tip = total); None where a value is missing."""
+    """(items add up to subtotal, subtotal - discount + tax + tip = total); None where a value is missing."""
     prices = [it["price"] for it in label.get("items", []) if it.get("price") is not None]
     sub, total = label.get("subtotal"), label.get("total")
     items_ok = None if sub is None or not prices else abs(sum(prices) - sub) < EPS
     base = sub if sub is not None else (sum(prices) if prices else None)
     total_ok = None if total is None or base is None else \
-        abs(base + (label.get("tax") or 0) + (label.get("tip") or 0) - total) < EPS
+        abs(base - (label.get("discount") or 0) + (label.get("tax") or 0) + (label.get("tip") or 0) - total) < EPS
     return items_ok, total_ok
 
 
@@ -101,7 +101,7 @@ def main():
     total_bad = sorted(i for i, (_, y) in checks.items() if y is False)
     print(f"\nArithmetic on {len(checks)} done labels (a mismatch is fine if printed that way; recheck for typos):")
     print(f"  items != subtotal: {len(items_bad)} {items_bad}")
-    print(f"  subtotal + tax + tip != total: {len(total_bad)} {total_bad}")
+    print(f"  subtotal - discount + tax + tip != total: {len(total_bad)} {total_bad}")
 
     if a.compare:
         other_dir = resolve(a.compare)

@@ -34,12 +34,13 @@
   }
  ],
  "subtotal": 44.2,
+ "discount": null,
  "tax": 3.5,
  "tip": null,
  "total": 47.7,
  "tip_handwritten": null,
  "flags": [],
  "notes": "",
- "guide_version": 1,
+ "guide_version": 2,
  "prefill_source": "transcription"
 }

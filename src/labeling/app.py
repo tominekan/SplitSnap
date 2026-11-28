@@ -1,4 +1,4 @@
-"""Streamlit app for labeling SRD receipts with items, subtotal, tax, tip and total.
+"""Streamlit app for labeling SRD receipts with items, subtotal, discount, tax, tip and total.
 
     streamlit run src/labeling/app.py
     streamlit run src/labeling/app.py -- --out labels/srd_relabel --no-prefill   # blind relabel for agreement
@@ -20,7 +20,8 @@ from labels_io import (FIELDS, FLAG_OPTIONS, LABEL_DIR, PREFILL_DIR, ROOT, blank
                        load_label, read_json, receipts, save_label, saved_status)
 from data import load_image  # noqa: E402
 
-FIELD_NAMES = {"subtotal": "Subtotal", "tax": "Tax (all tax lines)", "tip": "Tip / service in bill",
+FIELD_NAMES = {"subtotal": "Subtotal (before order discount)",
+               "discount": "Order discount after subtotal (positive)", "tax": "Tax (all tax lines)", "tip": "Tip / service in bill",
                "total": "Total (printed, before handwritten tip)", "tip_handwritten": "Handwritten tip"}
 EPS = 0.005  # amounts are equal if they differ by less than half a cent
 
@@ -61,8 +62,22 @@ RECS = all_receipts()
 BY_ID = {r["id"]: r for r in RECS}
 ORDER = [r["id"] for r in RECS]
 STATUS = {rid: saved_status(rid, OUT) for rid in ORDER}
+
+
+def draft_checks_out(rid):
+    """The draft's items add up to its subtotal and subtotal - discount + tax + tip = total."""
+    d = read_json(PREFILL_DIR / f"{rid}.json")
+    if not d or d["total"] is None or d["subtotal"] is None:
+        return False
+    s = sum(i["price"] or 0 for i in d["items"])
+    rest = d["subtotal"] - (d.get("discount") or 0) + (d["tax"] or 0) + (d["tip"] or 0)
+    return abs(s - d["subtotal"]) < EPS and abs(rest - d["total"]) < EPS
+
+
+QUICK = {rid for rid in ORDER if USE_PREFILL and draft_checks_out(rid)}
 FILTERS = {
     "To do": lambda rid: STATUS[rid] == "todo",
+    "To do, draft adds up (quick)": lambda rid: STATUS[rid] == "todo" and rid in QUICK,
     "All": lambda rid: True,
     "Flagged": lambda rid: STATUS[rid] == "flagged",
     "Done": lambda rid: STATUS[rid] == "done",
@@ -197,26 +212,30 @@ left, right = st.columns([5, 6], gap="large")
 
 # ------------------------------------------------------------------ left: zoomable photo
 with left:
-    z1, z2, z3 = st.columns(3)
+    z1, z2 = st.columns(2)
     zoom = z1.select_slider("Zoom", [1.0, 1.5, 2.0, 2.5, 3.0, 4.0], key="zoom")
     xp = z2.slider("Left ↔ right", 0, 100, 50, key="xpos", disabled=zoom == 1.0)
-    yp = z3.slider("Top ↕ bottom", 0, 100, 0, key="ypos", disabled=zoom == 1.0)
     W, H = img.size
-    cw, ch = W / zoom, H / zoom
-    x0, y0 = (W - cw) * xp / 100, (H - ch) * yp / 100
-    box = (int(x0), int(y0), int(x0 + cw), int(y0 + ch))
-    st.image(img.crop(box), width="stretch")
+    cw = W / zoom
+    x0 = (W - cw) * xp / 100
+    box = (int(x0), 0, int(x0 + cw), H)  # full height: scroll the photo instead of a slider
+    with st.container(height=820):
+        st.image(img.crop(box), width="stretch")
+    st.caption("Scroll inside the photo to move up and down.")
     with st.sidebar:
         overview = img.copy()
         ImageDraw.Draw(overview).rectangle(box, outline=(230, 30, 30), width=max(3, W // 150))
         st.image(overview, caption="Whole receipt (red box = zoomed area)", width="stretch")
 
 # ------------------------------------------------------------------ right: the form
-with right:
+@st.fragment
+def form(base, rec):
+    """Editing reruns only this part, so the photo is not re-sent on every keystroke."""
     with st.expander("Transcription (reference only; the photo wins)"):
         st.code(rec["text"] or "(no transcription for this image)", language=None)
 
-    st.markdown("**Items** · one row per priced line; discounts are negative; add rows at the bottom")
+    st.markdown("**Items** · one row per priced line; item discounts and comps are negative rows right "
+                "after their item; add rows at the bottom")
     items_df = pd.DataFrame(base["items"], columns=["name", "qty", "price"])
     st.data_editor(items_df, key=key("items"), num_rows="dynamic", hide_index=True, width="stretch",
                    column_config={
@@ -226,7 +245,7 @@ with right:
                                                               width="small")})
 
     c1, c2 = st.columns(2)  # left column in receipt order; total and handwritten tip on the right
-    for col, fields in [(c1, ["subtotal", "tax", "tip"]), (c2, ["total", "tip_handwritten"])]:
+    for col, fields in [(c1, ["subtotal", "discount", "tax", "tip"]), (c2, ["total", "tip_handwritten"])]:
         for f in fields:
             col.number_input(FIELD_NAMES[f], value=base.get(f), step=0.01, format="%.2f",
                              key=key(f), placeholder="not printed")
@@ -235,7 +254,7 @@ with right:
     lab = current_label(base)
     prices = [it["price"] for it in lab["items"] if it["price"] is not None]
     items_sum = round(sum(prices), 2)
-    sub, tax, tip, total = lab["subtotal"], lab["tax"], lab["tip"], lab["total"]
+    sub, disc, tax, tip, total = lab["subtotal"], lab["discount"], lab["tax"], lab["tip"], lab["total"]
     a, b = st.columns(2)
     if sub is None:
         a.info(f"Items sum {items_sum:.2f} (no subtotal to compare)")
@@ -246,12 +265,14 @@ with right:
     if total is None:
         b.info("No total to compare")
     else:
-        expect = (sub if sub is not None else items_sum) + (tax or 0) + (tip or 0)
+        expect = (sub if sub is not None else items_sum) - (disc or 0) + (tax or 0) + (tip or 0)
+        terms = f"{'Subtotal' if sub is not None else 'Items'}{' − discount' if disc else ''} + tax + tip"
         if abs(expect - total) < EPS:
-            b.success(f"{'Subtotal' if sub is not None else 'Items'} + tax + tip = total {total:.2f} ✓")
+            b.success(f"{terms} = total {total:.2f} ✓")
         else:
-            b.error(f"{'Subtotal' if sub is not None else 'Items'} + tax + tip = {expect:.2f} ≠ total "
-                    f"{total:.2f} (off by {expect - total:+.2f})")
+            b.error(f"{terms} = {expect:.2f} ≠ total {total:.2f} (off by {expect - total:+.2f})")
+    if disc is not None and disc < 0:
+        st.warning("Enter the order discount as a positive number (GUIDE rule 6b).")
     problems = [f"row {i + 1}: missing {'name' if not it['name'] else 'price'}"
                 for i, it in enumerate(lab["items"]) if not it["name"] or it["price"] is None]
     if problems:
@@ -264,11 +285,21 @@ with right:
     if content(lab) != content(base):
         st.caption("✏️ Unsaved changes: moving to another receipt without saving discards them.")
 
+    # buttons rerun the whole app (new receipt, new photo); shortcuts work from anywhere on the page
     b1, b2, b3, b4, b5 = st.columns([2, 2, 1, 1, 1])
-    b1.button("Save & next", type="primary", on_click=save, args=("done", True), width="stretch")
-    b2.button("Save as flagged & next", on_click=save, args=("flagged", True), width="stretch",
-              help="Something prevents a complete label (cut off, unreadable, ...). Pick a flag first.")
-    b3.button("◀ Prev", on_click=move, args=(-1,), width="stretch", disabled=neighbour(-1) is None)
-    b4.button("Next ▶", on_click=move, args=(1,), width="stretch", disabled=neighbour(1) is None)
-    b5.button("Reset", on_click=reset_to_draft, width="stretch",
-              help="Reload the draft into the form (not saved until you press Save)")
+    actions = [
+        b1.button("Save & next", type="primary", width="stretch", shortcut="Mod+Enter"),
+        b2.button("Save as flagged & next", width="stretch", shortcut="Mod+Shift+Enter",
+                  help="Something prevents a complete label (cut off, unreadable, ...). Pick a flag first."),
+        b3.button("◀ Prev", width="stretch", disabled=neighbour(-1) is None, shortcut="Mod+Shift+Left"),
+        b4.button("Next ▶", width="stretch", disabled=neighbour(1) is None, shortcut="Mod+Shift+Right"),
+        b5.button("Reset", width="stretch", help="Reload the draft into the form (not saved until you press Save)")]
+    for pressed, act in zip(actions, [lambda: save("done", True), lambda: save("flagged", True),
+                                      lambda: move(-1), lambda: move(1), reset_to_draft]):
+        if pressed:
+            act()
+            st.rerun()  # whole app
+
+
+with right:
+    form(base, rec)
