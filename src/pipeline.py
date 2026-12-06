@@ -4,6 +4,8 @@
 
     python src/pipeline.py --config B0     # run one configuration on CORD test + all SRD, save JSONs
 
+run_image() runs the whole sequence on a single in-memory image (e.g. the demo app).
+
 OCR outputs are cached in data/cache/ocr/ keyed by (image, rectify mode, preprocessing, psm), so configs
 that share an OCR stage (e.g. regex vs layout parsing) reuse it. Timings are stored with the cache entry.
 """
@@ -78,8 +80,33 @@ def checksum(r, rel_tol=0.005):
     return "pass" if items_ok and total_ok else "fail"
 
 
+def ocr_image(img, rectify="none", pre=None, psm=3, engine="tesseract", oracle_quad=None):
+    """rectify -> preprocess -> OCR for one in-memory image (no caching). `images` holds the intermediate arrays."""
+    t0 = time.perf_counter()
+    info = {"fallback": None, "quad": None}
+    rectified = img
+    if rectify != "none":
+        from rectify import rectify_image
+        rectified, info = rectify_image(img, mode=rectify, oracle_quad=oracle_quad)
+    t1 = time.perf_counter()
+    prepped = rectified
+    if pre:
+        from preprocess import preprocess
+        prepped = preprocess(rectified, pre)
+    t2 = time.perf_counter()
+    if engine.startswith("easyocr"):
+        from ocr import run_easyocr
+        text, words = run_easyocr(prepped)
+    else:
+        text, words = run_tesseract(prepped, psm=psm)
+    t3 = time.perf_counter()
+    return {"text": text, "words": words, "rectify_info": info, "shape": list(prepped.shape[:2]),
+            "t_rectify": t1 - t0, "t_pre": t2 - t1, "t_ocr": t3 - t2,
+            "images": {"rectified": rectified, "preprocessed": prepped}}
+
+
 def _ocr_stage(rec, rectify, pre, psm, engine="tesseract"):
-    """rectify -> preprocess -> OCR for one image, cached on disk."""
+    """ocr_image for one dataset record, cached on disk."""
     if engine == "easyocr":  # the downscale cap changes EasyOCR output, so it is part of the cache key
         from ocr import EASYOCR_MAX_SIDE
         engine = f"easyocr@{EASYOCR_MAX_SIDE}"
@@ -88,42 +115,41 @@ def _ocr_stage(rec, rectify, pre, psm, engine="tesseract"):
     path = CACHE / "ocr" / (hashlib.md5(key.encode()).hexdigest() + ".json")
     if path.exists():
         return json.loads(path.read_text())
-    img = load_image(rec["path"])
-    t0 = time.perf_counter()
-    info = {"fallback": None, "quad": None}
-    if rectify != "none":
-        from rectify import rectify_image
-        img, info = rectify_image(img, mode=rectify, oracle_quad=rec.get("quad"))
-    t1 = time.perf_counter()
-    if pre:
-        from preprocess import preprocess
-        img = preprocess(img, pre)
-    t2 = time.perf_counter()
-    if engine.startswith("easyocr"):
-        from ocr import run_easyocr
-        text, words = run_easyocr(img)
-    else:
-        text, words = run_tesseract(img, psm=psm)
-    t3 = time.perf_counter()
-    out = {"text": text, "words": words, "rectify_info": info, "shape": list(img.shape[:2]),
-           "t_rectify": t1 - t0, "t_pre": t2 - t1, "t_ocr": t3 - t2}
+    out = ocr_image(load_image(rec["path"]), rectify, pre, psm, engine, oracle_quad=rec.get("quad"))
+    del out["images"]
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(json.dumps(out))
     return out
+
+
+def parse_ocr(o, currency, cfg):
+    """parse an OCR result (regex | layout, per cfg["parser"]) and add the checksum."""
+    if cfg["parser"] == "regex":
+        res = parse_regex(o["text"], currency)
+    else:
+        res = parse_layout(o["words"], currency, raw_text=o["text"],
+                           payment_filter=cfg.get("payment_filter", "both"))
+    res["checksum"] = checksum(res)
+    return res
+
+
+def run_image(img, cfg, currency="USD", oracle_quad=None):
+    """The whole pipeline on one in-memory image: returns (result, stages), stages being the intermediate images/text."""
+    o = ocr_image(img, cfg["rectify"], cfg["pre"], cfg["psm"], cfg.get("engine", "tesseract"), oracle_quad)
+    t0 = time.perf_counter()
+    res = parse_ocr(o, currency, cfg)
+    res["runtime_s"] = o["t_rectify"] + o["t_pre"] + o["t_ocr"] + (time.perf_counter() - t0)
+    res["rectify_info"] = o["rectify_info"]
+    stages = {"original": img, **o["images"], "words": o["words"], "text": o["text"]}
+    return res, stages
 
 
 def _run_one(args):
     rec, cfg = args
     o = _ocr_stage(rec, cfg["rectify"], cfg["pre"], cfg["psm"], cfg.get("engine", "tesseract"))
     t0 = time.perf_counter()
-    if cfg["parser"] == "regex":
-        res = parse_regex(o["text"], rec["currency"])
-    else:
-        res = parse_layout(o["words"], rec["currency"], raw_text=o["text"],
-                           payment_filter=cfg.get("payment_filter", "both"))
-    res["checksum"] = checksum(res)
-    t_parse = time.perf_counter() - t0
-    res["runtime_s"] = o["t_rectify"] + o["t_pre"] + o["t_ocr"] + t_parse
+    res = parse_ocr(o, rec["currency"], cfg)
+    res["runtime_s"] = o["t_rectify"] + o["t_pre"] + o["t_ocr"] + (time.perf_counter() - t0)
     res["rectify_info"] = o["rectify_info"]
     return rec["dataset"], rec["id"], res
 
