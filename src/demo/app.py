@@ -136,44 +136,44 @@ if ss.get("run_key") != run_key:
     for k in [k for k in ss if k in ("items", "tip_pct", "owners") or str(k).startswith("grid_")]:
         del ss[k]
 
-top = st.container()
 if full_size:
     st.caption(f"The {full_size[0]}×{full_size[1]} px photo was downscaled to {MAX_SIDE} px on its long side.")
 if not stages["text"].strip():
-    st.info("No text was read from this image: see the OCR step, or try a sharper, closer photo.")
-names = ["Pipeline", "Split the bill"] + (["Compare"] if rec else [])
-tabs = dict(zip(names, st.tabs(names)))
+    st.info("No text was read from this image: see the OCR stage in the Pipeline tab, or try a sharper, closer photo.")
+names = ["Pipeline", "Verification", "Splitting"] + (["Compare"] if rec else [])
+if ss.get("tab") not in names:  # e.g. Compare after switching to an upload
+    ss.pop("tab", None)
+tabs = dict(zip(names, st.tabs(names, key="tab", on_change="rerun")))
+
+
+def next_button(to):
+    """Primary button that opens tab `to` (the flow is Pipeline -> Verification -> Splitting)."""
+    st.button(f"Next: {to} →", key=f"next_{to}", type="primary", on_click=lambda: ss.update(tab=to))
+
+
 info, cfg = result["rectify_info"], get_configs()[config]
-views = {  # stage -> (image, channels, what the step does)
-    "Detect": (core.draw_quad(stages["original"], np.array(info["quad"]) if info.get("quad") else None), "RGB",
-               "Find the receipt's four corners in the photo (outline in green)."),
-    "Rectify": (stages["rectified"], "BGR", "Warp the receipt so it is flat and upright."),
-    "Preprocess": (stages["preprocessed"], "BGR", "Clean the image up for OCR."),
-    "OCR": (core.draw_words(stages["preprocessed"], stages["words"]), "RGB",
-            "Read the words and their boxes (one color per text row)."),
+views = {  # stage -> (image, channels)
+    "Detect": (core.draw_quad(stages["original"], np.array(info["quad"]) if info.get("quad") else None), "RGB"),
+    "Rectify": (stages["rectified"], "BGR"),
+    "Preprocess": (stages["preprocessed"], "BGR"),
+    "OCR": (core.draw_words(stages["preprocessed"], stages["words"]), "RGB"),
 }
 summaries = core.stage_summaries(info, stages, cfg["pre"], cfg.get("engine", "tesseract"))
 
 with tabs["Pipeline"]:
-    # Overview: one thumbnail per stage, left to right, then each stage in detail on demand.
+    st.caption("The photo goes through four stages, left to right: find the receipt, flatten it, clean it up, "
+               "read it. Use an image's fullscreen button to zoom in.")
     strip = st.columns([4, 1, 4, 1, 4, 1, 4], vertical_alignment="center")
-    for k, (stage, (img, channels, _)) in enumerate(views.items()):
+    for k, (stage, (img, channels)) in enumerate(views.items()):
         if k:
             strip[2 * k - 1].markdown("<h2 style='text-align:center'>→</h2>", unsafe_allow_html=True)
         with strip[2 * k]:
-            show(img, f"{k + 1} {stage}", channels, max_h=THUMB_H)
-    for k, (stage, (img, channels, what)) in enumerate(views.items()):
-        with st.expander(f"**{k + 1} {stage}** · {summaries[stage]}"):
-            st.caption(what)
-            if stage == "OCR":
-                pic, raw = st.columns(2)
-                with pic:
-                    show(img, channels=channels)
-                raw.code(stages["text"] or "(no text)", language=None)
-            else:
-                show(img, channels=channels)
+            show(img, channels=channels, max_h=THUMB_H)
+            st.caption(f"**{k + 1} {stage}** · {summaries[stage]}")
+    next_button("Verification")
 
-    st.subheader("5 Items & checksum")
+with tabs["Verification"]:
+    top = st.container()  # checksum and totals, filled once the edited values are known
     st.caption("Fix anything the OCR got wrong: the checksum and the split use these values.")
     photo, left, right = st.columns([2, 3, 2])
     fmt, step = ("%.0f", 1.0) if currency == "IDR" else ("%.2f", 0.01)
@@ -189,6 +189,7 @@ with tabs["Pipeline"]:
     with right:
         fields = {k: st.number_input(k.capitalize(), min_value=0.0, max_value=1e9, value=None, step=step, format=fmt,
                                      key=k) for k in FIELDS}
+    next_button("Splitting")
 edited = core.frame_to_result(items, fields)
 state = edited["checksum"]
 
@@ -202,13 +203,13 @@ with top:
         st.badge(state.upper(), icon=icon, color=color)
         st.caption(f"Checksum: {state} — {meaning}")
 
-with tabs["Split the bill"]:
+with tabs["Splitting"]:
     people = list(dict.fromkeys(p.strip() for p in st.text_input(
         "People (comma-separated)", key="people", placeholder="e.g. Ana, Ben, Chloe").split(",") if p.strip()))
     if not people:
         st.info("Enter who was at the table, then pick who had each item.")
     elif not edited["items"]:
-        st.info("No items with a price: add them under Items & checksum in the Pipeline tab.")
+        st.info("No items with a price: add them in the Verification tab.")
     else:
         rows = core.priced_rows(items)  # row labels survive row deletions in the items table
         ss.setdefault("owners", {})
