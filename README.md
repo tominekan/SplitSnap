@@ -65,8 +65,9 @@ All commands run from the project root with the venv active.
     streamlit run src/demo/app.py
 
 Pick an evaluation receipt (SRD test, CORD test) or upload / take a photo, and a pipeline configuration.
-Tabs show each stage (receipt detection, rectification, preprocessing, OCR word boxes), an editable items
-table with the three-state checksum, the bill split between people, and for dataset receipts the pipeline
+The Pipeline tab shows the stages as a strip of thumbnails (receipt detection, rectification, preprocessing,
+OCR word boxes), each expandable with a one-line summary, then an editable items table with the three-state
+checksum. Other tabs split the bill between people (a checkbox grid) and, for dataset receipts, show the pipeline
 next to the hand label / ground truth and the cached Gemini answer (no API call). EasyOCR configurations
 appear only if EasyOCR is installed. The theme is in `.streamlit/config.toml`.
 

@@ -339,3 +339,21 @@ def test_owner_grid_round_trip_and_changes():
     assert core.grid_owners(core.owner_grid(rows, ["Ben", "Chloe"], {2: ["Ana", "Ben"]}), ["Ben", "Chloe"]) == \
         {0: [], 2: ["Ben"]}
     assert core.owner_grid([], ["Ana"], {}).empty
+
+
+def test_stage_summaries():
+    word = {"text": "TOTAL", "left": 0, "top": 0, "width": 50, "height": 10}
+    stages = {"rectified": np.zeros((2140, 812, 3), np.uint8), "words": [word, dict(word, left=60), dict(word, top=40)],
+              "times": {"rectify": 0.31, "preprocess": 0.94, "ocr": 1.12, "parse": 0.01}}
+    pre = {"denoise": True, "upscale": True, "clahe": False, "deskew": False, "binarize": "sauvola"}
+    s = core.stage_summaries({"fallback": False, "quad": [[0, 0]] * 4, "method": "paper"}, stages, pre)
+    assert s == {"Detect": "outline found (paper mask) · 0.3 s", "Rectify": "warped flat to 812×2140 px",
+                 "Preprocess": "denoise · upscale · sauvola · 0.9 s", "OCR": "3 words in 2 rows (tesseract) · 1.1 s"}
+    detect = {m: core.stage_summaries(info, stages, None)["Detect"] for m, info in {
+        "none": {"fallback": None, "quad": None},
+        "fallback": {"fallback": True, "quad": None, "method": "fallback"},
+        "oracle": {"fallback": False, "quad": [[0, 0]] * 4, "method": "oracle"},
+        "crop": {"fallback": False, "quad": [[0, 0]] * 4, "method": "otsu+crop"}}.items()}
+    assert detect["none"].startswith("skipped") and detect["fallback"].startswith("outline not found")
+    assert detect["oracle"].startswith("hand-labeled") and detect["crop"].startswith("no clean outline")
+    assert core.stage_summaries({"fallback": None, "quad": None}, stages, None)["Rectify"] == "unchanged"

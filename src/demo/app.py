@@ -30,7 +30,7 @@ from pipeline import get_configs, run_image  # noqa: E402
 
 FIELDS = ["subtotal", "discount", "tax", "tip", "total"]
 MIN_SIDE, MAX_SIDE = 50, 3000  # uploads: reject tiny images, downscale huge ones
-VIEW_H = 650  # display height cap so a tall receipt fits on screen (the image's fullscreen button zooms in)
+VIEW_H, THUMB_H = 650, 260  # display height caps so a tall receipt fits on screen (fullscreen button zooms in)
 
 
 class TooSmall(ValueError):
@@ -78,9 +78,9 @@ def run(src, config, currency, quad):
     return *run_image(img, get_configs()[config], currency, None if quad is None else np.array(quad)), full_size
 
 
-def show(img, caption=None, channels="BGR"):
-    """Show an image at most VIEW_H px tall, never wider than its column."""
-    img = core.fit_height(img, VIEW_H)
+def show(img, caption=None, channels="BGR", max_h=None):
+    """Show an image at most max_h (default VIEW_H) px tall, never wider than its column."""
+    img = core.fit_height(img, max_h or VIEW_H)
     st.image(img, caption=caption, channels=channels if img.ndim == 3 else "RGB", width=img.shape[1])
 
 
@@ -140,36 +140,40 @@ top = st.container()
 if full_size:
     st.caption(f"The {full_size[0]}×{full_size[1]} px photo was downscaled to {MAX_SIDE} px on its long side.")
 if not stages["text"].strip():
-    st.info("No text was read from this image: see the OCR tab, or try a sharper, closer photo.")
-names = ["Detect", "Rectify", "Preprocess", "OCR", "Items & checksum", "Split the bill"] + (["Compare"] if rec else [])
+    st.info("No text was read from this image: see the OCR step, or try a sharper, closer photo.")
+names = ["Pipeline", "Split the bill"] + (["Compare"] if rec else [])
 tabs = dict(zip(names, st.tabs(names)))
-info = result["rectify_info"]
+info, cfg = result["rectify_info"], get_configs()[config]
+views = {  # stage -> (image, channels, what the step does)
+    "Detect": (core.draw_quad(stages["original"], np.array(info["quad"]) if info.get("quad") else None), "RGB",
+               "Find the receipt's four corners in the photo (outline in green)."),
+    "Rectify": (stages["rectified"], "BGR", "Warp the receipt so it is flat and upright."),
+    "Preprocess": (stages["preprocessed"], "BGR", "Clean the image up for OCR."),
+    "OCR": (core.draw_words(stages["preprocessed"], stages["words"]), "RGB",
+            "Read the words and their boxes (one color per text row)."),
+}
+summaries = core.stage_summaries(info, stages, cfg["pre"], cfg.get("engine", "tesseract"))
 
-with tabs["Detect"]:
-    quad_found = np.array(info["quad"]) if info.get("quad") else None
-    show(core.draw_quad(stages["original"], quad_found), channels="RGB")
-    if "method" not in info:
-        st.caption("This configuration skips rectification: the photo goes to OCR as it is.")
-    elif info["fallback"]:
-        st.caption("The receipt outline was not found, so the whole photo is used.")
-    elif info["method"].endswith("+crop"):
-        st.caption("No clean receipt outline was found, so the photo is cropped to the likeliest area (green).")
-    else:
-        st.caption(f"Receipt outline in green ({'hand-labeled corners' if info['method'] == 'oracle' else 'detected'})"
-                   ": the photo is warped so the receipt is flat and upright.")
+with tabs["Pipeline"]:
+    # Overview: one thumbnail per stage, left to right, then each stage in detail on demand.
+    strip = st.columns([4, 1, 4, 1, 4, 1, 4], vertical_alignment="center")
+    for k, (stage, (img, channels, _)) in enumerate(views.items()):
+        if k:
+            strip[2 * k - 1].markdown("<h2 style='text-align:center'>→</h2>", unsafe_allow_html=True)
+        with strip[2 * k]:
+            show(img, f"{k + 1} {stage}", channels, max_h=THUMB_H)
+    for k, (stage, (img, channels, what)) in enumerate(views.items()):
+        with st.expander(f"**{k + 1} {stage}** · {summaries[stage]}"):
+            st.caption(what)
+            if stage == "OCR":
+                pic, raw = st.columns(2)
+                with pic:
+                    show(img, channels=channels)
+                raw.code(stages["text"] or "(no text)", language=None)
+            else:
+                show(img, channels=channels)
 
-with tabs["Rectify"]:
-    show(stages["rectified"], "Perspective-corrected receipt" if info.get("quad") else "Unchanged (no warp)")
-
-with tabs["Preprocess"]:
-    show(stages["preprocessed"], f"Preprocessing: {get_configs()[config]['pre'] or 'none'}")
-
-with tabs["OCR"]:
-    show(core.draw_words(stages["preprocessed"], stages["words"]), "OCR word boxes, one color per text row", "RGB")
-    with st.expander("Raw OCR text"):
-        st.code(stages["text"] or "(no text)", language=None)
-
-with tabs["Items & checksum"]:
+    st.subheader("5 Items & checksum")
     st.caption("Fix anything the OCR got wrong: the checksum and the split use these values.")
     photo, left, right = st.columns([2, 3, 2])
     fmt, step = ("%.0f", 1.0) if currency == "IDR" else ("%.2f", 0.01)
@@ -204,7 +208,7 @@ with tabs["Split the bill"]:
     if not people:
         st.info("Enter who was at the table, then pick who had each item.")
     elif not edited["items"]:
-        st.info("No items with a price: add them in the Items & checksum tab.")
+        st.info("No items with a price: add them under Items & checksum in the Pipeline tab.")
     else:
         rows = core.priced_rows(items)  # row labels survive row deletions in the items table
         ss.setdefault("owners", {})

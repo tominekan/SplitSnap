@@ -12,7 +12,8 @@ APP = ROOT / "src" / "demo" / "app.py"
 pytestmark = pytest.mark.skipif(not (ROOT / "data" / "srd").exists(), reason="data/srd missing")
 
 DEFAULT_CONFIG = "+rectify+preprocess+layout"
-TABS = ["Detect", "Rectify", "Preprocess", "OCR", "Items & checksum", "Split the bill", "Compare"]
+TABS = ["Pipeline", "Split the bill", "Compare"]
+STEPS = ["1 Detect", "2 Rectify", "3 Preprocess", "4 OCR"]
 FIELDS = ["subtotal", "discount", "tax", "tip", "total"]
 
 
@@ -61,6 +62,10 @@ def assign_all(at, names):
     assignments the grid is built from; the grid <-> assignments conversion is tested in test_demo_core.py."""
     at.session_state["owners"] = {i: list(names) for i in range(len(item_prices(at)))}
     return at.run()
+
+
+def step_labels(at):
+    return [e.label for e in at.expander]
 
 
 def owner_grid(at):
@@ -245,7 +250,7 @@ def test_oracle_config_on_labeled_corners():
     assert "Oracle · best" in labels, "SRD test receipts have hand-labeled corners, so oracle configs are offered"
     at.sidebar.selectbox(key="config").set_value("oracle-rectify+preprocess+layout").run()
     assert not at.exception
-    assert any("hand-labeled corners" in t for t in texts(at))
+    assert "hand-labeled corners" in step_labels(at)[0]
     upload(at, np.full((200, 200, 3), 255, np.uint8))  # uploads have no corners: back to the default config
     assert at.sidebar.selectbox(key="config").value == DEFAULT_CONFIG
 
@@ -266,3 +271,9 @@ def test_blank_upload_says_no_text():
 def test_huge_upload_is_downscaled():
     at = upload(start(), np.full((60, 3200, 3), 255, np.uint8))
     assert any("downscaled to 3000 px" in t for t in texts(at))
+
+
+def test_pipeline_steps_in_order_with_summaries():
+    labels = step_labels(start())
+    assert [re.sub(r"\*", "", lab).split(" · ")[0] for lab in labels] == STEPS
+    assert all(re.search(r" · \S", lab) for lab in labels)  # each header carries a summary

@@ -137,13 +137,15 @@ def parse_ocr(o, currency, cfg):
 
 
 def run_image(img, cfg, currency="USD", oracle_quad=None):
-    """The whole pipeline on one in-memory image: returns (result, stages), stages being the intermediate images/text."""
+    """The whole pipeline on one in-memory image: returns (result, stages), stages being the intermediate
+    images, OCR words and text, and the seconds each stage took."""
     o = ocr_image(img, cfg["rectify"], cfg["pre"], cfg["psm"], cfg.get("engine", "tesseract"), oracle_quad)
     t0 = time.perf_counter()
     res = parse_ocr(o, currency, cfg)
-    res["runtime_s"] = o["t_rectify"] + o["t_pre"] + o["t_ocr"] + (time.perf_counter() - t0)
+    times = {"rectify": o["t_rectify"], "preprocess": o["t_pre"], "ocr": o["t_ocr"], "parse": time.perf_counter() - t0}
+    res["runtime_s"] = sum(times.values())
     res["rectify_info"] = o["rectify_info"]
-    stages = {"original": img, **o["images"], "words": o["words"], "text": o["text"]}
+    stages = {"original": img, **o["images"], "words": o["words"], "text": o["text"], "times": times}
     return res, stages
 
 

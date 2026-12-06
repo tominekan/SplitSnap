@@ -12,7 +12,7 @@ from data import load_image
 SRD_IMG = ROOT / "data" / "srd" / "1100-receipt.jpg"
 SRD_SAVED = RESULTS / "predictions" / "+rectify+preprocess+layout" / "srd" / "1100.json"
 B0 = dict(rectify="none", pre=None, psm=3, parser="regex")
-STAGE_KEYS = {"original", "rectified", "preprocessed", "words", "text"}
+STAGE_KEYS = {"original", "rectified", "preprocessed", "words", "text", "times"}
 
 
 @pytest.fixture(scope="module")
@@ -35,6 +35,8 @@ def test_run_image_b0_regex(receipt):
     assert res["rectify_info"] == {"fallback": None, "quad": None}
     assert set(stages) == STAGE_KEYS
     assert stages["original"] is receipt
+    assert set(stages["times"]) == {"rectify", "preprocess", "ocr", "parse"}
+    assert sum(stages["times"].values()) == pytest.approx(res["runtime_s"])
     assert np.array_equal(stages["rectified"], receipt)
 
 

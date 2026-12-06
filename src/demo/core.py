@@ -19,6 +19,7 @@ from common import RESULTS  # noqa: E402
 from data import load_cord, load_srd, load_srd_labels, srd_split  # noqa: E402
 from parse_layout import group_rows  # noqa: E402
 from pipeline import CHECKSUM_TOL, checksum, dataset_records  # noqa: E402
+from preprocess import describe  # noqa: E402
 
 UNASSIGNED = None  # bucket key for items nobody claimed (and their share of the extras)
 ROW_COLORS = [(230, 25, 75), (60, 180, 75), (0, 130, 200), (245, 130, 48), (145, 30, 180), (70, 240, 240)]
@@ -97,6 +98,27 @@ def draw_words(img, words):
             x, y = int(w["left"]), int(w["top"])
             cv2.rectangle(out, (x, y), (x + int(w["width"]), y + int(w["height"])), ROW_COLORS[k % len(ROW_COLORS)], 2)
     return out
+
+
+def stage_summaries(info, stages, pre, engine="tesseract"):
+    """One-line summary per stage (Detect, Rectify, Preprocess, OCR) for the app's step headers, from
+    run_image's rectify_info and stages and the configuration's preprocessing options."""
+    t, words, method = stages["times"], stages["words"], info.get("method")
+    if method is None:
+        detect = "skipped in this configuration"
+    elif info["fallback"]:
+        detect = "outline not found: whole photo used"
+    elif method == "oracle":
+        detect = "hand-labeled corners"
+    elif method.endswith("+crop"):
+        detect = "no clean outline: cropped to the likeliest area"
+    else:
+        detect = f"outline found ({method} mask)"
+    h, w = stages["rectified"].shape[:2]
+    return {"Detect": f"{detect} · {t['rectify']:.1f} s",
+            "Rectify": f"warped flat to {w}×{h} px" if info.get("quad") else "unchanged",
+            "Preprocess": f"{describe(pre).replace('+', ' · ')} · {t['preprocess']:.1f} s" if pre else "none",
+            "OCR": f"{len(words)} words in {len(group_rows(words))} rows ({engine}) · {t['ocr']:.1f} s"}
 
 
 def fit_height(img, max_h):
