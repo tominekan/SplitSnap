@@ -230,15 +230,22 @@ with tabs["Splitting"]:
         st.caption("Click who had each item; pick several people to share an item evenly.")
         tag = hashlib.md5(repr(people).encode()).hexdigest()[:8]  # new people list: fresh buttons, seeded from owners
         layout = [3, 1, 6]
-        for col, text in zip(st.columns(layout), ["Item", f"Price ({currency})", "Who had it"]):
-            col.caption(text)
+        head = st.columns(layout, vertical_alignment="bottom")
+        head[0].caption("Item")
+        head[1].caption(f"Price ({currency})")
+        for col, p in zip(head[2].columns(len(people)), people):  # names once, above their column of cells
+            col.caption(f"**{p}**", text_alignment="center")
+        # Cells are blank buttons (selected ones fill in). Each label is a no-break space plus a different number
+        # of zero-width spaces: invisible, but distinct, which Streamlit's test harness needs to tell them apart.
+        blank = {p: "\u00a0" + "\u200b" * k for k, p in enumerate(people)}
         for label, it in rows:
             name, price, who = st.columns(layout, vertical_alignment="center")
             name.write(it["name"] or "Item")
             price.write(f"{it['price']:,.{0 if currency == 'IDR' else 2}f}")
             ss.owners[label] = who.segmented_control(
                 it["name"] or "Item", people, selection_mode="multi", key=f"own_{label}_{tag}", width="stretch",
-                default=[p for p in ss.owners.get(label, []) if p in people], label_visibility="collapsed")
+                format_func=blank.get, default=[p for p in ss.owners.get(label, []) if p in people],
+                label_visibility="collapsed")
         owners = [ss.owners[label] for label, _ in rows]
         pct = 0
         if edited["tip"] is None:

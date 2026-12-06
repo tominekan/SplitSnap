@@ -67,6 +67,11 @@ def owner_controls(at):
     return [c for c in at.segmented_control if (c.key or "").startswith("own_")]
 
 
+def people_header(at):
+    """Names above the 'who had it' cells (each shown once, bold)."""
+    return [c.value.strip("*") for c in at.caption if re.fullmatch(r"\*\*[^*]+\*\*", c.value)]
+
+
 def assign_all(at, names):
     """Select `names` for every item, as clicking the buttons would."""
     for c in owner_controls(at):
@@ -110,7 +115,9 @@ def test_split_the_bill():
     at = start()
     at.text_input(key="people").set_value("A, B").run()
     assert not at.exception
-    assert owner_controls(at) and all(c.options == ["A", "B"] for c in owner_controls(at))
+    assert owner_controls(at) and all(len(c.options) == 2 for c in owner_controls(at))
+    assert people_header(at) == ["A", "B"]
+    assert not any("A" in o or "B" in o for c in owner_controls(at) for o in c.options)  # cells are blank
     assign_all(at, ["A"])
     assert not at.exception
     assert all(c.value == ["A"] for c in owner_controls(at))
@@ -189,7 +196,7 @@ def test_duplicate_people():
     at = start()
     at.text_input(key="people").set_value("A, A, B").run()
     assert not at.exception
-    assert owner_controls(at)[0].options == ["A", "B"]
+    assert people_header(at) == ["A", "B"] and len(owner_controls(at)[0].options) == 2
     assert list(split_table(at).index) == ["A", "B"]
 
 
@@ -328,7 +335,8 @@ def test_selections_survive_people_changes():
     at.text_input(key="people").set_value("A, B").run()
     assign_all(at, ["A", "B"])
     at.text_input(key="people").set_value("A, B, C").run()  # a new person keeps everyone's selections
-    assert all(c.options == ["A", "B", "C"] and c.value == ["A", "B"] for c in owner_controls(at))
+    assert people_header(at) == ["A", "B", "C"]
+    assert all(c.value == ["A", "B"] for c in owner_controls(at))
     at.text_input(key="people").set_value("B, C").run()  # a removed person's selections go with them
     assert all(c.value == ["B"] for c in owner_controls(at))
     assert not at.exception
