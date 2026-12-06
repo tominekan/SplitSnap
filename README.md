@@ -54,10 +54,21 @@ All commands run from the project root with the venv active.
 | Failure analysis | `python src/failures.py` | `results/failures.md`, `figures/rectify_failures/` |
 | Figures | `python src/figures.py`, then run `notebooks/results.ipynb` | `figures/`, `figures/results/` |
 | Bill-splitting demo | `jupyter notebook notebooks/demo.ipynb` | |
+| Tests | `python -m pytest -q` | |
 
 - OCR output is cached in `data/cache/ocr/`, so a re-run of `evaluate.py` takes seconds. `--no-cache` recomputes everything (~25 min with Tesseract, longer with EasyOCR). Without `SPLITSNAP_EASYOCR=1` the EasyOCR rows are skipped.
 - The VLM needs `GEMINI_API_KEY` in the environment or in `.env` (gitignored). Answers are cached in `data/cache/vlm/`; `python src/vlm_baseline.py --score-only` re-scores them **without calling the API**.
 - `src/dev/` holds the scripts used to choose settings on the validation splits only (logs in `results/logs/`).
+
+## Demo app
+
+    streamlit run src/demo/app.py
+
+Pick an evaluation receipt (SRD test, CORD test) or upload / take a photo, and a pipeline configuration.
+Tabs show each stage (receipt detection, rectification, preprocessing, OCR word boxes), an editable items
+table with the three-state checksum, the bill split between people, and for dataset receipts the pipeline
+next to the hand label / ground truth and the cached Gemini answer (no API call). EasyOCR configurations
+appear only if EasyOCR is installed. The theme is in `.streamlit/config.toml`.
 
 ## SRD labeling
 
@@ -86,6 +97,8 @@ App shortcuts: ⌘ Enter save and next, ⌘ ⇧ Enter save as flagged, ⌘ ⇧ �
 - `src/vlm_baseline.py`: Gemini reference (iteration 6)
 - `src/failures.py`, `src/figures.py`: failure analysis and figures
 - `src/labeling/`: labeling app, drafts, label checker
+- `src/demo/`: demo app (`app.py`) and its Streamlit-free logic (`core.py`: bill split, overlays, references)
+- `tests/`: pytest suite (pipeline API, demo logic, demo app via Streamlit's AppTest)
 
 ## Datasets
 - CORD v2, `naver-clova-ix/cord-v2` on Hugging Face: test split for reporting, validation split for development.

@@ -1,0 +1,222 @@
+"""UI tests for src/demo/app.py with Streamlit's AppTest harness (OCR results are cached, so the suite is fast)."""
+import math
+import re
+from pathlib import Path
+
+import pytest
+from streamlit.testing.v1 import AppTest
+
+ROOT = Path(__file__).resolve().parent.parent
+APP = ROOT / "src" / "demo" / "app.py"
+pytestmark = pytest.mark.skipif(not (ROOT / "data" / "srd").exists(), reason="data/srd missing")
+
+DEFAULT_CONFIG = "+rectify+preprocess+layout"
+TABS = ["Detect", "Rectify", "Preprocess", "OCR", "Items & checksum", "Split the bill", "Compare"]
+FIELDS = ["subtotal", "discount", "tax", "tip", "total"]
+
+
+def start():
+    at = AppTest.from_file(str(APP), default_timeout=120).run()
+    assert not at.exception
+    return at
+
+
+def texts(at):
+    """Every markdown / text / caption string on the page."""
+    return [e.value for e in list(at.markdown) + list(at.text) + list(at.caption)]
+
+
+def checksum_text(at):
+    found = [t for t in texts(at) if "Checksum:" in t]
+    assert found, "no 'Checksum:' element"
+    return found[0]
+
+
+def item_prices(at):
+    """Prices of the items currently offered to the editor (rows without a price skipped)."""
+    df = at.data_editor(key="items").value
+    return [float(p) for p in df["price"] if not math.isnan(float(p))]
+
+
+def num(at, key):
+    v = at.number_input(key=key).value
+    return 0.0 if v is None or (isinstance(v, float) and math.isnan(v)) else float(v)
+
+
+def split_table(at):
+    tables = [d.value for d in at.dataframe if "person" in d.value.columns]
+    assert tables, "no split dataframe"
+    return tables[0].set_index("person")
+
+
+def compare_table(at):
+    tables = [d.value for d in at.dataframe if "Pipeline" in d.value.columns]
+    assert tables, "no compare dataframe"
+    return tables[0]
+
+
+def n_owner_widgets(at):
+    return len([m for m in at.multiselect if (m.key or "").startswith("owner_")])
+
+
+def test_default_run():
+    at = start()
+    assert at.sidebar.radio(key="source").value == "Dataset receipt"
+    assert at.sidebar.selectbox(key="receipt").options[0].startswith("SRD")
+    assert at.sidebar.selectbox(key="receipt").value == at.sidebar.selectbox(key="receipt").options[0]
+    assert at.sidebar.selectbox(key="config").value == DEFAULT_CONFIG
+    assert [t.label for t in at.tabs] == TABS
+    assert re.search(r"Checksum:\W*(pass|fail|unchecked)\b", checksum_text(at))
+
+
+def test_editing_fields_drives_checksum():
+    at = start()
+    sub = round(sum(item_prices(at)), 2)
+    for k, v in dict(subtotal=sub, discount=0.0, tax=1.0, tip=0.0, total=round(sub + 1.0, 2)).items():
+        at.number_input(key=k).set_value(v)
+    at.run()
+    assert not at.exception
+    assert "Checksum: pass" in checksum_text(at)
+
+    at.number_input(key="total").set_value(round(sub + 6.0, 2)).run()
+    assert not at.exception
+    assert "Checksum: fail" in checksum_text(at)
+
+    at.number_input(key="total").set_value(None).run()
+    assert not at.exception
+    assert "Checksum: unchecked" in checksum_text(at)
+
+
+def unassigned_warnings(at):
+    return [w for w in at.warning if "unassigned" in w.value.lower()]
+
+
+def test_split_the_bill():
+    at = start()
+    at.text_input(key="people").set_value("A, B").run()
+    assert not at.exception
+    n = n_owner_widgets(at)
+    assert n > 0
+    for i in range(n):
+        at.multiselect(key=f"owner_{i}").set_value(["A"])
+    at.run()
+    assert not at.exception
+    assert [m.options for m in at.multiselect if m.key == "owner_0"][0] == ["A", "B"]
+
+    tip = num(at, "tip") if any(m.key == "tip" for m in at.number_input) else 0.0
+    if any(m.key == "tip_pct" for m in at.number_input):
+        assert at.number_input(key="tip_pct").value == 0
+    grand = sum(item_prices(at)) - num(at, "discount") + num(at, "tax") + tip
+    table = split_table(at)
+    assert list(table.index) == ["A", "B"]
+    assert table.loc["A", "owes"] == pytest.approx(grand, abs=0.011)
+    assert table.loc["B", "owes"] == 0
+    assert not unassigned_warnings(at)
+
+    at.multiselect(key="owner_0").set_value([]).run()
+    assert not at.exception
+    assert unassigned_warnings(at)
+
+
+def test_config_switch_resets_fields():
+    at = start()
+    at.number_input(key="tax").set_value(123.45).run()
+    assert num(at, "tax") == pytest.approx(123.45)
+    at.sidebar.selectbox(key="config").set_value("B0").run()
+    assert not at.exception
+    assert at.sidebar.selectbox(key="config").value == "B0"
+    tax = at.number_input(key="tax").value
+    assert tax != 123.45
+    assert "Checksum:" in checksum_text(at)
+
+
+def test_upload_without_file_shows_info():
+    at = start()
+    at.sidebar.radio(key="source").set_value("Upload photo").run()
+    assert not at.exception
+    assert len(at.info) >= 1
+    assert len(at.tabs) == 0
+
+
+def test_cord_receipt():
+    at = start()
+    cord = [o for o in at.sidebar.selectbox(key="receipt").options if o.startswith("CORD")]
+    assert cord, "no CORD receipts offered"
+    at.sidebar.selectbox(key="receipt").set_value(cord[0]).run()
+    assert not at.exception
+    assert at.sidebar.selectbox(key="receipt").value == cord[0]
+    assert "Checksum:" in checksum_text(at)
+    assert "CORD ground truth" in compare_table(at).columns
+
+
+def test_compare_tab_srd():
+    cols = compare_table(start()).columns
+    assert "Pipeline" in cols and "Hand label" in cols
+
+
+def test_upload_real_image():
+    img = sorted((ROOT / "data" / "srd").glob("*.jpg"))[0]
+    at = start()
+    at.sidebar.radio(key="source").set_value("Upload photo").run()
+    at.sidebar.file_uploader(key="upload").set_value((img.name, img.read_bytes(), "image/jpeg")).run()
+    assert not at.exception
+    assert [t.label for t in at.tabs] == [t for t in TABS if t != "Compare"]
+    assert "Checksum:" in checksum_text(at)
+
+
+def test_upload_undecodable():
+    at = start()
+    at.sidebar.radio(key="source").set_value("Upload photo").run()
+    at.sidebar.file_uploader(key="upload").set_value(("bad.jpg", b"not an image", "image/jpeg")).run()
+    assert not at.exception
+    assert any("Could not read this file" in e.value for e in at.error)
+    assert len(at.tabs) == 0
+
+
+def test_duplicate_people():
+    at = start()
+    at.text_input(key="people").set_value("A, A, B").run()
+    assert not at.exception
+    assert at.multiselect(key="owner_0").options == ["A", "B"]
+    assert list(split_table(at).index) == ["A", "B"]
+
+
+def test_upload_degenerate_image():
+    """A 1x3000 px image (it used to crash receipt detection) is rejected as too small, with no traceback."""
+    import io
+    from PIL import Image
+    buf = io.BytesIO()
+    Image.new("RGB", (1, 3000), "white").save(buf, "JPEG")
+    at = start()
+    at.sidebar.radio(key="source").set_value("Upload photo").run()
+    at.sidebar.file_uploader(key="upload").set_value(("thin.jpg", buf.getvalue(), "image/jpeg")).run()
+    assert not at.exception
+    assert any("Could not read this file" in e.value for e in at.error)
+    assert len(at.tabs) == 0
+
+
+def test_tip_pct_total_matches_checksum():
+    at = start()
+    at.text_input(key="people").set_value("A, B").run()
+    for i in range(n_owner_widgets(at)):
+        at.multiselect(key=f"owner_{i}").set_value(["A"])
+    at.number_input(key="tip_pct").set_value(15).run()
+    assert not at.exception
+    together = [t for t in texts(at) if "Everyone together" in t]
+    assert together and "check the fields" not in together[0]
+
+
+def test_edits_survive_source_switch():
+    at = start()
+    at.number_input(key="tax").set_value(7.0).run()
+    at.sidebar.radio(key="source").set_value("Upload photo").run()
+    at.sidebar.radio(key="source").set_value("Dataset receipt").run()
+    assert not at.exception
+    assert at.number_input(key="tax").value == 7.0
+
+    receipt = at.sidebar.selectbox(key="receipt")
+    first, other = receipt.options[0], receipt.options[1]
+    receipt.set_value(other).run()
+    at.sidebar.selectbox(key="receipt").set_value(first).run()
+    assert not at.exception
+    assert at.number_input(key="tax").value != 7.0

@@ -1,0 +1,8 @@
+# Theme for the demo app (also applies to the labeling app when run from the project root).
+[theme]
+base = "light"
+primaryColor = "#0f766e"             # deep teal
+backgroundColor = "#fbfaf7"          # receipt paper
+secondaryBackgroundColor = "#f1efe9"
+textColor = "#1f2933"
+font = "sans serif"

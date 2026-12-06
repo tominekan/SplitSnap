@@ -63,7 +63,10 @@ def easyocr_configs(pre, psm):
     }
 
 
-def checksum(r, rel_tol=0.005):
+CHECKSUM_TOL = 0.005  # relative tolerance of the checksum (0.5% of the total)
+
+
+def checksum(r, rel_tol=CHECKSUM_TOL):
     """Three-state checksum (D16, D23): 'pass', 'fail' or 'unchecked', within 0.5% of the total.
     Identities: items = subtotal, and subtotal - discount + tax + tip = total. A missing subtotal is
     derived from the items, so only the second identity is checked. With no total, or no subtotal and
