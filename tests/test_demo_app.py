@@ -267,7 +267,7 @@ def test_idr_amounts_without_decimals():
     cord = next(o for o in at.selectbox(key="receipt").options if o.startswith("CORD"))
     at.selectbox(key="receipt").set_value(cord).run()
     assert at.number_input(key="total").proto.format == "%.0f"
-    assert any(re.search(r"\d IDR", str(m.value)) and not re.search(r"\.\d\d IDR", str(m.value)) for m in at.metric)
+    assert any(re.fullmatch(r"Rp [\d,]+", str(m.value)) for m in at.metric)  # rupiah, no cents
 
 
 def test_blank_upload_says_no_text():
@@ -318,7 +318,7 @@ def test_person_cards():
     assign_all(at, ["A"])
     cards = {m.label: m.value for m in at.metric if m.label in ("A", "B")}
     table = split_table(at)
-    assert cards == {"A": f"{table.loc['A', 'owes']:,.2f} USD", "B": "0.00 USD"}
+    assert cards == {"A": f"${table.loc['A', 'owes']:,.2f}", "B": "$0.00"}
     assert "Nothing ticked yet" in texts(at)  # B's card
 
 
@@ -343,3 +343,12 @@ def test_selections_survive_people_changes():
     at.text_input(key="people").set_value("B, C").run()  # a removed person's selections go with them
     assert all(c.value == ["B"] for c in owner_controls(at))
     assert not at.exception
+
+
+def test_dollar_amounts_escaped_in_markdown():
+    """Two unescaped $ in one markdown string render as math, so every $ in markdown text is escaped."""
+    at = start()
+    at.text_input(key="people").set_value("A, B").run()
+    at.number_input(key="tip_pct").set_value(15).run()
+    together = [t for t in texts(at) if "Everyone together" in t]
+    assert together and together[0].count("$") >= 2 and together[0].count("$") == together[0].count(r"\$")

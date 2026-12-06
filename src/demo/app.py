@@ -100,7 +100,16 @@ def show(img, caption=None, channels="BGR", max_h=None):
 
 
 def money(v, cur):
-    return "—" if v is None else f"{v:,.{0 if cur == 'IDR' else 2}f} {cur}"
+    """$1,234.56 for USD, Rp 60,000 for IDR (no cents); minus sign in front."""
+    if v is None:
+        return "—"
+    sign, amount = "-" if v < 0 else "", f"{abs(v):,.{0 if cur == 'IDR' else 2}f}"
+    return f"{sign}Rp {amount}" if cur == "IDR" else f"{sign}${amount}"
+
+
+def md(text):
+    """Escape $ for markdown elements (two $ signs would otherwise render the text between them as math)."""
+    return text.replace("$", r"\$")
 
 
 # ------------------------------------------------------------------ header: input and configuration
@@ -179,7 +188,6 @@ summaries = core.stage_summaries(info, stages, cfg["pre"], cfg.get("engine", "te
 
 with tabs["Verification"]:
     top = st.container(border=True)  # checksum and totals, filled once the edited values are known
-    st.caption("Fix anything the OCR got wrong: the checksum and the split use these values.")
     photo, left, right = st.container(border=True).columns([2, 3, 2])
     fmt, step = ("%.0f", 1.0) if currency == "IDR" else ("%.2f", 0.01)
     with photo:  # the receipt next to the table, to check what the OCR misread
@@ -260,7 +268,7 @@ with tabs["Splitting"]:
                                   width=220)
         s = core.split_receipt(edited, owners, people, pct)
         if any(not o for o in owners):
-            st.warning(f"Some items are unassigned: {money(s['unassigned'], currency)} is not covered by anyone.")
+            st.warning(md(f"Some items are unassigned: {money(s['unassigned'], currency)} is not covered by anyone."))
         cards = st.columns(min(len(people), 4))
         for k, r in enumerate(s["rows"]):  # one card per person: what they owe, what they had
             with cards[k % len(cards)].container(border=True):
@@ -270,7 +278,7 @@ with tabs["Splitting"]:
                 st.caption(", ".join(had) or "Nothing ticked yet")
                 extras = [f"{f.capitalize()} {money(r[f], currency)}" for f in ("discount", "tax", "tip") if r[f]]
                 if extras:
-                    st.caption(" · ".join(extras))
+                    st.caption(md(" · ".join(extras)))
         with st.expander("Breakdown table"):
             st.dataframe(pd.DataFrame(s["rows"]), hide_index=True, column_config={
                 "person": st.column_config.TextColumn("Person"),
@@ -283,7 +291,7 @@ with tabs["Splitting"]:
         if expected is not None and round(together - expected, 2) != 0:
             note += (f", difference {money(together - expected, currency)} — "
                      + ("within the checksum tolerance" if s["ok"] else "check the fields"))
-        st.markdown(f"**Everyone together: {money(together, currency)}** ({note})")
+        st.markdown(md(f"**Everyone together: {money(together, currency)}** ({note})"))
 
 if rec:
     with tabs["Compare"]:
