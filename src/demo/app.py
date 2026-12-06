@@ -190,7 +190,7 @@ with tabs["Verification"]:
                 "qty": st.column_config.NumberColumn("Qty", min_value=0, step=1, format="%d"),
                 "price": st.column_config.NumberColumn(f"Price ({currency})", format=fmt)})
         zeros = core.zero_price_rows(items)
-        if st.button("Remove items priced 0", key="drop_zero", disabled=not zeros,
+        if st.button(f"Remove items priced 0 ({len(zeros)})", key="drop_zero", disabled=not zeros,
                      help="Free lines such as '0.00 Delivery' or modifiers"):
             ss.items_base, ss.items_reset = items.drop(index=zeros), True  # keeps the other rows' labels (owners)
             st.rerun()
