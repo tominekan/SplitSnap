@@ -142,15 +142,15 @@ if ss.pop("items_reset", False):  # rows were removed by a button: restart the e
 if full_size:
     st.caption(f"The {full_size[0]}×{full_size[1]} px photo was downscaled to {MAX_SIDE} px on its long side.")
 if not stages["text"].strip():
-    st.info("No text was read from this image: see the OCR stage in the Pipeline tab, or try a sharper, closer photo.")
-names = ["Pipeline", "Verification", "Splitting"] + (["Compare"] if rec else [])
+    st.info("No text was read from this image: see how the pipeline read it (bottom of Verification), or try a sharper, closer photo.")
+names = ["Verification", "Splitting"] + (["Compare"] if rec else [])
 if ss.get("tab") not in names:  # e.g. Compare after switching to an upload
     ss.pop("tab", None)
 tabs = dict(zip(names, st.tabs(names, key="tab", on_change="rerun")))
 
 
 def next_button(to):
-    """Primary button that opens tab `to` (the flow is Pipeline -> Verification -> Splitting)."""
+    """Primary button that opens tab `to` (the flow is Verification -> Splitting)."""
     st.button(f"Next: {to} →", key=f"next_{to}", type="primary", on_click=lambda: ss.update(tab=to))
 
 
@@ -162,18 +162,6 @@ views = {  # stage -> (image, channels)
     "OCR": (core.draw_words(stages["preprocessed"], stages["words"]), "RGB"),
 }
 summaries = core.stage_summaries(info, stages, cfg["pre"], cfg.get("engine", "tesseract"))
-
-with tabs["Pipeline"]:
-    st.caption("The photo goes through four stages, left to right: find the receipt, flatten it, clean it up, "
-               "read it. Use an image's fullscreen button to zoom in.")
-    strip = st.columns([4, 1, 4, 1, 4, 1, 4], vertical_alignment="center")
-    for k, (stage, (img, channels)) in enumerate(views.items()):
-        if k:
-            strip[2 * k - 1].markdown("<h2 style='text-align:center'>→</h2>", unsafe_allow_html=True)
-        with strip[2 * k]:
-            show(img, channels=channels, max_h=THUMB_H)
-            st.caption(f"**{k + 1} {stage}** · {summaries[stage]}")
-    next_button("Verification")
 
 with tabs["Verification"]:
     top = st.container()  # checksum and totals, filled once the edited values are known
@@ -198,6 +186,16 @@ with tabs["Verification"]:
         fields = {k: st.number_input(k.capitalize(), min_value=0.0, max_value=1e9, value=None, step=step, format=fmt,
                                      key=k) for k in FIELDS}
     next_button("Splitting")
+    with st.expander("How the pipeline read this photo"):
+        st.caption("Four stages, left to right: find the receipt, flatten it, clean it up, read it. "
+                   "Use an image's fullscreen button to zoom in.")
+        strip = st.columns([4, 1, 4, 1, 4, 1, 4], vertical_alignment="center")
+        for k, (stage, (img, channels)) in enumerate(views.items()):
+            if k:
+                strip[2 * k - 1].markdown("<h2 style='text-align:center'>→</h2>", unsafe_allow_html=True)
+            with strip[2 * k]:
+                show(img, channels=channels, max_h=THUMB_H)
+                st.caption(f"**{k + 1} {stage}** · {summaries[stage]}")
 edited = core.frame_to_result(items, fields)
 state = edited["checksum"]
 

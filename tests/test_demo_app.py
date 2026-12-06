@@ -12,7 +12,7 @@ APP = ROOT / "src" / "demo" / "app.py"
 pytestmark = pytest.mark.skipif(not (ROOT / "data" / "srd").exists(), reason="data/srd missing")
 
 DEFAULT_CONFIG = "+rectify+preprocess+layout"
-TABS = ["Pipeline", "Verification", "Splitting", "Compare"]
+TABS = ["Verification", "Splitting", "Compare"]
 STEPS = ["1 Detect", "2 Rectify", "3 Preprocess", "4 OCR"]
 FIELDS = ["subtotal", "discount", "tax", "tip", "total"]
 
@@ -65,7 +65,7 @@ def assign_all(at, names):
 
 
 def step_labels(at):
-    """Captions under the Pipeline tab's stage thumbnails, e.g. '**1 Detect** · outline found ...'."""
+    """Captions under the pipeline dropdown's stage thumbnails, e.g. '**1 Detect** · outline found ...'."""
     return [c.value for c in at.caption if re.match(r"\*\*\d ", c.value)]
 
 
@@ -278,13 +278,12 @@ def test_pipeline_steps_in_order_with_summaries():
     labels = step_labels(start())
     assert [re.sub(r"\*", "", lab).split(" · ")[0] for lab in labels] == STEPS
     assert all(re.search(r" · \S", lab) for lab in labels)  # each caption carries a summary
-    assert not start().expander  # no per-stage detail sections
+    assert [e.label for e in start().expander] == ["How the pipeline read this photo"]
 
 
 def test_next_buttons_walk_the_flow():
     at = start()
-    at.button(key="next_Verification").click().run()
-    assert at.session_state["tab"] == "Verification"
+    assert not [b for b in at.button if b.key == "next_Verification"]  # Verification is the first tab
     at.button(key="next_Splitting").click().run()
     assert at.session_state["tab"] == "Splitting"
     assert any("Checksum:" in t for t in texts(at))  # the checksum lives on the Verification tab
