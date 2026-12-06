@@ -319,3 +319,10 @@ def test_split_receipt_reconciliation():
     assert near["ok"] and near["together"] != near["expected"]
     off = core.split_receipt(result([10.0, 5.0], total=16.0), owners, people)
     assert not off["ok"]
+
+
+def test_fit_height():
+    tall = np.zeros((2000, 500, 3), np.uint8)
+    assert core.fit_height(tall, 650).shape == (650, 162, 3)
+    gray = np.zeros((300, 400), np.uint8)
+    assert core.fit_height(gray, 650) is gray  # already short enough: unchanged

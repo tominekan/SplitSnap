@@ -30,6 +30,7 @@ from pipeline import get_configs, run_image  # noqa: E402
 
 FIELDS = ["subtotal", "discount", "tax", "tip", "total"]
 MIN_SIDE, MAX_SIDE = 50, 3000  # uploads: reject tiny images, downscale huge ones
+VIEW_H = 650  # display height cap so a tall receipt fits on screen (the image's fullscreen button zooms in)
 
 
 class TooSmall(ValueError):
@@ -77,8 +78,10 @@ def run(src, config, currency, quad):
     return *run_image(img, get_configs()[config], currency, None if quad is None else np.array(quad)), full_size
 
 
-def show(img, caption=None):
-    st.image(img, caption=caption, channels="BGR" if img.ndim == 3 else "RGB", width="stretch")
+def show(img, caption=None, channels="BGR"):
+    """Show an image at most VIEW_H px tall, never wider than its column."""
+    img = core.fit_height(img, VIEW_H)
+    st.image(img, caption=caption, channels=channels if img.ndim == 3 else "RGB", width=img.shape[1])
 
 
 def money(v, cur):
@@ -144,7 +147,7 @@ info = result["rectify_info"]
 
 with tabs["Detect"]:
     quad_found = np.array(info["quad"]) if info.get("quad") else None
-    st.image(core.draw_quad(stages["original"], quad_found), width="stretch")
+    show(core.draw_quad(stages["original"], quad_found), channels="RGB")
     if "method" not in info:
         st.caption("This configuration skips rectification: the photo goes to OCR as it is.")
     elif info["fallback"]:
@@ -162,15 +165,16 @@ with tabs["Preprocess"]:
     show(stages["preprocessed"], f"Preprocessing: {get_configs()[config]['pre'] or 'none'}")
 
 with tabs["OCR"]:
-    st.image(core.draw_words(stages["preprocessed"], stages["words"]), width="stretch",
-             caption="OCR word boxes, one color per text row")
+    show(core.draw_words(stages["preprocessed"], stages["words"]), "OCR word boxes, one color per text row", "RGB")
     with st.expander("Raw OCR text"):
         st.code(stages["text"] or "(no text)", language=None)
 
 with tabs["Items & checksum"]:
     st.caption("Fix anything the OCR got wrong: the checksum and the split use these values.")
-    left, right = st.columns([3, 2])
+    photo, left, right = st.columns([2, 3, 2])
     fmt, step = ("%.0f", 1.0) if currency == "IDR" else ("%.2f", 0.01)
+    with photo:  # the receipt next to the table, to check what the OCR misread
+        show(stages["rectified"])
     with left:
         items = st.data_editor(
             core.items_frame(result).astype({"qty": float, "price": float}), key="items", num_rows="dynamic",

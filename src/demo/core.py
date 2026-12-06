@@ -99,6 +99,12 @@ def draw_words(img, words):
     return out
 
 
+def fit_height(img, max_h):
+    """Downscale `img` so it is at most max_h pixels tall (for display; smaller images are returned as is)."""
+    h = img.shape[0]
+    return img if h <= max_h else cv2.resize(img, None, fx=max_h / h, fy=max_h / h, interpolation=cv2.INTER_AREA)
+
+
 def items_frame(result):
     """The result's items as an editable table (name, qty, price)."""
     return pd.DataFrame(result["items"], columns=["name", "qty", "price"])
