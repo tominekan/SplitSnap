@@ -18,7 +18,7 @@ import pandas as pd  # noqa: E402
 from common import RESULTS  # noqa: E402
 from data import load_cord, load_srd, load_srd_labels, srd_split  # noqa: E402
 from parse_layout import group_rows  # noqa: E402
-from pipeline import checksum, dataset_records  # noqa: E402
+from pipeline import CHECKSUM_TOL, checksum, dataset_records  # noqa: E402
 
 UNASSIGNED = None  # bucket key for items nobody claimed (and their share of the extras)
 ROW_COLORS = [(230, 25, 75), (60, 180, 75), (0, 130, 200), (245, 130, 48), (145, 30, 180), (70, 240, 240)]
@@ -104,13 +104,38 @@ def items_frame(result):
     return pd.DataFrame(result["items"], columns=["name", "qty", "price"])
 
 
+def priced_rows(df):
+    """(row label, item) for each row of the edited table that has a price; a missing quantity counts as 1.
+    st.data_editor keeps a row's index label when other rows are deleted or added, so per-item choices
+    (who had it) keyed by the label stay with their item."""
+    return [(label, {"name": "" if pd.isna(r.name) else str(r.name), "qty": 1 if pd.isna(r.qty) else int(r.qty),
+                     "price": round(float(r.price), 2)})
+            for label, r in zip(df.index, df.itertuples()) if not pd.isna(r.price)]
+
+
 def frame_to_result(df, fields):
     """Edited table + header fields (subtotal, discount, tax, tip, total) -> pipeline result with a fresh
-    checksum. Rows without a price are dropped; a missing quantity counts as 1."""
-    items = [{"name": "" if pd.isna(r.name) else str(r.name), "qty": 1 if pd.isna(r.qty) else int(r.qty),
-              "price": round(float(r.price), 2)} for r in df.itertuples() if not pd.isna(r.price)]
-    res = {"items": items, **{k: None if v is None or math.isnan(v) else v for k, v in fields.items()}}
+    checksum. Rows without a price are dropped (see priced_rows)."""
+    res = {"items": [it for _, it in priced_rows(df)],
+           **{k: None if v is None or math.isnan(v) else v for k, v in fields.items()}}
     return {**res, "checksum": checksum(res)}
+
+
+def split_receipt(result, owners, people, tip_pct=0):
+    """Split an (edited) result; owners has one name list per result item. A receipt without a tip gets
+    tip_pct percent of its subtotal (the items sum if there is none). Returns rows and unassigned (as
+    split_bill), the tip used, together (everyone plus unassigned), expected (receipt total plus the added
+    tip; None without a total) and ok (together is within the checksum tolerance of expected)."""
+    tip = result["tip"]
+    if tip is None:
+        sub = result["subtotal"] if result["subtotal"] is not None else sum(i["price"] for i in result["items"])
+        tip = round(sub * tip_pct / 100, 2)
+    rows, unassigned = split_bill(result["items"], owners, people, tax=result["tax"], tip=tip,
+                                  discount=result["discount"])
+    together = round(sum(r["owes"] for r in rows) + unassigned, 2)
+    expected = None if result["total"] is None else round(result["total"] + (tip if result["tip"] is None else 0), 2)
+    ok = expected is not None and abs(together - expected) <= CHECKSUM_TOL * abs(result["total"])
+    return {"rows": rows, "unassigned": unassigned, "tip": tip, "together": together, "expected": expected, "ok": ok}
 
 
 @lru_cache(maxsize=1)

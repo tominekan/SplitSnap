@@ -26,7 +26,7 @@ from data import load_image  # noqa: E402
 
 if importlib.util.find_spec("easyocr"):
     os.environ.setdefault("SPLITSNAP_EASYOCR", "1")  # pipeline.easyocr_configs is opt-in via this variable
-from pipeline import CHECKSUM_TOL, get_configs, run_image  # noqa: E402
+from pipeline import get_configs, run_image  # noqa: E402
 
 FIELDS = ["subtotal", "discount", "tax", "tip", "total"]
 MIN_SIDE, MAX_SIDE = 50, 3000  # uploads: reject tiny images, downscale huge ones
@@ -203,31 +203,25 @@ with tabs["Split the bill"]:
         st.info("No items with a price: add them in the Items & checksum tab.")
     else:
         owners = []
-        for i, it in enumerate(edited["items"]):
-            key = f"owner_{i}"
+        for label, it in core.priced_rows(items):  # keyed by row label: deleting a row keeps the others' choices
+            key = f"owner_{label}"
             if key in ss:  # drop names that were removed from the people list
                 ss[key] = [p for p in ss[key] if p in people]
             owners.append(st.multiselect(f"{it['name'] or 'Item'} · {money(it['price'], currency)}", people, key=key))
-        tip = edited["tip"]
-        if tip is None:
+        pct = 0
+        if edited["tip"] is None:
             pct = st.number_input("Tip (% of subtotal)", min_value=0, max_value=100, value=0, step=1, key="tip_pct")
-            sub = edited["subtotal"] if edited["subtotal"] is not None else sum(i["price"] for i in edited["items"])
-            tip = round(sub * pct / 100, 2)
-        rows, unassigned = core.split_bill(edited["items"], owners, people, tax=edited["tax"], tip=tip,
-                                           discount=edited["discount"])
-        st.dataframe(pd.DataFrame(rows), hide_index=True)
+        s = core.split_receipt(edited, owners, people, pct)
+        st.dataframe(pd.DataFrame(s["rows"]), hide_index=True)
         if any(not o for o in owners):
-            st.warning(f"Some items are unassigned: {money(unassigned, currency)} is not covered by anyone.")
-        together = sum(r["owes"] for r in rows) + unassigned
+            st.warning(f"Some items are unassigned: {money(s['unassigned'], currency)} is not covered by anyone.")
+        together, expected = s["together"], s["expected"]
         note = f"receipt total {money(edited['total'], currency)}"
-        expected = edited["total"]
-        if expected is not None and edited["tip"] is None and tip:  # the tip added here is not on the receipt
-            note += f" + your tip {money(tip, currency)}"
-            expected += tip
+        if expected is not None and edited["tip"] is None and s["tip"]:  # the tip added here is not on the receipt
+            note += f" + your tip {money(s['tip'], currency)}"
         if expected is not None and round(together - expected, 2) != 0:
-            ok = abs(together - expected) <= CHECKSUM_TOL * abs(edited["total"])
             note += (f", difference {money(together - expected, currency)} — "
-                     + ("within the checksum tolerance" if ok else "check the fields"))
+                     + ("within the checksum tolerance" if s["ok"] else "check the fields"))
         st.markdown(f"**Everyone together: {money(together, currency)}** ({note})")
 
 if rec:

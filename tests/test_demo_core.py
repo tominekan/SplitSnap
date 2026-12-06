@@ -272,3 +272,50 @@ def test_references_vlm_missing_is_none():
         pytest.skip("every SRD test receipt has a VLM prediction")
     ref = core.references("srd", rids[0])
     assert ref["vlm"] is None and ref["label"]["id"] == rids[0]
+
+
+# ------------------------------------------------------------------ edited table -> split
+
+def edited_frame(rows, index):
+    import pandas as pd
+    return pd.DataFrame(rows, columns=["name", "qty", "price"], index=index)
+
+
+def test_priced_rows_keep_labels_after_delete_and_add():
+    # Row 1 deleted in the editor, rows 3 and 4 added (one still without a price): labels stay with their rows.
+    df = edited_frame([["a", 1, 1.0], ["c", None, 3.004], [None, 2, 4.0], ["new", 1, None]], [0, 2, 3, 4])
+    rows = core.priced_rows(df)
+    assert [label for label, _ in rows] == [0, 2, 3]
+    assert [it for _, it in rows] == [{"name": "a", "qty": 1, "price": 1.0}, {"name": "c", "qty": 1, "price": 3.0},
+                                      {"name": "", "qty": 2, "price": 4.0}]
+    assert core.frame_to_result(df, dict.fromkeys(["subtotal", "discount", "tax", "tip", "total"]))["items"] == [it for _, it in rows]
+
+
+def result(prices, subtotal=None, discount=None, tax=None, tip=None, total=None):
+    return {"items": items(*prices), "subtotal": subtotal, "discount": discount, "tax": tax, "tip": tip, "total": total}
+
+
+def test_split_receipt_receipt_tip_ignores_pct():
+    s = core.split_receipt(result([10.0, 20.0], 30.0, None, 3.0, 6.0, 39.0), [["A"], ["B"]], ["A", "B"], tip_pct=50)
+    assert s["tip"] == 6.0 and s["together"] == s["expected"] == 39.0 and s["ok"]
+    assert [r["owes"] for r in s["rows"]] == [13.0, 26.0] and s["unassigned"] == 0
+
+
+def test_split_receipt_pct_tip_on_subtotal_or_items_sum():
+    s = core.split_receipt(result([10.0, 20.0], 40.0, None, 0.0, None, 40.0), [["A"], ["A"]], ["A"], tip_pct=10)
+    assert s["tip"] == 4.0  # on the printed subtotal, not the items sum
+    assert s["expected"] == 44.0  # the added tip counts on top of the receipt total
+    assert s["together"] == 34.0 and not s["ok"]  # items (30) don't match the printed subtotal (40)
+    s = core.split_receipt(result([10.0, 20.0], None, None, None, None, 30.0), [["A"], ["A"]], ["A"], tip_pct=15)
+    assert s["tip"] == 4.5 and s["together"] == s["expected"] == 34.5
+
+
+def test_split_receipt_reconciliation():
+    owners, people = [["A"], []], ["A"]
+    no_total = core.split_receipt(result([10.0, 5.0]), owners, people)
+    assert no_total["expected"] is None and not no_total["ok"] and no_total["together"] == 15.0
+    assert no_total["unassigned"] == 5.0
+    near = core.split_receipt(result([10.0, 5.0], total=15.05), owners, people)  # 0.33% off: within 0.5%
+    assert near["ok"] and near["together"] != near["expected"]
+    off = core.split_receipt(result([10.0, 5.0], total=16.0), owners, people)
+    assert not off["ok"]

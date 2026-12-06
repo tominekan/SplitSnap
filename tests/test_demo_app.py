@@ -3,6 +3,7 @@ import math
 import re
 from pathlib import Path
 
+import numpy as np
 import pytest
 from streamlit.testing.v1 import AppTest
 
@@ -220,3 +221,42 @@ def test_edits_survive_source_switch():
     at.sidebar.selectbox(key="receipt").set_value(first).run()
     assert not at.exception
     assert at.number_input(key="tax").value != 7.0
+
+
+def upload(at, img):
+    """Upload a numpy image as a PNG."""
+    import cv2
+    at.sidebar.radio(key="source").set_value("Upload photo").run()
+    at.sidebar.file_uploader(key="upload").set_value(("photo.png", cv2.imencode(".png", img)[1].tobytes(),
+                                                     "image/png")).run()
+    assert not at.exception
+    return at
+
+
+def test_oracle_config_on_labeled_corners():
+    at = start()
+    labels = at.sidebar.selectbox(key="config").options  # AppTest lists the displayed labels
+    assert "Oracle · best" in labels, "SRD test receipts have hand-labeled corners, so oracle configs are offered"
+    at.sidebar.selectbox(key="config").set_value("oracle-rectify+preprocess+layout").run()
+    assert not at.exception
+    assert any("hand-labeled corners" in t for t in texts(at))
+    upload(at, np.full((200, 200, 3), 255, np.uint8))  # uploads have no corners: back to the default config
+    assert at.sidebar.selectbox(key="config").value == DEFAULT_CONFIG
+
+
+def test_idr_amounts_without_decimals():
+    at = start()
+    cord = next(o for o in at.sidebar.selectbox(key="receipt").options if o.startswith("CORD"))
+    at.sidebar.selectbox(key="receipt").set_value(cord).run()
+    assert at.number_input(key="total").proto.format == "%.0f"
+    assert any(re.search(r"\d IDR", str(m.value)) and not re.search(r"\.\d\d IDR", str(m.value)) for m in at.metric)
+
+
+def test_blank_upload_says_no_text():
+    at = upload(start(), np.full((300, 200, 3), 255, np.uint8))
+    assert any("No text was read" in i.value for i in at.info)
+
+
+def test_huge_upload_is_downscaled():
+    at = upload(start(), np.full((60, 3200, 3), 255, np.uint8))
+    assert any("downscaled to 3000 px" in t for t in texts(at))
