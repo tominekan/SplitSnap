@@ -35,7 +35,7 @@ VIEW_H, THUMB_H = 650, 260  # display height caps so a tall receipt fits on scre
 
 class TooSmall(ValueError):
     """An upload decode() rejects for having a side under MIN_SIDE px."""
-CONFIG_LABELS = {  # short enough for the sidebar
+CONFIG_LABELS = {  # short enough for the settings menu
     "+rectify+preprocess+layout": "Tesseract · best",
     "B0": "B0 · raw + regex",
     "+rectify": "Rectify + regex",
@@ -88,30 +88,34 @@ def money(v, cur):
     return "—" if v is None else f"{v:,.{0 if cur == 'IDR' else 2}f} {cur}"
 
 
-# ------------------------------------------------------------------ sidebar: input and configuration
-with st.sidebar:
-    st.title("🧾 SplitSnap")
-    st.caption("A classic computer-vision pipeline: find the receipt in the photo, flatten it, clean it up, "
-               "read it with OCR, parse items and totals, check the arithmetic, then split the bill.")
-    source = st.radio("Source", ["Dataset receipt", "Upload photo", "Camera"], key="source")
+# ------------------------------------------------------------------ header: input and configuration
+st.title("SplitSnap")
+st.caption("Snap a receipt, check what was read, split the bill. The reading is done by a classic computer-vision "
+           "pipeline: find the receipt, flatten it, clean it up, OCR it, parse it and check the arithmetic.")
+with st.container(border=True):
+    pick, detail, more = st.columns([4, 4, 1], vertical_alignment="center")
+    source = pick.segmented_control("Source", ["Dataset receipt", "Upload photo", "Camera"], key="source",
+                                    default="Dataset receipt", required=True, label_visibility="collapsed")
     rec = None
     if source == "Dataset receipt":
-        rec = receipts()[st.selectbox("Receipt", list(receipts()), key="receipt")]
+        rec = receipts()[detail.selectbox("Receipt", list(receipts()), key="receipt", label_visibility="collapsed")]
         src, currency, quad = rec["path"], rec["currency"], rec["quad"]
     else:
+        currency = detail.segmented_control("Currency", ["USD", "IDR"], key="currency", default="USD", required=True,
+                                            label_visibility="collapsed")
         f = (st.file_uploader("Receipt photo", type=["jpg", "jpeg", "png"], key="upload") if source == "Upload photo"
              else st.camera_input("Take a photo", key="camera"))
-        currency = st.radio("Currency", ["USD", "IDR"], key="currency", horizontal=True)
         src, quad = (f.getvalue() if f else None), None
     configs = [c for c in get_configs() if quad is not None or not c.startswith("oracle")]
     configs.insert(0, configs.pop(configs.index("+rectify+preprocess+layout")))
     if ss.get("config") not in configs:
         ss.pop("config", None)
-    config = st.selectbox("Pipeline configuration", configs, key="config",
-                          format_func=lambda c: CONFIG_LABELS.get(c, c.replace(":", " ·")))
+    with more.popover(":material/tune:", help="Pipeline settings"):
+        config = st.selectbox("Pipeline configuration", configs, key="config",
+                              format_func=lambda c: CONFIG_LABELS.get(c, c.replace(":", " ·")))
 
 if src is None:
-    st.info("Upload a receipt photo or take one with the camera (sidebar) to start.")
+    st.info("Drop a receipt photo above, or take one with the camera, to start.")
     st.stop()
 
 try:
@@ -164,9 +168,9 @@ views = {  # stage -> (image, channels)
 summaries = core.stage_summaries(info, stages, cfg["pre"], cfg.get("engine", "tesseract"))
 
 with tabs["Verification"]:
-    top = st.container()  # checksum and totals, filled once the edited values are known
+    top = st.container(border=True)  # checksum and totals, filled once the edited values are known
     st.caption("Fix anything the OCR got wrong: the checksum and the split use these values.")
-    photo, left, right = st.columns([2, 3, 2])
+    photo, left, right = st.container(border=True).columns([2, 3, 2])
     fmt, step = ("%.0f", 1.0) if currency == "IDR" else ("%.2f", 0.01)
     with photo:  # the receipt next to the table, to check what the OCR misread
         show(stages["rectified"])
@@ -234,12 +238,23 @@ with tabs["Splitting"]:
             pct = st.number_input("Tip (% of subtotal)", min_value=0, max_value=100, value=0, step=1, key="tip_pct",
                                   width=220)
         s = core.split_receipt(edited, owners, people, pct)
-        st.dataframe(pd.DataFrame(s["rows"]), hide_index=True, column_config={
-            "person": st.column_config.TextColumn("Person"),
-            **{k: st.column_config.NumberColumn(k.capitalize(), format=fmt)
-               for k in ["items", "discount", "tax", "tip", "owes"]}})
         if any(not o for o in owners):
             st.warning(f"Some items are unassigned: {money(s['unassigned'], currency)} is not covered by anyone.")
+        cards = st.columns(min(len(people), 4))
+        for k, r in enumerate(s["rows"]):  # one card per person: what they owe, what they had
+            with cards[k % len(cards)].container(border=True):
+                st.metric(r["person"], money(r["owes"], currency))
+                had = [(it["name"] or "Item") + (" (shared)" if len(o) > 1 else "")
+                       for it, o in zip(edited["items"], owners) if r["person"] in o]
+                st.caption(", ".join(had) or "Nothing ticked yet")
+                extras = [f"{f.capitalize()} {money(r[f], currency)}" for f in ("discount", "tax", "tip") if r[f]]
+                if extras:
+                    st.caption(" · ".join(extras))
+        with st.expander("Breakdown table"):
+            st.dataframe(pd.DataFrame(s["rows"]), hide_index=True, column_config={
+                "person": st.column_config.TextColumn("Person"),
+                **{k: st.column_config.NumberColumn(k.capitalize(), format=fmt)
+                   for k in ["items", "discount", "tax", "tip", "owes"]}})
         together, expected = s["together"], s["expected"]
         note = f"receipt total {money(edited['total'], currency)}"
         if expected is not None and edited["tip"] is None and s["tip"]:  # the tip added here is not on the receipt

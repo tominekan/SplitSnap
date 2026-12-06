@@ -77,10 +77,10 @@ def owner_grid(at):
 
 def test_default_run():
     at = start()
-    assert at.sidebar.radio(key="source").value == "Dataset receipt"
-    assert at.sidebar.selectbox(key="receipt").options[0].startswith("SRD")
-    assert at.sidebar.selectbox(key="receipt").value == at.sidebar.selectbox(key="receipt").options[0]
-    assert at.sidebar.selectbox(key="config").value == DEFAULT_CONFIG
+    assert at.segmented_control(key="source").value == "Dataset receipt"
+    assert at.selectbox(key="receipt").options[0].startswith("SRD")
+    assert at.selectbox(key="receipt").value == at.selectbox(key="receipt").options[0]
+    assert at.selectbox(key="config").value == DEFAULT_CONFIG
     assert [t.label for t in at.tabs] == TABS
     assert re.search(r"Checksum:\W*(pass|fail|unchecked)\b", checksum_text(at))
 
@@ -136,9 +136,9 @@ def test_config_switch_resets_fields():
     at = start()
     at.number_input(key="tax").set_value(123.45).run()
     assert num(at, "tax") == pytest.approx(123.45)
-    at.sidebar.selectbox(key="config").set_value("B0").run()
+    at.selectbox(key="config").set_value("B0").run()
     assert not at.exception
-    assert at.sidebar.selectbox(key="config").value == "B0"
+    assert at.selectbox(key="config").value == "B0"
     tax = at.number_input(key="tax").value
     assert tax != 123.45
     assert "Checksum:" in checksum_text(at)
@@ -146,7 +146,7 @@ def test_config_switch_resets_fields():
 
 def test_upload_without_file_shows_info():
     at = start()
-    at.sidebar.radio(key="source").set_value("Upload photo").run()
+    at.segmented_control(key="source").set_value("Upload photo").run()
     assert not at.exception
     assert len(at.info) >= 1
     assert len(at.tabs) == 0
@@ -154,11 +154,11 @@ def test_upload_without_file_shows_info():
 
 def test_cord_receipt():
     at = start()
-    cord = [o for o in at.sidebar.selectbox(key="receipt").options if o.startswith("CORD")]
+    cord = [o for o in at.selectbox(key="receipt").options if o.startswith("CORD")]
     assert cord, "no CORD receipts offered"
-    at.sidebar.selectbox(key="receipt").set_value(cord[0]).run()
+    at.selectbox(key="receipt").set_value(cord[0]).run()
     assert not at.exception
-    assert at.sidebar.selectbox(key="receipt").value == cord[0]
+    assert at.selectbox(key="receipt").value == cord[0]
     assert "Checksum:" in checksum_text(at)
     assert "CORD ground truth" in compare_table(at).columns
 
@@ -171,8 +171,8 @@ def test_compare_tab_srd():
 def test_upload_real_image():
     img = sorted((ROOT / "data" / "srd").glob("*.jpg"))[0]
     at = start()
-    at.sidebar.radio(key="source").set_value("Upload photo").run()
-    at.sidebar.file_uploader(key="upload").set_value((img.name, img.read_bytes(), "image/jpeg")).run()
+    at.segmented_control(key="source").set_value("Upload photo").run()
+    at.file_uploader(key="upload").set_value((img.name, img.read_bytes(), "image/jpeg")).run()
     assert not at.exception
     assert [t.label for t in at.tabs] == [t for t in TABS if t != "Compare"]
     assert "Checksum:" in checksum_text(at)
@@ -180,8 +180,8 @@ def test_upload_real_image():
 
 def test_upload_undecodable():
     at = start()
-    at.sidebar.radio(key="source").set_value("Upload photo").run()
-    at.sidebar.file_uploader(key="upload").set_value(("bad.jpg", b"not an image", "image/jpeg")).run()
+    at.segmented_control(key="source").set_value("Upload photo").run()
+    at.file_uploader(key="upload").set_value(("bad.jpg", b"not an image", "image/jpeg")).run()
     assert not at.exception
     assert any("Could not read this file" in e.value for e in at.error)
     assert len(at.tabs) == 0
@@ -202,8 +202,8 @@ def test_upload_degenerate_image():
     buf = io.BytesIO()
     Image.new("RGB", (1, 3000), "white").save(buf, "JPEG")
     at = start()
-    at.sidebar.radio(key="source").set_value("Upload photo").run()
-    at.sidebar.file_uploader(key="upload").set_value(("thin.jpg", buf.getvalue(), "image/jpeg")).run()
+    at.segmented_control(key="source").set_value("Upload photo").run()
+    at.file_uploader(key="upload").set_value(("thin.jpg", buf.getvalue(), "image/jpeg")).run()
     assert not at.exception
     assert any("Could not read this file" in e.value for e in at.error)
     assert len(at.tabs) == 0
@@ -222,15 +222,15 @@ def test_tip_pct_total_matches_checksum():
 def test_edits_survive_source_switch():
     at = start()
     at.number_input(key="tax").set_value(7.0).run()
-    at.sidebar.radio(key="source").set_value("Upload photo").run()
-    at.sidebar.radio(key="source").set_value("Dataset receipt").run()
+    at.segmented_control(key="source").set_value("Upload photo").run()
+    at.segmented_control(key="source").set_value("Dataset receipt").run()
     assert not at.exception
     assert at.number_input(key="tax").value == 7.0
 
-    receipt = at.sidebar.selectbox(key="receipt")
+    receipt = at.selectbox(key="receipt")
     first, other = receipt.options[0], receipt.options[1]
     receipt.set_value(other).run()
-    at.sidebar.selectbox(key="receipt").set_value(first).run()
+    at.selectbox(key="receipt").set_value(first).run()
     assert not at.exception
     assert at.number_input(key="tax").value != 7.0
 
@@ -238,8 +238,8 @@ def test_edits_survive_source_switch():
 def upload(at, img):
     """Upload a numpy image as a PNG."""
     import cv2
-    at.sidebar.radio(key="source").set_value("Upload photo").run()
-    at.sidebar.file_uploader(key="upload").set_value(("photo.png", cv2.imencode(".png", img)[1].tobytes(),
+    at.segmented_control(key="source").set_value("Upload photo").run()
+    at.file_uploader(key="upload").set_value(("photo.png", cv2.imencode(".png", img)[1].tobytes(),
                                                      "image/png")).run()
     assert not at.exception
     return at
@@ -247,19 +247,19 @@ def upload(at, img):
 
 def test_oracle_config_on_labeled_corners():
     at = start()
-    labels = at.sidebar.selectbox(key="config").options  # AppTest lists the displayed labels
+    labels = at.selectbox(key="config").options  # AppTest lists the displayed labels
     assert "Oracle · best" in labels, "SRD test receipts have hand-labeled corners, so oracle configs are offered"
-    at.sidebar.selectbox(key="config").set_value("oracle-rectify+preprocess+layout").run()
+    at.selectbox(key="config").set_value("oracle-rectify+preprocess+layout").run()
     assert not at.exception
     assert "hand-labeled corners" in step_labels(at)[0]
     upload(at, np.full((200, 200, 3), 255, np.uint8))  # uploads have no corners: back to the default config
-    assert at.sidebar.selectbox(key="config").value == DEFAULT_CONFIG
+    assert at.selectbox(key="config").value == DEFAULT_CONFIG
 
 
 def test_idr_amounts_without_decimals():
     at = start()
-    cord = next(o for o in at.sidebar.selectbox(key="receipt").options if o.startswith("CORD"))
-    at.sidebar.selectbox(key="receipt").set_value(cord).run()
+    cord = next(o for o in at.selectbox(key="receipt").options if o.startswith("CORD"))
+    at.selectbox(key="receipt").set_value(cord).run()
     assert at.number_input(key="total").proto.format == "%.0f"
     assert any(re.search(r"\d IDR", str(m.value)) and not re.search(r"\.\d\d IDR", str(m.value)) for m in at.metric)
 
@@ -304,3 +304,13 @@ def test_remove_zero_priced_items():
     df = at.data_editor(key="items").value
     assert list(df["name"]) == ["Burger"] and list(df.index) == [1]  # the kept row keeps its label
     assert at.button(key="drop_zero").disabled
+
+
+def test_person_cards():
+    at = start()
+    at.text_input(key="people").set_value("A, B").run()
+    assign_all(at, ["A"])
+    cards = {m.label: m.value for m in at.metric if m.label in ("A", "B")}
+    table = split_table(at)
+    assert cards == {"A": f"{table.loc['A', 'owes']:,.2f} USD", "B": "0.00 USD"}
+    assert "Nothing ticked yet" in texts(at)  # B's card

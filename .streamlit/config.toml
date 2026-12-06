@@ -5,7 +5,18 @@ primaryColor = "#0f766e"             # deep teal
 backgroundColor = "#fbfaf7"          # receipt paper
 secondaryBackgroundColor = "#f1efe9"
 textColor = "#1f2933"
-font = "sans serif"
+borderColor = "#e6e2d8"
+showWidgetBorder = false             # filled inputs instead of outlined boxes
+showSidebarBorder = false
+font = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+headingFont = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+headingFontWeights = [700, 600, 600, 600, 600, 600]
+baseFontSize = 15
+baseRadius = "0.75rem"
+buttonRadius = "full"
+paddingTop = "0.5rem"
+metricValueFontSize = "1.9rem"
+metricValueFontWeight = 600
 
 [client]
 toolbarMode = "viewer"               # hide the developer-only Deploy button
