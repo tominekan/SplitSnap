@@ -291,3 +291,17 @@ def test_next_buttons_walk_the_flow():
     at.session_state["tab"] = "Compare"
     upload(at, np.full((200, 200, 3), 255, np.uint8))  # uploads have no Compare tab: back to the first tab
     assert "tab" not in at.session_state or at.session_state["tab"] != "Compare"
+
+
+def test_remove_zero_priced_items():
+    import pandas as pd
+    at = start()
+    at.session_state["items_base"] = pd.DataFrame({"name": ["Delivery", "Burger", "Water"], "qty": [1.0, 1.0, 1.0],
+                                                   "price": [0.0, 12.5, 0.0]}, index=[0, 1, 2])
+    at.run()
+    assert at.button(key="drop_zero").label.endswith("(2)") and not at.button(key="drop_zero").disabled
+    at.button(key="drop_zero").click().run()
+    assert not at.exception
+    df = at.data_editor(key="items").value
+    assert list(df["name"]) == ["Burger"] and list(df.index) == [1]  # the kept row keeps its label
+    assert at.button(key="drop_zero").disabled

@@ -141,6 +141,11 @@ def priced_rows(df):
             for label, r in zip(df.index, df.itertuples()) if not pd.isna(r.price)]
 
 
+def zero_price_rows(df):
+    """Labels of the edited table's rows priced exactly 0 (rows without a price yet are left alone)."""
+    return [label for label, it in priced_rows(df) if it["price"] == 0]
+
+
 def frame_to_result(df, fields):
     """Edited table + header fields (subtotal, discount, tax, tip, total) -> pipeline result with a fresh
     checksum. Rows without a price are dropped (see priced_rows)."""

@@ -135,6 +135,9 @@ if ss.get("run_key") != run_key:
         ss[k] = None if result.get(k) is None else min(max(result[k], 0.0), 1e9)
     for k in [k for k in ss if k in ("items", "tip_pct", "owners") or str(k).startswith("grid_")]:
         del ss[k]
+    ss.items_base = core.items_frame(result).astype({"qty": float, "price": float})  # the editor starts from this
+if ss.pop("items_reset", False):  # rows were removed by a button: restart the editor from the new items_base
+    ss.pop("items", None)
 
 if full_size:
     st.caption(f"The {full_size[0]}×{full_size[1]} px photo was downscaled to {MAX_SIDE} px on its long side.")
@@ -181,11 +184,16 @@ with tabs["Verification"]:
         show(stages["rectified"])
     with left:
         items = st.data_editor(
-            core.items_frame(result).astype({"qty": float, "price": float}), key="items", num_rows="dynamic",
+            ss.items_base, key="items", num_rows="dynamic",
             column_config={
                 "name": st.column_config.TextColumn("Item"),
                 "qty": st.column_config.NumberColumn("Qty", min_value=0, step=1, format="%d"),
                 "price": st.column_config.NumberColumn(f"Price ({currency})", format=fmt)})
+        zeros = core.zero_price_rows(items)
+        if st.button(f"Remove items priced 0 ({len(zeros)})", key="drop_zero", disabled=not zeros,
+                     help="Free lines such as '0.00 Delivery' or modifiers"):
+            ss.items_base, ss.items_reset = items.drop(index=zeros), True  # keeps the other rows' labels (owners)
+            st.rerun()
     with right:
         fields = {k: st.number_input(k.capitalize(), min_value=0.0, max_value=1e9, value=None, step=step, format=fmt,
                                      key=k) for k in FIELDS}

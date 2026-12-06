@@ -357,3 +357,9 @@ def test_stage_summaries():
     assert detect["none"].startswith("skipped") and detect["fallback"].startswith("outline not found")
     assert detect["oracle"].startswith("hand-labeled") and detect["crop"].startswith("no clean outline")
     assert core.stage_summaries({"fallback": None, "quad": None}, stages, None)["Rectify"] == "unchanged"
+
+
+def test_zero_price_rows():
+    df = edited_frame([["Delivery", 1, 0.0], ["Burger", 1, 12.5], ["Mod", 1, 0.004], ["new", 1, None]], [0, 2, 5, 6])
+    assert core.zero_price_rows(df) == [0, 5]  # rounds to 0.00; the row still being typed (no price) stays
+    assert core.zero_price_rows(edited_frame([], [])) == []
