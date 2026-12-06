@@ -328,19 +328,6 @@ def test_fit_height():
     assert core.fit_height(gray, 650) is gray  # already short enough: unchanged
 
 
-def test_owner_grid_round_trip_and_changes():
-    rows = [(0, {"name": "Burger", "qty": 1, "price": 12.5}), (2, {"name": "Nachos", "qty": 1, "price": 9.0})]
-    grid = core.owner_grid(rows, ["Ana", "Ben"], {0: ["Ana"], 2: ["Ana", "Ben"], 1: ["Ben"]})  # row 1 was deleted
-    assert list(grid.columns) == ["_item", "_price", "Ana", "Ben"] and list(grid.index) == [0, 2]
-    assert core.grid_owners(grid, ["Ana", "Ben"]) == {0: ["Ana"], 2: ["Ana", "Ben"]}
-    grid.loc[0, "Ben"] = True  # a tick in the editor
-    assert core.grid_owners(grid, ["Ana", "Ben"])[0] == ["Ana", "Ben"]
-    # A new person starts unticked; a removed person's ticks are gone.
-    assert core.grid_owners(core.owner_grid(rows, ["Ben", "Chloe"], {2: ["Ana", "Ben"]}), ["Ben", "Chloe"]) == \
-        {0: [], 2: ["Ben"]}
-    assert core.owner_grid([], ["Ana"], {}).empty
-
-
 def test_stage_summaries():
     word = {"text": "TOTAL", "left": 0, "top": 0, "width": 50, "height": 10}
     stages = {"rectified": np.zeros((2140, 812, 3), np.uint8), "words": [word, dict(word, left=60), dict(word, top=40)],

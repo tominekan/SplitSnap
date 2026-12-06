@@ -57,22 +57,21 @@ def compare_table(at):
     return tables[0]
 
 
-def assign_all(at, names):
-    """Tick `names` for every item. AppTest can't click inside the grid (a data_editor), so this sets the
-    assignments the grid is built from; the grid <-> assignments conversion is tested in test_demo_core.py."""
-    at.session_state["owners"] = {i: list(names) for i in range(len(item_prices(at)))}
-    return at.run()
-
-
 def step_labels(at):
     """Captions under the pipeline dropdown's stage thumbnails, e.g. '**1 Detect** · outline found ...'."""
     return [c.value for c in at.caption if re.match(r"\*\*\d ", c.value)]
 
 
-def owner_grid(at):
-    grids = [e.value for e in at.data_editor if "_item" in e.value.columns]
-    assert grids, "no owner grid"
-    return grids[0]
+def owner_controls(at):
+    """The per-item 'who had it' button strips on the Splitting tab, in item order."""
+    return [c for c in at.segmented_control if (c.key or "").startswith("own_")]
+
+
+def assign_all(at, names):
+    """Select `names` for every item, as clicking the buttons would."""
+    for c in owner_controls(at):
+        c.set_value(list(names))
+    return at.run()
 
 
 def test_default_run():
@@ -111,10 +110,10 @@ def test_split_the_bill():
     at = start()
     at.text_input(key="people").set_value("A, B").run()
     assert not at.exception
-    assert list(owner_grid(at).columns) == ["_item", "_price", "A", "B"]
+    assert owner_controls(at) and all(c.options == ["A", "B"] for c in owner_controls(at))
     assign_all(at, ["A"])
     assert not at.exception
-    assert owner_grid(at)["A"].all() and not owner_grid(at)["B"].any()
+    assert all(c.value == ["A"] for c in owner_controls(at))
 
     tip = num(at, "tip") if any(m.key == "tip" for m in at.number_input) else 0.0
     if any(m.key == "tip_pct" for m in at.number_input):
@@ -126,8 +125,7 @@ def test_split_the_bill():
     assert table.loc["B", "owes"] == 0
     assert not unassigned_warnings(at)
 
-    at.session_state["owners"] = {**at.session_state["owners"], 0: []}
-    at.run()
+    owner_controls(at)[0].set_value([]).run()
     assert not at.exception
     assert unassigned_warnings(at)
 
@@ -191,7 +189,7 @@ def test_duplicate_people():
     at = start()
     at.text_input(key="people").set_value("A, A, B").run()
     assert not at.exception
-    assert list(owner_grid(at).columns)[2:] == ["A", "B"]
+    assert owner_controls(at)[0].options == ["A", "B"]
     assert list(split_table(at).index) == ["A", "B"]
 
 
@@ -323,3 +321,14 @@ def test_chrome_css_targets_exist_in_installed_streamlit():
     assert ids, "no data-testid selectors found in CHROME_CSS"
     bundle = " ".join(p.read_text(errors="ignore") for p in (Path(streamlit.__file__).parent / "static").rglob("*.js"))
     assert [t for t in ids if t not in bundle] == []
+
+
+def test_selections_survive_people_changes():
+    at = start()
+    at.text_input(key="people").set_value("A, B").run()
+    assign_all(at, ["A", "B"])
+    at.text_input(key="people").set_value("A, B, C").run()  # a new person keeps everyone's selections
+    assert all(c.options == ["A", "B", "C"] and c.value == ["A", "B"] for c in owner_controls(at))
+    at.text_input(key="people").set_value("B, C").run()  # a removed person's selections go with them
+    assert all(c.value == ["B"] for c in owner_controls(at))
+    assert not at.exception

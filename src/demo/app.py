@@ -99,8 +99,6 @@ def money(v, cur):
 
 # ------------------------------------------------------------------ header: input and configuration
 st.title("SplitSnap")
-st.caption("Snap a receipt, check what was read, split the bill. The reading is done by a classic computer-vision "
-           "pipeline: find the receipt, flatten it, clean it up, OCR it, parse it and check the arithmetic.")
 with st.container(border=True):
     pick, detail, conf = st.columns([4, 3, 3], vertical_alignment="center")
     source = pick.segmented_control("Source", ["Dataset receipt", "Upload photo", "Camera"], key="source",
@@ -143,7 +141,7 @@ if ss.get("run_key") != run_key:
     ss.run_key = run_key
     for k in FIELDS:  # clamped to the inputs' range so an odd OCR value cannot break the widget
         ss[k] = None if result.get(k) is None else min(max(result[k], 0.0), 1e9)
-    for k in [k for k in ss if k in ("items", "tip_pct", "owners") or str(k).startswith("grid_")]:
+    for k in [k for k in ss if k in ("items", "tip_pct", "owners") or str(k).startswith("own_")]:
         del ss[k]
     ss.items_base = core.items_frame(result).astype({"qty": float, "price": float})  # the editor starts from this
 if ss.pop("items_reset", False):  # rows were removed by a button: restart the editor from the new items_base
@@ -228,17 +226,20 @@ with tabs["Splitting"]:
         st.info("No items with a price: add them in the Verification tab.")
     else:
         rows = core.priced_rows(items)  # row labels survive row deletions in the items table
-        ss.setdefault("owners", {})
-        st.caption("Tick who had each item; tick several people to share an item evenly.")
-        # A new people list or item set gets a fresh grid (the editor stores edits by row position).
-        key = "grid_" + hashlib.md5(repr((people, [str(r) for r, _ in rows])).encode()).hexdigest()
-        grid = st.data_editor(core.owner_grid(rows, people, ss.owners), key=key, disabled=["_item", "_price"],
-                              hide_index=True, column_config={
-                                  "_item": st.column_config.TextColumn("Item"),
-                                  "_price": st.column_config.NumberColumn(f"Price ({currency})", format=fmt),
-                                  **{p: st.column_config.CheckboxColumn(p) for p in people}})
-        ss.owners.update(core.grid_owners(grid, people))
-        owners = [ss.owners.get(label, []) for label, _ in rows]
+        ss.setdefault("owners", {})  # row label -> names, kept across people-list changes
+        st.caption("Click who had each item; pick several people to share an item evenly.")
+        tag = hashlib.md5(repr(people).encode()).hexdigest()[:8]  # new people list: fresh buttons, seeded from owners
+        layout = [3, 1, 6]
+        for col, text in zip(st.columns(layout), ["Item", f"Price ({currency})", "Who had it"]):
+            col.caption(text)
+        for label, it in rows:
+            name, price, who = st.columns(layout, vertical_alignment="center")
+            name.write(it["name"] or "Item")
+            price.write(f"{it['price']:,.{0 if currency == 'IDR' else 2}f}")
+            ss.owners[label] = who.segmented_control(
+                it["name"] or "Item", people, selection_mode="multi", key=f"own_{label}_{tag}", width="stretch",
+                default=[p for p in ss.owners.get(label, []) if p in people], label_visibility="collapsed")
+        owners = [ss.owners[label] for label, _ in rows]
         pct = 0
         if edited["tip"] is None:
             pct = st.number_input("Tip (% of subtotal)", min_value=0, max_value=100, value=0, step=1, key="tip_pct",
