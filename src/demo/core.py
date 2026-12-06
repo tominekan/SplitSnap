@@ -127,6 +127,18 @@ def frame_to_result(df, fields):
     return {**res, "checksum": checksum(res)}
 
 
+def owner_grid(rows, people, owners):
+    """Who-had-what grid for st.data_editor: one row per priced item (rows from priced_rows, indexed by row
+    label) with its name and price, and a checkbox column per person, ticked from owners ({label: names})."""
+    return pd.DataFrame([{"_item": it["name"], "_price": it["price"], **{p: p in owners.get(label, ()) for p in people}}
+                         for label, it in rows], index=[label for label, _ in rows], columns=["_item", "_price", *people])
+
+
+def grid_owners(grid, people):
+    """{row label: ticked names} from an edited owner_grid."""
+    return {label: [p for p in people if r[p] is True or r[p] == 1] for label, r in grid.iterrows()}
+
+
 def split_receipt(result, owners, people, tip_pct=0):
     """Split an (edited) result; owners has one name list per result item. A receipt without a tip gets
     tip_pct percent of its subtotal (the items sum if there is none). Returns rows and unassigned (as

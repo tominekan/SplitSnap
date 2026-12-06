@@ -133,7 +133,7 @@ if ss.get("run_key") != run_key:
     ss.run_key = run_key
     for k in FIELDS:  # clamped to the inputs' range so an odd OCR value cannot break the widget
         ss[k] = None if result.get(k) is None else min(max(result[k], 0.0), 1e9)
-    for k in [k for k in ss if k == "items" or k == "tip_pct" or str(k).startswith("owner_")]:
+    for k in [k for k in ss if k in ("items", "tip_pct", "owners") or str(k).startswith("grid_")]:
         del ss[k]
 
 top = st.container()
@@ -206,12 +206,18 @@ with tabs["Split the bill"]:
     elif not edited["items"]:
         st.info("No items with a price: add them in the Items & checksum tab.")
     else:
-        owners = []
-        for label, it in core.priced_rows(items):  # keyed by row label: deleting a row keeps the others' choices
-            key = f"owner_{label}"
-            if key in ss:  # drop names that were removed from the people list
-                ss[key] = [p for p in ss[key] if p in people]
-            owners.append(st.multiselect(f"{it['name'] or 'Item'} · {money(it['price'], currency)}", people, key=key))
+        rows = core.priced_rows(items)  # row labels survive row deletions in the items table
+        ss.setdefault("owners", {})
+        st.caption("Tick who had each item; tick several people to share an item evenly.")
+        # A new people list or item set gets a fresh grid (the editor stores edits by row position).
+        key = "grid_" + hashlib.md5(repr((people, [str(r) for r, _ in rows])).encode()).hexdigest()
+        grid = st.data_editor(core.owner_grid(rows, people, ss.owners), key=key, disabled=["_item", "_price"],
+                              hide_index=True, column_config={
+                                  "_item": st.column_config.TextColumn("Item"),
+                                  "_price": st.column_config.NumberColumn(f"Price ({currency})", format=fmt),
+                                  **{p: st.column_config.CheckboxColumn(p) for p in people}})
+        ss.owners.update(core.grid_owners(grid, people))
+        owners = [ss.owners.get(label, []) for label, _ in rows]
         pct = 0
         if edited["tip"] is None:
             pct = st.number_input("Tip (% of subtotal)", min_value=0, max_value=100, value=0, step=1, key="tip_pct")

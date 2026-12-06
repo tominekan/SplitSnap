@@ -56,8 +56,17 @@ def compare_table(at):
     return tables[0]
 
 
-def n_owner_widgets(at):
-    return len([m for m in at.multiselect if (m.key or "").startswith("owner_")])
+def assign_all(at, names):
+    """Tick `names` for every item. AppTest can't click inside the grid (a data_editor), so this sets the
+    assignments the grid is built from; the grid <-> assignments conversion is tested in test_demo_core.py."""
+    at.session_state["owners"] = {i: list(names) for i in range(len(item_prices(at)))}
+    return at.run()
+
+
+def owner_grid(at):
+    grids = [e.value for e in at.data_editor if "_item" in e.value.columns]
+    assert grids, "no owner grid"
+    return grids[0]
 
 
 def test_default_run():
@@ -96,13 +105,10 @@ def test_split_the_bill():
     at = start()
     at.text_input(key="people").set_value("A, B").run()
     assert not at.exception
-    n = n_owner_widgets(at)
-    assert n > 0
-    for i in range(n):
-        at.multiselect(key=f"owner_{i}").set_value(["A"])
-    at.run()
+    assert list(owner_grid(at).columns) == ["_item", "_price", "A", "B"]
+    assign_all(at, ["A"])
     assert not at.exception
-    assert [m.options for m in at.multiselect if m.key == "owner_0"][0] == ["A", "B"]
+    assert owner_grid(at)["A"].all() and not owner_grid(at)["B"].any()
 
     tip = num(at, "tip") if any(m.key == "tip" for m in at.number_input) else 0.0
     if any(m.key == "tip_pct" for m in at.number_input):
@@ -114,7 +120,8 @@ def test_split_the_bill():
     assert table.loc["B", "owes"] == 0
     assert not unassigned_warnings(at)
 
-    at.multiselect(key="owner_0").set_value([]).run()
+    at.session_state["owners"] = {**at.session_state["owners"], 0: []}
+    at.run()
     assert not at.exception
     assert unassigned_warnings(at)
 
@@ -178,7 +185,7 @@ def test_duplicate_people():
     at = start()
     at.text_input(key="people").set_value("A, A, B").run()
     assert not at.exception
-    assert at.multiselect(key="owner_0").options == ["A", "B"]
+    assert list(owner_grid(at).columns)[2:] == ["A", "B"]
     assert list(split_table(at).index) == ["A", "B"]
 
 
@@ -199,8 +206,7 @@ def test_upload_degenerate_image():
 def test_tip_pct_total_matches_checksum():
     at = start()
     at.text_input(key="people").set_value("A, B").run()
-    for i in range(n_owner_widgets(at)):
-        at.multiselect(key=f"owner_{i}").set_value(["A"])
+    assign_all(at, ["A"])
     at.number_input(key="tip_pct").set_value(15).run()
     assert not at.exception
     together = [t for t in texts(at) if "Everyone together" in t]
