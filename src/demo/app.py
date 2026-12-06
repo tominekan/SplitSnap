@@ -35,7 +35,7 @@ VIEW_H, THUMB_H = 650, 260  # display height caps so a tall receipt fits on scre
 
 class TooSmall(ValueError):
     """An upload decode() rejects for having a side under MIN_SIDE px."""
-CONFIG_LABELS = {  # short enough for the settings menu
+CONFIG_LABELS = {  # short enough for the header card
     "+rectify+preprocess+layout": "Tesseract · best",
     "B0": "B0 · raw + regex",
     "+rectify": "Rectify + regex",
@@ -48,7 +48,16 @@ CHECKSUM = {"pass": ("green", ":material/check_circle:", "the items, subtotal, d
             "fail": ("red", ":material/error:", "the amounts do not add up: review the items and fields."),
             "unchecked": ("orange", ":material/help:", "no total, or nothing to check it against: review it.")}
 
+# Page chrome: the toolbar menu is off through config (client.toolbarMode); this hides the empty header bar left
+# behind and the space reserved for it. Only data-testid selectors (Streamlit's own test hooks, checked against
+# the installed version by tests/test_demo_app.py); if one stops matching, the gap simply comes back.
+CHROME_CSS = """<style>
+[data-testid="stHeader"] { display: none; }
+[data-testid="stMainBlockContainer"] { padding-top: 2rem; }
+</style>"""
+
 st.set_page_config(page_title="SplitSnap demo", page_icon="🧾", layout="wide")
+st.html(CHROME_CSS)  # style-only HTML takes no space in the page
 ss = st.session_state
 
 
@@ -93,26 +102,23 @@ st.title("SplitSnap")
 st.caption("Snap a receipt, check what was read, split the bill. The reading is done by a classic computer-vision "
            "pipeline: find the receipt, flatten it, clean it up, OCR it, parse it and check the arithmetic.")
 with st.container(border=True):
-    pick, detail, more = st.columns([4, 4, 1], vertical_alignment="center")
+    pick, detail, conf = st.columns([4, 3, 3], vertical_alignment="center")
     source = pick.segmented_control("Source", ["Dataset receipt", "Upload photo", "Camera"], key="source",
                                     default="Dataset receipt", required=True, label_visibility="collapsed")
     rec = None
     if source == "Dataset receipt":
         rec = receipts()[detail.selectbox("Receipt", list(receipts()), key="receipt", label_visibility="collapsed")]
         src, currency, quad = rec["path"], rec["currency"], rec["quad"]
-    else:
-        currency = detail.segmented_control("Currency", ["USD", "IDR"], key="currency", default="USD", required=True,
-                                            label_visibility="collapsed")
+    else:  # photos are read as US receipts (the CORD receipts in IDR are dataset-only)
         f = (st.file_uploader("Receipt photo", type=["jpg", "jpeg", "png"], key="upload") if source == "Upload photo"
              else st.camera_input("Take a photo", key="camera"))
-        src, quad = (f.getvalue() if f else None), None
+        src, currency, quad = (f.getvalue() if f else None), "USD", None
     configs = [c for c in get_configs() if quad is not None or not c.startswith("oracle")]
     configs.insert(0, configs.pop(configs.index("+rectify+preprocess+layout")))
     if ss.get("config") not in configs:
         ss.pop("config", None)
-    with more.popover(":material/tune:", help="Pipeline settings"):
-        config = st.selectbox("Pipeline configuration", configs, key="config",
-                              format_func=lambda c: CONFIG_LABELS.get(c, c.replace(":", " ·")))
+    config = conf.selectbox("Pipeline configuration", configs, key="config", label_visibility="collapsed",
+                            format_func=lambda c: "Pipeline: " + CONFIG_LABELS.get(c, c.replace(":", " ·")))
 
 if src is None:
     st.info("Drop a receipt photo above, or take one with the camera, to start.")

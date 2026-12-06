@@ -248,7 +248,7 @@ def upload(at, img):
 def test_oracle_config_on_labeled_corners():
     at = start()
     labels = at.selectbox(key="config").options  # AppTest lists the displayed labels
-    assert "Oracle · best" in labels, "SRD test receipts have hand-labeled corners, so oracle configs are offered"
+    assert "Pipeline: Oracle · best" in labels, "SRD test receipts have hand-labeled corners, so oracle configs are offered"
     at.selectbox(key="config").set_value("oracle-rectify+preprocess+layout").run()
     assert not at.exception
     assert "hand-labeled corners" in step_labels(at)[0]
@@ -314,3 +314,12 @@ def test_person_cards():
     table = split_table(at)
     assert cards == {"A": f"{table.loc['A', 'owes']:,.2f} USD", "B": "0.00 USD"}
     assert "Nothing ticked yet" in texts(at)  # B's card
+
+
+def test_chrome_css_targets_exist_in_installed_streamlit():
+    """The page CSS only uses data-testid selectors; fail loudly if a Streamlit upgrade renames one."""
+    import streamlit
+    ids = re.findall(r'data-testid="(\w+)"', APP.read_text().split('CHROME_CSS = """')[1].split('"""')[0])
+    assert ids, "no data-testid selectors found in CHROME_CSS"
+    bundle = " ".join(p.read_text(errors="ignore") for p in (Path(streamlit.__file__).parent / "static").rglob("*.js"))
+    assert [t for t in ids if t not in bundle] == []

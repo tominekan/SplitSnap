@@ -19,4 +19,4 @@ metricValueFontSize = "1.9rem"
 metricValueFontWeight = 600
 
 [client]
-toolbarMode = "viewer"               # hide the developer-only Deploy button
+toolbarMode = "minimal"              # no toolbar menu (and no Deploy button)
