@@ -48,12 +48,18 @@ CHECKSUM = {"pass": ("green", ":material/check_circle:", "the items, subtotal, d
             "fail": ("red", ":material/error:", "the amounts do not add up: review the items and fields."),
             "unchecked": ("orange", ":material/help:", "no total, or nothing to check it against: review it.")}
 
-# Page chrome: the toolbar menu is off through config (client.toolbarMode); this hides the empty header bar left
-# behind and the space reserved for it. Only data-testid selectors (Streamlit's own test hooks, checked against
-# the installed version by tests/test_demo_app.py); if one stops matching, the gap simply comes back.
+# Page CSS. The toolbar menu is off through config (client.toolbarMode); the first two rules hide the empty header
+# bar left behind and the space reserved for it. The rest styles the Splitting table, scoped by the documented
+# class Streamlit gives keyed containers (st-key- plus the key): square cells, ruled rows, a tinted header.
+# Only data-testid selectors (Streamlit's own test hooks, checked against the installed version by
+# tests/test_demo_app.py); if one stops matching, that bit of styling is simply lost. Keep comments and angle
+# brackets out of the CSS: Streamlit's HTML sanitizer drops the whole style block if it sees something tag-like.
 CHROME_CSS = """<style>
 [data-testid="stHeader"] { display: none; }
 [data-testid="stMainBlockContainer"] { padding-top: 2rem; }
+.st-key-split_table [data-testid="stButtonGroup"] button { border-radius: 0 !important; }
+.st-key-split_head { background: #f1efe9; padding: 0.35rem 0.75rem; }
+.st-key-split_table [class*="st-key-split_row_"] { border-top: 1px solid #e6e2d8; padding: 0.35rem 0.75rem; }
 </style>"""
 
 st.set_page_config(page_title="SplitSnap demo", page_icon="🧾", layout="wide")
@@ -230,22 +236,23 @@ with tabs["Splitting"]:
         st.caption("Click who had each item; pick several people to share an item evenly.")
         tag = hashlib.md5(repr(people).encode()).hexdigest()[:8]  # new people list: fresh buttons, seeded from owners
         layout = [3, 1, 6]
-        head = st.columns(layout, vertical_alignment="bottom")
-        head[0].caption("Item")
-        head[1].caption(f"Price ({currency})")
-        for col, p in zip(head[2].columns(len(people)), people):  # names once, above their column of cells
-            col.caption(f"**{p}**", text_alignment="center")
         # Cells are blank buttons (selected ones fill in). Each label is a no-break space plus a different number
         # of zero-width spaces: invisible, but distinct, which Streamlit's test harness needs to tell them apart.
         blank = {p: "\u00a0" + "\u200b" * k for k, p in enumerate(people)}
-        for label, it in rows:
-            name, price, who = st.columns(layout, vertical_alignment="center")
-            name.write(it["name"] or "Item")
-            price.write(f"{it['price']:,.{0 if currency == 'IDR' else 2}f}")
-            ss.owners[label] = who.segmented_control(
-                it["name"] or "Item", people, selection_mode="multi", key=f"own_{label}_{tag}", width="stretch",
-                format_func=blank.get, default=[p for p in ss.owners.get(label, []) if p in people],
-                label_visibility="collapsed")
+        with st.container(key="split_table", border=True, gap=None):
+            head = st.container(key="split_head").columns(layout, vertical_alignment="center")
+            head[0].caption("**Item**")
+            head[1].caption(f"**Price ({currency})**")
+            for col, p in zip(head[2].columns(len(people)), people):  # names once, above their column of cells
+                col.caption(f"**{p}**", text_alignment="center")
+            for label, it in rows:
+                name, price, who = st.container(key=f"split_row_{label}").columns(layout, vertical_alignment="center")
+                name.write(it["name"] or "Item")
+                price.write(f"{it['price']:,.{0 if currency == 'IDR' else 2}f}")
+                ss.owners[label] = who.segmented_control(
+                    it["name"] or "Item", people, selection_mode="multi", key=f"own_{label}_{tag}", width="stretch",
+                    format_func=blank.get, default=[p for p in ss.owners.get(label, []) if p in people],
+                    label_visibility="collapsed")
         owners = [ss.owners[label] for label, _ in rows]
         pct = 0
         if edited["tip"] is None:

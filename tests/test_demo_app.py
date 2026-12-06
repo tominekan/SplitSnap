@@ -69,7 +69,8 @@ def owner_controls(at):
 
 def people_header(at):
     """Names above the 'who had it' cells (each shown once, bold)."""
-    return [c.value.strip("*") for c in at.caption if re.fullmatch(r"\*\*[^*]+\*\*", c.value)]
+    bold = [c.value.strip("*") for c in at.caption if re.fullmatch(r"\*\*[^*]+\*\*", c.value)]
+    return [b for b in bold if b != "Item" and not b.startswith("Price (")]
 
 
 def assign_all(at, names):
@@ -324,7 +325,9 @@ def test_person_cards():
 def test_chrome_css_targets_exist_in_installed_streamlit():
     """The page CSS only uses data-testid selectors; fail loudly if a Streamlit upgrade renames one."""
     import streamlit
-    ids = re.findall(r'data-testid="(\w+)"', APP.read_text().split('CHROME_CSS = """')[1].split('"""')[0])
+    css = APP.read_text().split('CHROME_CSS = """<style>')[1].split('</style>"""')[0]
+    assert "<" not in css and "/*" not in css, "Streamlit's sanitizer drops a style block containing tag-like text"
+    ids = re.findall(r'data-testid="(\w+)"', css)
     assert ids, "no data-testid selectors found in CHROME_CSS"
     bundle = " ".join(p.read_text(errors="ignore") for p in (Path(streamlit.__file__).parent / "static").rglob("*.js"))
     assert [t for t in ids if t not in bundle] == []
