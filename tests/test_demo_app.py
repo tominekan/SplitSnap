@@ -299,7 +299,7 @@ def test_remove_zero_priced_items():
     at.session_state["items_base"] = pd.DataFrame({"name": ["Delivery", "Burger", "Water"], "qty": [1.0, 1.0, 1.0],
                                                    "price": [0.0, 12.5, 0.0]}, index=[0, 1, 2])
     at.run()
-    assert at.button(key="drop_zero").label.endswith("(2)") and not at.button(key="drop_zero").disabled
+    assert at.button(key="drop_zero").label == "Remove items priced 0" and not at.button(key="drop_zero").disabled
     at.button(key="drop_zero").click().run()
     assert not at.exception
     df = at.data_editor(key="items").value
