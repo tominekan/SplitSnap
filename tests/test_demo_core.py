@@ -1,0 +1,274 @@
+"""Tests for src/demo/core.py (bill splitting, drawing helpers, table <-> result, dataset access)."""
+import json
+import math
+from pathlib import Path
+
+import numpy as np
+import pytest
+
+import core
+import data
+import pipeline
+
+ROOT = Path(__file__).resolve().parent.parent
+VLM_DIR = ROOT / "results" / "predictions" / "VLM gemini-3.5-flash"
+needs_data = pytest.mark.skipif(not ((ROOT / "data" / "srd").exists() and (ROOT / "data" / "cord").exists()),
+                                reason="data/srd or data/cord missing")
+
+
+def items(*prices):
+    return [{"name": f"i{k}", "qty": 1, "price": p} for k, p in enumerate(prices)]
+
+
+def cents(x):
+    return round(x * 100)
+
+
+def total_cents(rows, unassigned):
+    return sum(cents(r["owes"]) for r in rows) + cents(unassigned)
+
+
+# ---------------------------------------------------------------- split_bill
+
+def test_simple_split_with_extras():
+    rows, un = core.split_bill(items(10.0, 30.0), [["A"], ["B"]], ["A", "B"], tax=4.0, tip=2.0, discount=4.0)
+    a, b = rows
+    assert [r["person"] for r in rows] == ["A", "B"]
+    assert (a["items"], a["discount"], a["tax"], a["tip"], a["owes"]) == (10.0, 1.0, 1.0, 0.5, 10.5)
+    assert (b["items"], b["discount"], b["tax"], b["tip"], b["owes"]) == (30.0, 3.0, 3.0, 1.5, 31.5)
+    assert un == 0
+
+
+def test_cents_exact_three_way_share():
+    rows, un = core.split_bill(items(10.0), [["A", "B", "C"]], ["A", "B", "C"])
+    assert sorted(r["items"] for r in rows) == [3.33, 3.33, 3.34]
+    assert un == 0 and total_cents(rows, un) == 1000
+
+
+def test_owes_identity_and_totals_with_many_people():
+    people = [f"p{k}" for k in range(7)]
+    its = items(9.99, 13.37, 0.01, 21.5)
+    owners = [people[:7], people[:3], people[5:], []]
+    rows, un = core.split_bill(its, owners, people, tax=3.17, tip=5.55, discount=1.23)
+    for r in rows:
+        assert cents(r["owes"]) == cents(r["items"]) - cents(r["discount"]) + cents(r["tax"]) + cents(r["tip"])
+    for col, tot in (("items", 44.87), ("tax", 3.17), ("tip", 5.55), ("discount", 1.23)):
+        assert sum(cents(r[col]) for r in rows) <= cents(tot)
+    assert sum(cents(r["owes"]) for r in rows) + cents(un) == 4487 - 123 + 317 + 555
+    assert total_cents(rows, un) == cents(round(sum(i["price"] for i in its) - 1.23 + 3.17 + 5.55, 2))
+    assert un > 0
+
+
+def test_shared_items_do_not_bias_first_owner():
+    rows, _ = core.split_bill(items(0.29, 0.29, 0.29), [["A", "B", "C"]] * 3, ["A", "B", "C"])
+    assert [r["items"] for r in rows] == [0.29, 0.29, 0.29]
+    rows, _ = core.split_bill(items(0.10, 0.10), [["A", "B", "C"]] * 2, ["A", "B", "C"])
+    assert max(cents(r["items"]) for r in rows) - min(cents(r["items"]) for r in rows) <= 1
+
+
+def test_extra_remainders_do_not_stack_on_first_person():
+    rows, _ = core.split_bill(items(10.0), [["A", "B", "C"]], ["A", "B", "C"], tax=1.0, tip=0.01)
+    assert max(cents(r["owes"]) for r in rows) - min(cents(r["owes"]) for r in rows) <= 1
+
+
+def test_unassigned_gets_items_and_proportional_extras():
+    rows, un = core.split_bill(items(10.0, 10.0), [["A"], []], ["A"], tax=2.0)
+    assert rows[0]["owes"] == 11.0
+    assert un == 11.0
+    assert isinstance(un, float)
+
+
+def test_all_unassigned():
+    rows, un = core.split_bill(items(5.0, 5.0), [[], []], ["A", "B"], tax=1.0, tip=1.0)
+    assert all(r["owes"] == 0 and r["items"] == 0 for r in rows)
+    assert un == 12.0
+
+
+def test_single_person_owes_everything():
+    rows, un = core.split_bill(items(4.5, 5.5), [["A"], ["A"]], ["A"], tax=1.0, tip=2.0, discount=3.0)
+    assert rows == [{"person": "A", "items": 10.0, "discount": 3.0, "tax": 1.0, "tip": 2.0, "owes": 10.0}]
+    assert un == 0
+
+
+def test_negative_item_comp_line():
+    rows, un = core.split_bill(items(20.0, -5.0), [["A"], ["B"]], ["A", "B"], tax=1.5)
+    a, b = rows
+    assert (a["items"], b["items"]) == (20.0, -5.0)
+    assert a["tax"] == 2.0 and b["tax"] == -0.5  # proportional to item share of the 15.00 sum
+    assert total_cents(rows, un) == cents(16.5)
+
+
+def test_zero_items_sum_splits_extras_evenly():
+    rows, un = core.split_bill(items(0.0), [[]], ["A", "B", "C"], tax=1.0, tip=0.5, discount=0.5)
+    assert un == 0
+    assert sum(cents(r["tax"]) for r in rows) == 100
+    assert sum(cents(r["tip"]) for r in rows) == 50
+    assert sum(cents(r["discount"]) for r in rows) == 50
+    assert max(cents(r["owes"]) for r in rows) - min(cents(r["owes"]) for r in rows) <= 1
+    assert total_cents(rows, un) == 100
+
+
+def test_negative_items_sum_splits_extras_evenly():
+    rows, un = core.split_bill(items(-3.0), [["A"]], ["A", "B"], tax=2.0)
+    assert un == 0
+    assert [r["tax"] for r in rows] == [1.0, 1.0]
+    assert total_cents(rows, un) == cents(-1.0)
+
+
+def test_none_extras_equal_zero():
+    r1 = core.split_bill(items(7.0), [["A"]], ["A"], tax=None, tip=None, discount=None)
+    r2 = core.split_bill(items(7.0), [["A"]], ["A"])
+    assert r1 == r2 and r1[0][0]["owes"] == 7.0
+
+
+def test_person_without_items_gets_zeros_and_order_follows_people():
+    rows, _ = core.split_bill(items(8.0), [["B"]], ["A", "B"], tax=1.0)
+    assert [r["person"] for r in rows] == ["A", "B"]
+    assert rows[0] == {"person": "A", "items": 0, "discount": 0, "tax": 0, "tip": 0, "owes": 0}
+
+
+def test_errors():
+    with pytest.raises(ValueError):
+        core.split_bill(items(1.0, 2.0), [["A"]], ["A"])
+    with pytest.raises(ValueError):
+        core.split_bill(items(1.0), [["Z"]], ["A"])
+    with pytest.raises(ValueError):
+        core.split_bill(items(1.0), [["A"]], ("A", "A"))
+
+
+def test_no_people():
+    rows, un = core.split_bill(items(10.0, 5.0), [[], []], [], tax=1.0, tip=0.5, discount=2.0)
+    assert rows == []
+    assert un == 14.5
+
+
+# ---------------------------------------------------------------- drawing
+
+def _bgr(h=40, w=60, ch=3):
+    rng = np.random.default_rng(0)
+    return rng.integers(0, 255, (h, w, ch) if ch == 3 else (h, w), dtype=np.uint8)
+
+
+@pytest.mark.parametrize("ch", [3, 2])
+def test_draw_quad(ch):
+    img = _bgr(ch=ch)
+    before = img.copy()
+    quad = [[5, 5], [50, 8], [48, 35], [8, 30]]
+    out = core.draw_quad(img, quad)
+    assert out.shape == (40, 60, 3) and out.dtype == np.uint8
+    assert np.array_equal(img, before)
+    plain = core.draw_quad(img, None)
+    assert plain.shape == (40, 60, 3) and plain.dtype == np.uint8
+    assert not np.array_equal(out, plain)
+    assert np.array_equal(core.draw_quad(img, np.array(quad, dtype=np.float32)), out)
+
+
+def test_draw_quad_none_is_rgb_conversion():
+    img = np.zeros((10, 10, 3), np.uint8)
+    img[..., 0] = 200  # blue channel in BGR
+    out = core.draw_quad(img, None)
+    assert (out[..., 2] == 200).all() and (out[..., 0] == 0).all()
+
+
+def test_draw_words():
+    img = _bgr()
+    before = img.copy()
+    words = [{"left": 5, "top": 5, "width": 20, "height": 10, "text": "hi"}]
+    out = core.draw_words(img, words)
+    assert out.shape == (40, 60, 3) and out.dtype == np.uint8
+    assert np.array_equal(img, before)
+    plain = core.draw_words(img, [])
+    assert plain.shape == (40, 60, 3) and not np.array_equal(out, plain)
+    assert np.array_equal(plain, core.draw_quad(img, None))
+
+
+# ---------------------------------------------------------------- items_frame / frame_to_result
+
+FIELDS = {"subtotal": 30.0, "discount": None, "tax": 3.0, "tip": float("nan"), "total": 33.0}
+
+
+def test_items_frame_columns_and_rows():
+    res = {"items": [{"name": "A", "qty": 2, "price": 10.0}, {"name": "B", "qty": 1, "price": 20.0}]}
+    df = core.items_frame(res)
+    assert list(df.columns) == ["name", "qty", "price"]
+    assert df.to_dict("records") == res["items"]
+
+
+def test_items_frame_empty():
+    df = core.items_frame({"items": []})
+    assert list(df.columns) == ["name", "qty", "price"] and len(df) == 0
+
+
+def test_round_trip():
+    res = {"items": [{"name": "A", "qty": 2, "price": 10.0}, {"name": "B", "qty": 1, "price": 20.0}]}
+    out = core.frame_to_result(core.items_frame(res), FIELDS)
+    assert out["items"] == res["items"]
+    assert all(isinstance(i["qty"], int) for i in out["items"])
+
+
+def test_frame_to_result_cleanup_and_fields():
+    import pandas as pd
+    df = pd.DataFrame({"name": ["A", None, "C"], "qty": [None, 3, 1], "price": [10.004, 20.0, None]})
+    out = core.frame_to_result(df, FIELDS)
+    assert out["items"] == [{"name": "A", "qty": 1, "price": 10.0}, {"name": "", "qty": 3, "price": 20.0}]
+    assert isinstance(out["items"][0]["qty"], int)
+    assert (out["subtotal"], out["tax"], out["total"]) == (30.0, 3.0, 33.0)
+    assert out["discount"] is None and out["tip"] is None
+    assert out["checksum"] == pipeline.checksum(out) == "pass"
+
+
+@pytest.mark.parametrize("total,expected", [(50.0, "fail"), (None, "unchecked")])
+def test_frame_to_result_checksum_states(total, expected):
+    out = core.frame_to_result(core.items_frame({"items": items(10.0, 20.0)}), {**FIELDS, "total": total})
+    assert out["checksum"] == expected == pipeline.checksum(out)
+
+
+def test_frame_to_result_empty_frame():
+    out = core.frame_to_result(core.items_frame({"items": []}), {**FIELDS, "subtotal": None})
+    assert out["items"] == []
+    assert out["checksum"] == pipeline.checksum(out) == "unchecked"
+
+
+# ---------------------------------------------------------------- dataset access
+
+@needs_data
+def test_dataset_receipts():
+    recs = core.dataset_receipts()
+    assert recs and {"dataset", "id", "path", "currency", "quad"} <= set(recs[0])
+    ds = [r["dataset"] for r in recs]
+    n_srd = ds.count("srd")
+    assert ds == ["srd"] * n_srd + ["cord"] * (len(ds) - n_srd) and 0 < n_srd < len(ds)
+    _, test = data.srd_split(data.load_srd())
+    expected = {r["id"] for r in test} & set(data.load_srd_labels())
+    assert {r["id"] for r in recs if r["dataset"] == "srd"} == expected
+    assert {r["id"] for r in recs if r["dataset"] == "cord"} == {r["id"] for r in data.load_cord("test")}
+    for r in recs:
+        assert Path(r["path"]).exists()
+        assert r["currency"] == ("USD" if r["dataset"] == "srd" else "IDR")
+
+
+@needs_data
+def test_references_srd_has_label_and_vlm():
+    rid = next(r["id"] for r in core.dataset_receipts() if r["dataset"] == "srd"
+               and (VLM_DIR / "srd" / f"{r['id']}.json").exists())
+    ref = core.references("srd", rid)
+    assert ref["label"] == data.load_srd_labels([rid])[rid]
+    assert ref["vlm"] == json.loads((VLM_DIR / "srd" / f"{rid}.json").read_text())
+
+
+@needs_data
+def test_references_cord_label_is_gt():
+    rec = data.load_cord("test")[0]
+    ref = core.references("cord", rec["id"])
+    assert ref["label"] == rec["gt"]
+    assert set(ref) == {"label", "vlm"}
+
+
+@needs_data
+def test_references_vlm_missing_is_none():
+    rids = [r["id"] for r in core.dataset_receipts() if r["dataset"] == "srd"
+            and not (VLM_DIR / "srd" / f"{r['id']}.json").exists()]
+    if not rids:
+        pytest.skip("every SRD test receipt has a VLM prediction")
+    ref = core.references("srd", rids[0])
+    assert ref["vlm"] is None and ref["label"]["id"] == rids[0]

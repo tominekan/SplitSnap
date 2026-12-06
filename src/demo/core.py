@@ -1,0 +1,133 @@
+"""Pure logic behind the demo app (src/demo/app.py): bill splitting, overlay drawing, the editable
+items table <-> pipeline result, and access to the evaluation receipts and their references.
+
+Everything here is independent of Streamlit so tests/test_demo_core.py can cover it.
+"""
+import json
+import math
+import sys
+from fractions import Fraction
+from functools import lru_cache
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+import cv2  # noqa: E402
+import numpy as np  # noqa: E402
+import pandas as pd  # noqa: E402
+
+from common import RESULTS  # noqa: E402
+from data import load_cord, load_srd, load_srd_labels, srd_split  # noqa: E402
+from parse_layout import group_rows  # noqa: E402
+from pipeline import checksum, dataset_records  # noqa: E402
+
+UNASSIGNED = None  # bucket key for items nobody claimed (and their share of the extras)
+ROW_COLORS = [(230, 25, 75), (60, 180, 75), (0, 130, 200), (245, 130, 48), (145, 30, 180), (70, 240, 240)]
+
+
+def _round_shares(exact, total, ups):
+    """Round exact (Fraction) shares that sum to integer `total` to integer units that still sum to it.
+    Leftover units go to the largest remainders; ties go to whoever has been rounded up least so far
+    (`ups` counts round-ups per position across calls), so remainders don't pile up on one person."""
+    shares = [math.floor(x) for x in exact]
+    rems = [x - s for x, s in zip(exact, shares)]
+    for k in sorted(range(len(exact)), key=lambda k: (-rems[k], ups[k]))[:total - sum(shares)]:
+        shares[k] += 1
+        ups[k] += 1
+    return shares
+
+
+def _apportion(total, weights, ups):
+    """Split integer `total` proportionally to `weights`, exact to the unit."""
+    w_sum = sum(weights)
+    return _round_shares([Fraction(total * w, w_sum) for w in weights], total, ups)
+
+
+def split_bill(items, owners, people, tax=0, tip=0, discount=0):
+    """Split a bill; each item is shared equally by its owners (a list of names per item).
+    Tax, tip and discount follow each person's share of the items, in exact cents. If the items sum
+    to zero or less they are split evenly among `people` instead. Items without owners, and their
+    share of the extras, go to the unassigned bucket. Returns (rows, unassigned_owes)."""
+    people = list(people)
+    if len(set(people)) != len(people):
+        raise ValueError("duplicate names in people")
+    if len(owners) != len(items):
+        raise ValueError("need one owner list per item")
+    if any(o not in people for names in owners for o in names):
+        raise ValueError("owner is not in the list of people")
+    buckets = people + [UNASSIGNED]
+    ups = [0] * len(buckets)
+    exact = dict.fromkeys(buckets, Fraction(0))
+    for item, names in zip(items, owners):
+        for who in names or [UNASSIGNED]:
+            exact[who] += Fraction(round(item["price"] * 100), len(names) or 1)
+    total = int(sum(exact.values()))
+    cols = dict(zip(buckets, ({"items": s} for s in _round_shares(list(exact.values()), total, ups))))
+    weights = list(exact.values())  # exact shares, so rounding of the items does not tilt the extras
+    if sum(weights) <= 0:
+        buckets = people or [UNASSIGNED]
+        weights = [1] * len(buckets)
+        ups = [0] * len(buckets)
+    for k, v in (("discount", discount), ("tax", tax), ("tip", tip)):
+        shares = dict(zip(buckets, _apportion(round((v or 0) * 100), weights, ups)))
+        for b, c in cols.items():
+            c[k] = shares.get(b, 0)
+    owes = {b: c["items"] - c["discount"] + c["tax"] + c["tip"] for b, c in cols.items()}
+    rows = [{"person": p, **{k: v / 100 for k, v in cols[p].items()}, "owes": owes[p] / 100} for p in people]
+    return rows, owes[UNASSIGNED] / 100
+
+
+def _rgb(img):
+    """Fresh RGB uint8 copy of a BGR or gray image."""
+    return cv2.cvtColor(img, cv2.COLOR_GRAY2RGB if img.ndim == 2 else cv2.COLOR_BGR2RGB)
+
+
+def draw_quad(img, quad):
+    """RGB copy of `img` with the receipt quadrilateral outlined (nothing drawn when quad is None)."""
+    out = _rgb(img)
+    if quad is not None:
+        cv2.polylines(out, [np.round(quad).astype(np.int32)], True, (0, 200, 0), max(2, out.shape[1] // 300))
+    return out
+
+
+def draw_words(img, words):
+    """RGB copy of `img` with OCR word boxes, one color per text row."""
+    out = _rgb(img)
+    for k, row in enumerate(group_rows(words)):
+        for w in row:
+            x, y = int(w["left"]), int(w["top"])
+            cv2.rectangle(out, (x, y), (x + int(w["width"]), y + int(w["height"])), ROW_COLORS[k % len(ROW_COLORS)], 2)
+    return out
+
+
+def items_frame(result):
+    """The result's items as an editable table (name, qty, price)."""
+    return pd.DataFrame(result["items"], columns=["name", "qty", "price"])
+
+
+def frame_to_result(df, fields):
+    """Edited table + header fields (subtotal, discount, tax, tip, total) -> pipeline result with a fresh
+    checksum. Rows without a price are dropped; a missing quantity counts as 1."""
+    items = [{"name": "" if pd.isna(r.name) else str(r.name), "qty": 1 if pd.isna(r.qty) else int(r.qty),
+              "price": round(float(r.price), 2)} for r in df.itertuples() if not pd.isna(r.price)]
+    res = {"items": items, **{k: None if v is None or math.isnan(v) else v for k, v in fields.items()}}
+    return {**res, "checksum": checksum(res)}
+
+
+@lru_cache(maxsize=1)
+def dataset_receipts():
+    """Evaluation receipts, SRD test (hand-labeled) first, then CORD test. Cached: do not mutate the list."""
+    _, test = srd_split(load_srd())
+    ids = {r["id"] for r in test} & set(load_srd_labels())
+    return sorted(dataset_records(ids), key=lambda r: r["dataset"] != "srd")
+
+
+@lru_cache(maxsize=1)
+def _cord_gt():
+    return {r["id"]: r["gt"] for r in load_cord("test")}
+
+
+def references(dataset, rid):
+    """Reference results for one receipt: the hand/ground-truth label and the VLM prediction (None if absent)."""
+    label = _cord_gt()[rid] if dataset == "cord" else load_srd_labels([rid])[rid]
+    path = RESULTS / "predictions" / "VLM gemini-3.5-flash" / dataset / f"{rid}.json"
+    return {"label": label, "vlm": json.loads(path.read_text()) if path.exists() else None}
