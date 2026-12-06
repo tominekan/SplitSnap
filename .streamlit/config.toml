@@ -6,3 +6,6 @@ backgroundColor = "#fbfaf7"          # receipt paper
 secondaryBackgroundColor = "#f1efe9"
 textColor = "#1f2933"
 font = "sans serif"
+
+[client]
+toolbarMode = "viewer"               # hide the developer-only Deploy button

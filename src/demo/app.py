@@ -142,7 +142,7 @@ if ss.pop("items_reset", False):  # rows were removed by a button: restart the e
 if full_size:
     st.caption(f"The {full_size[0]}×{full_size[1]} px photo was downscaled to {MAX_SIDE} px on its long side.")
 if not stages["text"].strip():
-    st.info("No text was read from this image: see how the pipeline read it (bottom of Verification), or try a sharper, closer photo.")
+    st.info("No text was read from this image: see the Preprocessing Pipeline (bottom of Verification), or try a sharper, closer photo.")
 names = ["Verification", "Splitting"] + (["Compare"] if rec else [])
 if ss.get("tab") not in names:  # e.g. Compare after switching to an upload
     ss.pop("tab", None)
@@ -172,27 +172,26 @@ with tabs["Verification"]:
         show(stages["rectified"])
     with left:
         items = st.data_editor(
-            ss.items_base, key="items", num_rows="dynamic",
+            ss.items_base, key="items", num_rows="dynamic", hide_index=True,
             column_config={
                 "name": st.column_config.TextColumn("Item"),
                 "qty": st.column_config.NumberColumn("Qty", min_value=0, step=1, format="%d"),
                 "price": st.column_config.NumberColumn(f"Price ({currency})", format=fmt)})
         zeros = core.zero_price_rows(items)
         if st.button(f"Remove items priced 0 ({len(zeros)})", key="drop_zero", disabled=not zeros,
-                     help="Free lines such as '0.00 Delivery' or modifiers"):
+                     help="Delete lines such as '0.00 Delivery' or modifiers"):
             ss.items_base, ss.items_reset = items.drop(index=zeros), True  # keeps the other rows' labels (owners)
             st.rerun()
     with right:
         fields = {k: st.number_input(k.capitalize(), min_value=0.0, max_value=1e9, value=None, step=step, format=fmt,
                                      key=k) for k in FIELDS}
     next_button("Splitting")
-    with st.expander("How the pipeline read this photo"):
-        st.caption("Four stages, left to right: find the receipt, flatten it, clean it up, read it. "
-                   "Use an image's fullscreen button to zoom in.")
-        strip = st.columns([4, 1, 4, 1, 4, 1, 4], vertical_alignment="center")
+    with st.expander("Preprocessing Pipeline"):
+        strip = st.columns([4, 1, 4, 1, 4, 1, 4])
         for k, (stage, (img, channels)) in enumerate(views.items()):
-            if k:
-                strip[2 * k - 1].markdown("<h2 style='text-align:center'>→</h2>", unsafe_allow_html=True)
+            if k:  # arrow level with the middle of the thumbnails
+                strip[2 * k - 1].markdown(f"<div style='text-align:center;font-size:2rem;padding-top:{THUMB_H // 2 - 28}px'>"
+                                          "→</div>", unsafe_allow_html=True)
             with strip[2 * k]:
                 show(img, channels=channels, max_h=THUMB_H)
                 st.caption(f"**{k + 1} {stage}** · {summaries[stage]}")
@@ -200,7 +199,7 @@ edited = core.frame_to_result(items, fields)
 state = edited["checksum"]
 
 with top:
-    c1, c2, c3, c4 = st.columns([2, 1, 1, 3], gap="small")
+    c1, c2, c3, c4 = st.columns([2, 1, 1, 4], gap="small", vertical_alignment="center")
     c1.metric("Total", money(edited["total"], currency))
     c2.metric("Items", len(edited["items"]))
     c3.metric("Runtime", f"{result['runtime_s']:.1f} s")
@@ -211,7 +210,8 @@ with top:
 
 with tabs["Splitting"]:
     people = list(dict.fromkeys(p.strip() for p in st.text_input(
-        "People (comma-separated)", key="people", placeholder="e.g. Ana, Ben, Chloe").split(",") if p.strip()))
+        "People (comma-separated)", key="people", placeholder="e.g. Ana, Ben, Chloe", width=480).split(",")
+        if p.strip()))
     if not people:
         st.info("Enter who was at the table, then pick who had each item.")
     elif not edited["items"]:
@@ -231,9 +231,13 @@ with tabs["Splitting"]:
         owners = [ss.owners.get(label, []) for label, _ in rows]
         pct = 0
         if edited["tip"] is None:
-            pct = st.number_input("Tip (% of subtotal)", min_value=0, max_value=100, value=0, step=1, key="tip_pct")
+            pct = st.number_input("Tip (% of subtotal)", min_value=0, max_value=100, value=0, step=1, key="tip_pct",
+                                  width=220)
         s = core.split_receipt(edited, owners, people, pct)
-        st.dataframe(pd.DataFrame(s["rows"]), hide_index=True)
+        st.dataframe(pd.DataFrame(s["rows"]), hide_index=True, column_config={
+            "person": st.column_config.TextColumn("Person"),
+            **{k: st.column_config.NumberColumn(k.capitalize(), format=fmt)
+               for k in ["items", "discount", "tax", "tip", "owes"]}})
         if any(not o for o in owners):
             st.warning(f"Some items are unassigned: {money(s['unassigned'], currency)} is not covered by anyone.")
         together, expected = s["together"], s["expected"]
@@ -254,7 +258,9 @@ if rec:
         st.caption("The pipeline's unedited output next to the reference label and a cached Gemini 3.5 Flash "
                    "answer (no API call is made here).")
         st.dataframe(pd.DataFrame({k: [money(v.get(f), currency) for f in FIELDS] for k, v in cols.items()},
-                                  index=FIELDS))
+                                  index=[f.capitalize() for f in FIELDS]))
+        item_cols = {"name": st.column_config.TextColumn("Item"), "qty": st.column_config.NumberColumn("Qty"),
+                     "price": st.column_config.NumberColumn(f"Price ({currency})", format=fmt)}
         for col, (k, v) in zip(st.columns(len(cols)), cols.items()):
             col.markdown(f"**{k}**")
-            col.dataframe(core.items_frame(v), hide_index=True)
+            col.dataframe(core.items_frame(v), hide_index=True, column_config=item_cols)

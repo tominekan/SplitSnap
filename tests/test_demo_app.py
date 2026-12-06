@@ -278,7 +278,7 @@ def test_pipeline_steps_in_order_with_summaries():
     labels = step_labels(start())
     assert [re.sub(r"\*", "", lab).split(" · ")[0] for lab in labels] == STEPS
     assert all(re.search(r" · \S", lab) for lab in labels)  # each caption carries a summary
-    assert [e.label for e in start().expander] == ["How the pipeline read this photo"]
+    assert [e.label for e in start().expander] == ["Preprocessing Pipeline"]
 
 
 def test_next_buttons_walk_the_flow():
