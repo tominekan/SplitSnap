@@ -35,18 +35,22 @@ jobs:
           done
           cat results/summary.md >> "$GITHUB_STEP_SUMMARY"
 
+      # Artifact paths may not contain ':', and the EasyOCR prediction folders do ("EasyOCR: ..."), so the
+      # results go up as one archive. Extract it from the project root: tar xzf results.tar.gz
+      - name: Pack results
+        run: |
+          tar czf results.tar.gz results/summary.md results/summary.csv results/cord_per_receipt_f1.csv \
+            results/iterations_best.json results/rectify_per_image_v2_*.json results/predictions results/logs
+          tar tzf results.tar.gz | wc -l
+
       - name: Upload results
         if: success()
         uses: actions/upload-artifact@v4
         with:
           name: splitsnap-iterations-9-11-results
           path: |
+            results.tar.gz
             results/summary.md
-            results/summary.csv
-            results/cord_per_receipt_f1.csv
-            results/iterations_best.json
-            results/rectify_per_image_v2_*.json
-            results/predictions/
             results/logs/
           if-no-files-found: error
           retention-days: 30
