@@ -1,0 +1,60 @@
+
+name: SplitSnap iterations 9-11
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/iterations-9-11.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  evaluate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 360
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Run iterations 9-11
+        run: bash scripts/run_iterations.sh --workers 4
+
+      - name: Verify and display results
+        run: |
+          test -s results/iterations_best.json
+          test -s results/summary.csv
+          test -s results/summary.md
+          for config in '+rectify+preprocess+layout+discounts' '+rectify+preprocess+layout+discounts+digits' 'rectify v2+preprocess+layout+discounts+digits'; do
+            grep -Fq "| $config |" results/summary.md
+          done
+          cat results/summary.md >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Upload results
+        if: success()
+        uses: actions/upload-artifact@v4
+        with:
+          name: splitsnap-iterations-9-11-results
+          path: |
+            results/summary.md
+            results/summary.csv
+            results/cord_per_receipt_f1.csv
+            results/iterations_best.json
+            results/rectify_per_image_v2_*.json
+            results/predictions/
+            results/logs/
+          if-no-files-found: error
+          retention-days: 30
+
+      - name: Upload failure diagnostics
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: splitsnap-iterations-9-11-diagnostics
+          path: results/logs/run_iterations.txt
+          retention-days: 30
