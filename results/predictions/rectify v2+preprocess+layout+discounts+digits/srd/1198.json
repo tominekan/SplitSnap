@@ -1,0 +1,39 @@
+{
+ "items": [
+  {
+   "name": "roves QUE",
+   "qty": 1,
+   "price": 154.78
+  }
+ ],
+ "subtotal": null,
+ "tax": 2.24,
+ "tip": 28.4,
+ "total": null,
+ "raw_text": "ee\n| -te Myaet Reach\ncihltirg ave\nwae 1314\nseh ee\n103 1999 he\n. 25a ft: 8 SPM\nDining\na ot SS!) yer © nn Un\nwargarite iv\n' Staut 0 un\navton S$: ve R* 6 7\nsargarita cx\nOA Delaontco 4 oZ OF\n‘ruffle Fries 13°00\n' Wac/Cheese 12 Ov\n' ASParagus i\n' BAKED COOKIE 1 fu\nSUBTOTAL °82 OV \"\nAdd-On ‘ax Fuca 7 70\nadd-On Tax Bev 2 24\nResort Tax 2 84\nroves QUE $154.78\nFor your conventence\nsuggested gratultiles\nare shown below\n'8X¥ gratulty $25 56 -\n20% gratuity $28 40\n223 gratulty $31 24",
+ "discount": null,
+ "checksum": "unchecked",
+ "runtime_s": 2.7013624530000016,
+ "rectify_info": {
+  "fallback": false,
+  "quad": [
+   [
+    -6.800621032714844,
+    -13.634994506835938
+   ],
+   [
+    226.9293670654297,
+    -2.9024810791015625
+   ],
+   [
+    240.046875,
+    462.76873779296875
+   ],
+   [
+    -6.800621032714844,
+    462.76873779296875
+   ]
+  ],
+  "method": "otsu"
+ }
+}

@@ -1,11 +1,6 @@
 {
  "items": [
   {
-   "name": "REG CASIILER PM",
-   "qty": 1,
-   "price": 9.01
-  },
-  {
    "name": "B CH2Z B SPC",
    "qty": 1,
    "price": 8.8
@@ -36,12 +31,12 @@
    "price": 2.46
   },
   {
-   "name": "TL",
+   "name": "Tl",
    "qty": 1,
    "price": 28.31
   },
   {
-   "name": "CCi",
+   "name": "coi",
    "qty": 1,
    "price": 11.69
   }
@@ -50,9 +45,9 @@
  "tax": 25.85,
  "tip": null,
  "total": null,
- "raw_text": "CHRIS 7S\nHAMBURGERS\n3950 = SLAUSON MAYWOOD, CA 90270\nPHONE 323-588-1607\nMC #01\nREG CASIILER 11-24-2017 12:13 PM 000072\nM13C $9.01\nB CH2Z B SPC $8.80\nmw pickles\nF FRIES - LRG $3.66\nCRISPY\nCRISPY\nF RIES - LRG $3.66\nCRISPY\nPFzM MED DRINK $2.15\nhorchata .-~\nCH BURGER SPEC $7.57\nno ontons\n=EAT—-IN\nTAXABLE SALES $25.85\nTAA $2.46\nTL $28 .31\nCASH $40.00\nCCi $11.69\nORDER # oo000000052\nPLEASE HELP US SERVE YOU BETTER\nSERVICE WAS VERY GOOD {]\nGOOD {]\nPOOR {]",
+ "raw_text": "CRRIS 7S\nHAMBURGERS\n3950 = SLAUSON MAYWOOD, CA 90270\nPHONE 323-588-1607\nMC #01\nREG CASHIER 11-24-2017 12:13 PM 000072\nM13C $9.01\nB CH2Z B SPC $8.80\nmm pickles\nF FRIES - LRG $3.66\nCRISPY\nCRISPY\nF RIES - LRG $3.66\nCRISPY\nPFzM MED DRINK $2.15\nhorchata\nCH BURGER SPEC $7.57\nno ontons\nEAT-IN\nTAXABLE SALES $25.85\nTAA $2.46\nTl $28 .31\nCASH $40.00\ncoi $11.69\nORDER # oo000000052\nPLEASE HELP US SERVE YOU BETTER\nSERVICE WAS VERY GOOD {]\nGOOD { ]\nPOOR {]",
  "checksum": "unchecked",
- "runtime_s": 2.3243252909742296,
+ "runtime_s": 1.503774624000016,
  "rectify_info": {
   "fallback": false,
   "quad": [

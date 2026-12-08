@@ -1,23 +1,18 @@
 {
  "items": [
   {
-   "name": "Stesk Chaepe tay ttatty",
+   "name": "Stes, Chace t ay tatty",
    "qty": 1,
    "price": 4.49
-  },
-  {
-   "name": "Bev Sudtetal",
-   "qty": 1,
-   "price": 0.6
   }
  ],
- "subtotal": null,
+ "subtotal": 0.0,
  "tax": 0.0,
  "tip": null,
  "total": 22.03,
- "raw_text": "wIM'S RES TAURAN\nee\n‘s WMG,\nGrog, Walk_In\nSe “Oty o. 1986p\nYours\nStesk Chaepe tay ttatty (2) 4.49\n4 Wing we Rte tees 720\nMumbo s ©\n4 Winge vw [ os fe kee 7 20\nPhangs «\ntit seme ¢\nhonnemace habeas 189\nFood Subtoiat: 20..'8\n, Bev Sudtetal 0.60\nFood Tax 125\nAN Bc « Tax 0.00\nTotal: 22.03\nRecewed 2203\nChanys 0.0)\nPAID Cash\nI leaet, Yoon",
+ "raw_text": "Y os , BS os,\nUM'S RES TAURAN,\n's MMi.\nSe Ute pa 19 6H\nVere\nStes, Chace t ay tatty (2) 4.49\n4 Winger Fe the aes 720 .\nMurbos « ‘\n4 Winge vo Prd eb 720\nPhantags «\nKd Sauce ¢\nbonnenmace th oatpee 189\nFood Subtoiat: 20..'8\n, Bev Subtotal = 0.00\nFood Tux 1.5\nX Bc Tax 0.00\nTotal: 22.03\nRecewed 2203\nChanys 0.0)\nPAID Cash\nI feaet, Yoon",
  "checksum": "fail",
- "runtime_s": 1.4657224577385932,
+ "runtime_s": 1.22625449200018,
  "rectify_info": {
   "fallback": false,
   "quad": [

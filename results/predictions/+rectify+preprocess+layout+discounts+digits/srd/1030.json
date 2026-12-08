@@ -1,0 +1,59 @@
+{
+ "items": [
+  {
+   "name": "ffee",
+   "qty": 1,
+   "price": 9.95
+  },
+  {
+   "name": "Glass House Wine",
+   "qty": 1,
+   "price": 12.99
+  },
+  {
+   "name": "jusbo Coctal! Shr {a0",
+   "qty": 1,
+   "price": 10.95
+  },
+  {
+   "name": "Escargct Bourgutgonns",
+   "qty": 1,
+   "price": 23.95
+  },
+  {
+   "name": "Neal rg Zingar ala Arancio",
+   "qty": 1,
+   "price": 5.95
+  }
+ ],
+ "subtotal": null,
+ "tax": null,
+ "tip": null,
+ "total": 34.78,
+ "raw_text": "ESTE RESTAURANM!\nvine Jericho Teo\"\n1 park.\norig 16) 354-1355 6\nstation\nServer Jerry\npire In Guests: 2\nffee 9.95\nGlass House Wine 12.99\n+ jusbo Coctal! Shr {a0 10.95\n1 Escargct Bourgutgonns 23.95\nZingar .\n1 Neal rg ala Arancio 5.95\n9B TOTAL: a7.\nTOTAL. $34.78\n>> Ticket #: 7 <<\n12/8/2017 4:44:05 PH\nSSSESEESTRESEETESES TEE ESE ESSE ESET TEES TES\nThank you for dining at Ville D'Este\nPlease come again soon.",
+ "discount": null,
+ "checksum": "fail",
+ "runtime_s": 2.2804388400002154,
+ "rectify_info": {
+  "fallback": false,
+  "quad": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    299.0,
+    0.0
+   ],
+   [
+    299.0,
+    399.0
+   ],
+   [
+    0.0,
+    399.0
+   ]
+  ],
+  "method": "otsu+crop"
+ }
+}

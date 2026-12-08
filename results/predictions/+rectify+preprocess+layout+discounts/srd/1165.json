@@ -1,0 +1,33 @@
+{
+ "items": [],
+ "subtotal": null,
+ "tax": null,
+ "tip": null,
+ "total": 64.0,
+ "raw_text": "EL CHICO MEXICAN RESTAURANT\nJBR\nTEL : 04-7059660\n1050 Hone Oe)\nil ola Ok ee ee\nNov12\"16 05:41PM\nSer emeenewsaawoseeesesamaseseneaseer= =”\nHome Oelivry\n1 Ts Guac .\n1 Grande Chicken 64.00\nBuritto\n1 Delivery Charge\nAmount Due 117.00\n##4Thank You For Coming++#+#\nHome Delivery No:600561112",
+ "discount": null,
+ "checksum": "unchecked",
+ "runtime_s": 1.0430288570003086,
+ "rectify_info": {
+  "fallback": false,
+  "quad": [
+   [
+    110.43081665039062,
+    0.0
+   ],
+   [
+    406.8544921875,
+    0.0
+   ],
+   [
+    406.8544921875,
+    269.42291259765625
+   ],
+   [
+    110.43081665039062,
+    269.42291259765625
+   ]
+  ],
+  "method": "paper+crop"
+ }
+}

@@ -1,19 +1,19 @@
 {
  "items": [
   {
+   "name": "Bo",
+   "qty": 1,
+   "price": 2.45
+  },
+  {
    "name": "Add Pollo Taco",
    "qty": 1,
    "price": 4.95
   },
   {
-   "name": "Add we Taco",
+   "name": "Add Carnitas Taco",
    "qty": 1,
    "price": 4.95
-  },
-  {
-   "name": "IL Sales",
-   "qty": 1,
-   "price": 1.52
   },
   {
    "name": "Food",
@@ -30,9 +30,9 @@
  "tax": null,
  "tip": null,
  "total": null,
- "raw_text": "310°s Mexican avy Pier\nTable Qi#1\n5 Serv: Claudia\nne & Cus’\n1\nAdd Pollo Taco $4.95\nAdd we Taco $4.95\nNet Total: $14.\nIL Sales 1,52\nMPEA Tax\nRestaurant\nTopas.\nFood: $12.40\nBeverage: $2.45\nn\nA Robinson Hill Co\nIt's The ExperHience 7\nTell us about yot",
+ "raw_text": "slo's Mexican at. Navy Pier\nTable Qi1\n5 Serv: Claudia\nne & Cus’\n1\n1 Bo $2.45\n1 Add Pollo Taco $4.95\n1 Add Carnitas Taco $4.95\n1 Cr 5\n| 2\nNet Total:\nIL Sales\nMPEA Tax\nRestaurant\nFood: $12.40\nBeverage: $2.45\nn\nA Robinson Hill Co\nIt’s The ExperHience 7\nTell us about yot",
  "checksum": "unchecked",
- "runtime_s": 0.41183212492614985,
+ "runtime_s": 0.4613805230001162,
  "rectify_info": {
   "fallback": false,
   "quad": [

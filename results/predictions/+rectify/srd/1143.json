@@ -1,13 +1,13 @@
 {
  "items": [
   {
-   "name": "or #hsBleu",
+   "name": "sr #hsBleu",
    "qty": 1,
    "price": 13.95
   },
   {
-   "name": "rte Rcd",
-   "qty": 1,
+   "name": "rat Ricco",
+   "qty": 7,
    "price": 15.95
   }
  ],
@@ -15,9 +15,9 @@
  "tax": null,
  "tip": null,
  "total": null,
- "raw_text": "Bar\nor #hsBleu 13.95\n— rte Rcd 15.95\nPrivate Rooms\nAvailable for\nYour Next Party!",
+ "raw_text": "Bar\nsr #hsBleu 13.95\n7 rat Ricco 15.95\nPrivate Rooms\nAvailable for\nYour Next Party!",
  "checksum": "unchecked",
- "runtime_s": 0.3464625000488013,
+ "runtime_s": 0.4215759870000966,
  "rectify_info": {
   "fallback": false,
   "quad": [

@@ -11,18 +11,18 @@
    "price": 12.5
   },
   {
-   "name": "ERCH HANUEL",
+   "name": "ENCH HANUEL",
    "qty": 1,
-   "price": 12.6
+   "price": 12.8
   }
  ],
  "subtotal": 25.3,
  "tax": 1.78,
  "tip": null,
  "total": 27.08,
- "raw_text": "MIGUELS MEXICAN\n3035 W. KENNEDY BLYD\nTAMPA . FL.\n(813) 876 - 2587\n187 MEGAN F\nTol 42/1 Crk 3923 Gst 2\nJul05'17 05:53°4\nDINE IN\n2 WATER 0.00\n1 ENCH VERDE 12.50\n1 ERCH HANUEL 12.60\nSubtotal 25.30\nTax 1.78\n06:11PM Total 27.08\nPLEASE PAY YOUR SERVER\nTHANK YOU\nFOR CHOOSING MIGUELS CAFE\nfmp: MEGAN F Table: 42 Check#: 3\nDate: 7-5-17",
- "checksum": "fail",
- "runtime_s": 1.1802007488440722,
+ "raw_text": "MIGUELS MEXICAN\n3035 W. KENNEDY BLYD\nTAMPA , FL.\n(813) 876 - 2587\n187 MEGAN F\nTol 42/1 = Chk 3923 Gst 2\nJul05'17 05:53°M\nDINE IN\n2 WATER 0.00\n1 ENCH VERDE 12.50\n1 ENCH HANUEL 12.80\nSubtotal 25.30\nTax 1.78\n06:11PM Total 27.08\nPLEASE PAY YOUR SERVER\nTHANK YOU\nFOR CHOOSING MIGUELS CAFE\nEmp: MEGAN F Table: 42 Check#: 3\nDate: 7-5-17",
+ "checksum": "pass",
+ "runtime_s": 0.7579298269999981,
  "rectify_info": {
   "fallback": false,
   "quad": [

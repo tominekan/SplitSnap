@@ -1,12 +1,12 @@
 {
  "items": [
   {
-   "name": "értnur s Burger *ChsBleu",
+   "name": "s(nsBleu",
    "qty": 1,
    "price": 13.95
   },
   {
-   "name": "burger #*Avocado",
+   "name": "Our’ Burger *#Avocado",
    "qty": 1,
    "price": 15.95
   },
@@ -21,7 +21,7 @@
    "price": 6.0
   },
   {
-   "name": "Pint Yeungl ing",
+   "name": "Pint Yeung] ing",
    "qty": 2,
    "price": 12.0
   },
@@ -31,7 +31,7 @@
    "price": 6.0
   },
   {
-   "name": "Quesad' Ia",
+   "name": "Quesad' Ila",
    "qty": 1,
    "price": 13.95
   },
@@ -50,9 +50,9 @@
  "tax": null,
  "tip": null,
  "total": 84.78,
- "raw_text": "Arthurs\n237 #ashington\nHoboken, NJ 07030\n(201) 656-5009\n1028 Alevandr __\n— ct 3\nCrx 1844 TAB/62 Gst\nOct01'17 01:44PH\nBar 13.95\n1 értnur s Burger *ChsBleu\n1 Our’ burger #*Avocado 15.95\n1 Loaded hachos 12.95\n1 Fint Boston Lager 6.00\n2 Pint Yeungl ing 12.00\n1 ¥ona Longboard 6.00\n1 Quesad' Ia 13.95\nfood . 56.80\n\\iquor 24.00\nTax - 3.938\n02:25P4 Total Due 84.78\n26% added to parties 8 or more\nTrank You for Dining with Us!\ndeath wae:\nPrivate Rooms\nAvailable for\nYour Next Party!",
+ "raw_text": "Arthurs\n231 washington\nHoboken, NJ 07030\n(201) 656-5009\n1G28 Alesandr\nse\nGst 3\nCrx 1044 TAB/62\nOct01'17 01:44PH\nwoe ewww & eo eee + orn\nBar\n1 értrur 6 Burger s(nsBleu 13.95\n1 Our’ Burger *#Avocado 15.95\n1 Loaded hachos 12.95\n1 Fint Boston Lager 6.00\n2 Pint Yeung] ing 12.00\n1 ona Longboard 6.00\n1 Quesad' Ila 13.95\nfood . 56.80\n\\iquor 24.00\nTax - 3.938\n02:25F4 Total Due 84.78\n26% added to parties 8 or more\n. Trank You for Dining with Us!\nPrivate Rooms\nAvailable for\nYour Next Party!",
  "checksum": "fail",
- "runtime_s": 1.816343209007755,
+ "runtime_s": 1.7501610669996808,
  "rectify_info": {
   "fallback": false,
   "quad": [

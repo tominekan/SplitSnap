@@ -6,7 +6,7 @@
    "price": 12.0
   },
   {
-   "name": "Hater",
+   "name": "Water",
    "qty": 1,
    "price": 0.0
   },
@@ -17,12 +17,12 @@
   }
  ],
  "subtotal": null,
- "tax": null,
+ "tax": 2.01,
  "tip": null,
  "total": null,
- "raw_text": "Harrison Ave\nNew Orleans, LA 70124\nPhone: (504) 488-0107\n128 Daniel P\nTo? 90/1 Chk 4650 Gst 1\nAug23'19 12:07PM\n#k* Memo Check #*\nSeat: 1\n1 Fajita Vegetable TAS\n1 Taco Shrimp Fresh Catch 3 12.00\n*DON'T MAKE*\n1 Hater 0.00\nFood 19.75\nTax eat\nTotal el ¢6",
+ "raw_text": "Harrison Ave\nNew Orleans, LA 70124\nPhone: (504) 488-0107\n128 Daniel P\nTo? 90/1 Chk 4650 Gst 1\nAug23'19 12:07PM\n*#k* Memo Check #*\n1 Fajita Vegetable LAS\n1 Taco Shrimp Fresh Catch 3 12.00\n*DON'T MAKE*\n1 Water 0.00\nFood 19.75\nTax 2.01\nTotal el ¢6",
  "checksum": "unchecked",
- "runtime_s": 0.7070405827835202,
+ "runtime_s": 0.67348374900007,
  "rectify_info": {
   "fallback": false,
   "quad": [

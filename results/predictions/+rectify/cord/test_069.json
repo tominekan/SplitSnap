@@ -15,9 +15,9 @@
  "tax": null,
  "tip": null,
  "total": null,
- "raw_text": "1 [MD] SOFT MORNING ROLL 18,000\n2 EAL HONEY PANCAKE BREAD 20,000\n4 ZUSTARD BRIOCHE 36, on\nTOTAL 74, 000\n“HANGE 26, 000\nNT ST AS\nThar <",
+ "raw_text": "1 [MD] SOFT MORNING ROLL 18,000\n2 EAL HONEY PANCAKE BREAD 20,000\n4 ZUSTARD BRIOCHE 36, on\nTOTAL 74, 000\n“HANGE 26, 000\nNE NE A\nThar <",
  "checksum": "unchecked",
- "runtime_s": 1.6939179999753833,
+ "runtime_s": 2.047096818,
  "rectify_info": {
   "fallback": false,
   "quad": [

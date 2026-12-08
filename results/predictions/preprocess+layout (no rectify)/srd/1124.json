@@ -11,7 +11,7 @@
    "price": 9.0
   },
   {
-   "name": "Cup-Italian Wedding Soup",
+   "name": "Cup\"Italian Wedding Soup",
    "qty": 1,
    "price": 2.95
   },
@@ -35,9 +35,9 @@
  "tax": 5.84,
  "tip": null,
  "total": 83.64,
- "raw_text": "° e a\nFirefly American Bistro re:\n5525 New Albany Road West ¥ >\nNew Albany, OH 43054 ,\nWt «\nServer: Harry M 12/28/18 7:54 PM es\nCheck #140 Table 24 By,\nMalbec Trivento $8.00 «#4:\nBicod Orange Marg . $9.00 3\nCup-Italian Wedding Soup $2.95 4\nSpaghetti Marinara : $17.95 f:,\nAdd One Meatball Ww\nAdd Two Meatbal] \\ 4.\nFettuccine Alfredo $23.95 \" 4\nAdd Steak Se\nSmal] Wedge Salad (Dinner) $4.95 a\"\nCreme Brulee $4.00 cag\nSubtotal $77.80 FP\nTax $5.84\nTotal $83.64 ‘e\nCome See Us Again! any\nwf\nPE raasd\n———a ‘\na \"4 — pee ee ee VET RL -.",
+ "raw_text": "° ti a\nFirefly American Bistro Pe:\n5525 New Albany Road West ¥ >\nNew Albany, OH 43054 ,\nWt «\nServer: Harry M 12/28/18 7:54 PM es\nCheck #140 Table 24 By\nMalbec Trivento $8.00 ne\nBicod Orange Marg . $9.00 3\nCup\"Italian Wedding Soup $2.95 od\nSpaghetti Marinara : $17.95 f.\nAdd One Meatball Wee\nAdd Two Meatbal] \\ 4.\nFettuccine Alfredo $23.95 \" 4\nAdd Steak Se\nSmal] Wedge Salad (Dinner) $4.95 a\"\nCreme Brulee $4.00 cag\nSubtotal $77.80 |F°\nTax $5.84 4\nTotal $83.64 ‘e\nCome See Us Again! ay\nwf\n=\na ‘\na \"4 — poe Geren ers > 5 ei “wrote -.",
  "checksum": "fail",
- "runtime_s": 4.642609374830499,
+ "runtime_s": 2.104067969000198,
  "rectify_info": {
   "fallback": null,
   "quad": null

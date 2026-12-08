@@ -1,7 +1,7 @@
 {
  "items": [
   {
-   "name": "toial",
+   "name": "toil",
    "qty": 1,
    "price": 123585.0
   }
@@ -10,9 +10,9 @@
  "tax": null,
  "tip": null,
  "total": null,
- "raw_text": "1 Pecel Komplit + Nasi\n1 soTO KUDUS\n2 Mineral Water\nSubtotal\nSerui Charge 5/7 5 350\n11 235\n‘toial 123.585",
+ "raw_text": "1 Pecel Komplit + Nasi\n1 sOTO KUDUS\n2 Mineral Water\nSubtotal\nSerui Charge 5/7 5 350\n11 235\n‘toil 123.585",
  "checksum": "unchecked",
- "runtime_s": 4.575280166231096,
+ "runtime_s": 2.4101403529998606,
  "rectify_info": {
   "fallback": null,
   "quad": null

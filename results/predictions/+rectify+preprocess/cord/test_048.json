@@ -1,7 +1,7 @@
 {
  "items": [
   {
-   "name": "A ey tazelnut KOI Cafe @25,000",
+   "name": "Mee tazelnut KOI Cafe @25,000",
    "qty": 1,
    "price": 25000.0
   },
@@ -11,13 +11,13 @@
    "price": 2212.0
   }
  ],
- "subtotal": 22128.0,
+ "subtotal": 22728.0,
  "tax": null,
  "tip": null,
- "total": 25000.0,
- "raw_text": "A ey tazelnut KOI Cafe @25,000 25,000\nCHANGE : 75,000\nLess Ice\nPBI: 2,212\nSubtotal: 22,128\nTotal: 25,000\nCash: 100 ,000",
- "checksum": "fail",
- "runtime_s": 1.8461226669605821,
+ "total": null,
+ "raw_text": "Mee tazelnut KOI Cafe @25,000 25,000\nCHANGE : 75,000\nwe Ne mw ae AOR O RSet BEEBE en ewww ee\nLess Ice\nPBI: 2,212\nSubtotal: 22,728\nTotal: 25 ,000\nCash: 100 ,000",
+ "checksum": "unchecked",
+ "runtime_s": 1.7617259799999374,
  "rectify_info": {
   "fallback": false,
   "quad": [

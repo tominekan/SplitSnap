@@ -4,9 +4,9 @@
  "tax": null,
  "tip": null,
  "total": null,
- "raw_text": "Don Wan Relea Restaurant\nEast Park Ave\nLona Beach, NY 11561\n(516) 442-4944\nServer: Regina\nStation: 4",
+ "raw_text": "Don Wan Reica Restaurant\nEast Park Ave\nLong Beach, NY 11561\n(516) 442-4944\nServer: Regina\nStation: 4",
  "checksum": "unchecked",
- "runtime_s": 0.9408096261322498,
+ "runtime_s": 0.5328702140000132,
  "rectify_info": {
   "fallback": false,
   "quad": [

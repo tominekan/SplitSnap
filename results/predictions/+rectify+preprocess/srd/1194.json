@@ -1,12 +1,18 @@
 {
- "items": [],
+ "items": [
+  {
+   "name": "LAGER",
+   "qty": 16,
+   "price": 8.6
+  }
+ ],
  "subtotal": null,
  "tax": null,
  "tip": null,
- "total": 65.1,
- "raw_text": "_ ™.,\n~ SS\nBar R Ss\nTrares: 21805. er = =\n12/08/2018 OP:e0:2'r tse S&S\nQan Oeser tpt ion S\nCost =\n2 BS CER =\n16 LAGER 8.0\n1 WINGS SHALL 8.00 —\n1 FRESH O00 i\n1 SHELLFISH POT 2H —\n1 FISH CAKES 7.80 >\n1 PORTION BREAD URGE 1.50 ‘>\na steesssersessssse2¢2--2-2-- —\nTOTAL: = 65.10\nevcersesces zasersczozsasesesssovertseatst -\nTwitter : @BARRUADUB\nREVIEW / TRIPADVISOR\n<~REPRINTED->\nFacebook : BAR RUA E",
+ "total": null,
+ "raw_text": "™\n~ SS\n~~ .\nBar Rua ~ >\nrenee By reet ~\nTrarss: 21S 520 = ~\nW7/0R/2018 Orseo:z¢'em Ss\nQ.en Description S\nCoat =\n2 GS CARR c= PS\n16 LAGER 8.60\nV MINGS SHALL 9.00 >\n1 FRESH O00 18.00 ~\n1 SHELLFISH POT 2H ——\n1 FISH CAKES 750 —~,\n1 PORTION BREAD LARGE 180 .~\nSyrerssersseesseassserssersscesssss2222- —\nTOTAL: 65.10 is.\nscoeseeseossezecssescessneeseerssserst -\nTwitter : @BARRUAODUB\nREVIEW / TRIPADVISOR\n<~REPRINTED->\nFacebook : BAR RUA E",
  "checksum": "unchecked",
- "runtime_s": 1.3390717080328614,
+ "runtime_s": 0.9664328829999249,
  "rectify_info": {
   "fallback": false,
   "quad": [

@@ -6,7 +6,7 @@
    "price": 194000.0
   },
   {
-   "name": "SULLUNG TANG",
+   "name": "SUL LUNG TANG",
    "qty": 1,
    "price": 75000.0
   },
@@ -20,9 +20,9 @@
  "tax": null,
  "tip": 18450.0,
  "total": null,
- "raw_text": "SAMGYOPSAL 194,000\nSULLUNG TANG 1 75,000\nMAKOLI 4 100,000\nSub Total - 369,000\nService 18,450\nVAT\nDiscount\nTOTAL",
+ "raw_text": "SAMGYOPSAL 194,000\nSUL LUNG TANG 1 75,000\nMAKOLI 4 100,000\nSub Total - 369,000\nService 18,450\nVAT\nDiscount\nTOTAL",
  "checksum": "unchecked",
- "runtime_s": 2.6494361250661314,
+ "runtime_s": 1.9094443600001796,
  "rectify_info": {
   "fallback": false,
   "quad": [

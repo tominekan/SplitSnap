@@ -11,7 +11,7 @@
    "price": 3.0
   },
   {
-   "name": "LUNCH SEAFOOD PASTA",
+   "name": "I LUNCH SEAFOOD PASTA",
    "qty": 1,
    "price": 14.0
   },
@@ -21,18 +21,18 @@
    "price": 7.0
   },
   {
-   "name": "qo ALFREDO",
+   "name": "Kip ALFREDO",
    "qty": 1,
    "price": 7.0
   }
  ],
  "subtotal": 31.01,
- "tax": 3.11,
+ "tax": 3.14,
  "tip": null,
  "total": 34.12,
- "raw_text": "ee ep here ee ee te a ek ee ee ree ee ee\nVillaggio Grille\n4780 Wharf Parkway\nOrange Beach, AL 36561\nPHONE: 251-224-6510\n“|\nfie 9862 06/08/19 11:45 AM\n¥ Cust 3 Server 156 JAMIE\n7) J\n- €£\n1 P-VILLAGIO BREEZE 0.01\n| ADD SALAD 3.00\n1 LUNCH SEAFOOD PASTA 14.00\n1! KID PEPERONI PIZZA 7.00\n] qo ALFREDO 7.00\nPo\n‘ Sub-total: 31.01\n' Tax: 3.11\nTotal Due: 34.12",
+ "raw_text": "Villaggio Grille\n4780 Wharf Parkway\nOrange Beach, AL 36561\nPHONE: 251-224-6510\nrz]\n@. Order 9862 06/08/19 11:45 AM\nfe i Cust 3 Server 156 JAMIE\n7; panne enn nen eee\na\n1 P-VILLAGIO BREEZE 0.01\n| ADD SALAD 3.00\nI LUNCH SEAFOOD PASTA 14.00\n1! KID PEPERONI PIZZA 7.00\n] Kip ALFREDO 7.00\n$e\n\\ Sub-total : 31.01\nb Tax: 3.14\n, Total Due: 34.12",
  "checksum": "pass",
- "runtime_s": 2.0943437919486314,
+ "runtime_s": 1.5598634109999239,
  "rectify_info": {
   "fallback": false,
   "quad": [

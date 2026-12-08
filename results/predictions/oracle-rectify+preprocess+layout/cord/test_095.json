@@ -1,23 +1,23 @@
 {
  "items": [
   {
-   "name": "BASO TAY L",
+   "name": "RASO TAY",
    "qty": 1,
    "price": 43181.0
   },
   {
-   "name": "CS mu",
+   "name": "CS IM",
    "qty": 1,
-   "price": 13000.0
+   "price": 3000.0
   }
  ],
  "subtotal": null,
- "tax": 5418.0,
+ "tax": 5419.0,
  "tip": null,
  "total": null,
- "raw_text": "BASO TAY L 43,181 ASB\nCS mu, 1 13,009 13,000 GY\nTOTAL WAL PS\n\"r4\nTAX 10.00\". 5.418 S\nLUNA CGR",
+ "raw_text": "RASO TAY 1 43,181 ASAB\\L\nCS IM, 1 15.009 3.000 GY\nTOTéL WAL YS\n\"4\nTAX 10.001. 5.419 G\nCAMO TOT. naa &\nTUNAI > Gf)\n~~ <1\n~ ; \\ j",
  "checksum": "unchecked",
- "runtime_s": 6.20842649997212,
+ "runtime_s": 2.68212447399992,
  "rectify_info": {
   "fallback": false,
   "quad": [

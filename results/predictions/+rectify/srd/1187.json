@@ -21,13 +21,13 @@
    "price": 10.99
   }
  ],
- "subtotal": null,
+ "subtotal": 46.54,
  "tax": 3.84,
  "tip": null,
  "total": 50.38,
- "raw_text": "Spiral Diner « Bakery\n608 E Hickory St\nDenton, TX 76205\nOrders 195736\nEat In Order\nServer; Sarah e\nReal Smooth\n$7.99\nShort Stack $8.59\nCoffee $2.99\nBreakfast Quesadi]la $13.99\nNO Sausage +$0 .00\nGrilled Spinach +$1 99\nSouthern Comfort $10.99\nSubtotal; te ae nee\nTotal Tax: $3.84\nTotal: $50.38\nOrder Balance due: $50.38\niraldiner .com",
+ "raw_text": "Spiral Diner & Bakery\n608 E Hickory St\nDenton, TX 76205\nOrder# 185736\nEat In Order\nServer; Sarah 3\nReal Smooth\n$7.99\nShort Stack $8.59\nCoffee $2.99\nBreakfast Quesadi]la $13.99\nNO Sausage +$0 00\nGrilled Spinach +$1 99\nSouthern Comfort $10.99\nsubtotal; see ae $46.54\nTotal Tax: $3.84\nTotal: $50.38\nOrder Balance due:",
  "checksum": "fail",
- "runtime_s": 0.9615598337259144,
+ "runtime_s": 1.0272638280000592,
  "rectify_info": {
   "fallback": false,
   "quad": [

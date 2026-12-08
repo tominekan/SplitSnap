@@ -4,9 +4,9 @@
  "tax": null,
  "tip": null,
  "total": null,
- "raw_text": "SHAKE SHAc«\n1450 S. Dixie Highwsy\nHost: Nelson\n12 =\nShackBurger\nSmoke Shack\ncheese fries\nREG Soda (2 62.75)\n(2)REG Rootbeer\nREG Iced Tea\nSubtotal\nTax\nVisa #XXXXXXXXXXXX9197\nAuth: 130960\nWe Tweet -\nYou Tweet.\nWe All Tweet.\n@ShakeShack",
+ "raw_text": "SHAKE SHACK\n1450 S. Dixie Highwsy\nHost: Nelson\n122\nShackBurger\nSmoke Shack\ncheese fries\nREG Soda (2 @2.75)\n(2)REG Rootbeer\nREG Iced Tea\nSubtotal\nTax\nVisa #XXXXXXXXXXXX9197\nAuth: 130960\nWe Tweet -\nYou Tweet.\nWe All Tweet.\n@ShakeShack",
  "checksum": "unchecked",
- "runtime_s": 0.8182575842365623,
+ "runtime_s": 1.141846618000045,
  "rectify_info": {
   "fallback": false,
   "quad": [

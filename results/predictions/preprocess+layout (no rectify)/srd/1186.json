@@ -1,18 +1,23 @@
 {
  "items": [
   {
-   "name": "Meo Vesote",
+   "name": "Prea Glass",
+   "qty": 3,
+   "price": 22.5
+  },
+  {
+   "name": "Me Vegote",
    "qty": 1,
    "price": 27.0
   }
  ],
- "subtotal": 49.5,
+ "subtotal": 43.5,
  "tax": 2.97,
  "tip": null,
  "total": null,
- "raw_text": "i A@ |\nFamily Res Restaurant\n8:14 PH\nOARWIN'D. Table: 10. Check: 137\n3 Prea Glass @7.50 $22.50\n' Meo Vesote 27. 00 $27.00\n“‘Sb- Total. $49.50\nSales Tax $2.97\nCo ws 2\nkort De 1.0\nones Charge Reve\nTahle No: 10\nHi i\nie\nLuh,\nii\noe\nDM |\nts A)\nYW, iA fH\nyee",
+ "raw_text": "LTP R@\nFamily Restaurant\nCARWIN DL rable eens 2137\n214 PH\n3 Prea Glass @7.50 $22.50\n' Me Vegote 27. 00 $27.00\n“‘Sb- Total. $43.50\nSales Tax $2.97\nfeta wan al\nkant De 1.0\nones Charge Reve\nTable No: 10\nGf\nip i\nsubi\nce\nof my\nyn",
  "checksum": "unchecked",
- "runtime_s": 2.0418232907541096,
+ "runtime_s": 0.9636385680000785,
  "rectify_info": {
   "fallback": null,
   "quad": null

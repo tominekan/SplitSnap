@@ -1,12 +1,7 @@
 {
  "items": [
   {
-   "name": "FRD ONION",
-   "qty": 1,
-   "price": 16.49
-  },
-  {
-   "name": "Chix Cheesesteak anes",
+   "name": "Chix Cheesesteak ee",
    "qty": 1,
    "price": 25.22
   }
@@ -15,9 +10,9 @@
  "tax": 0.0,
  "tip": null,
  "total": null,
- "raw_text": "ar\nont > °\nHOLLYWOOD CAFE & sP\nAM Dining Re\n5:41 PM\nate: 09/08/2017 Time: 12:4\nheck: 332114 Table: 42 !\novers: 2 Person#: 1 pM\nerver #: 346 Opened: 13: . 43:00\n-or”\n——-\nSODA\nCHEESE STEAK\n+AMERICAN CHS 0/75\n+FRD ONION! 16.49\nChix Cheesesteak anes\nSUB-TOTAL ‘ 25.22\nFood Tax 1.74\nLiquor Tax | 0.00\nOther Taxes 0.00\nTotal Tax 1.74\nTHANK YOU!",
+ "raw_text": "Ar\n: . ort > 6\nHOLLYwoop care & SF\nAM Dining Re\n5:41 pM\nate: 09/08/2017 Time: 12:4\nheck: 332114 Table: 42 !\novers: 2 Person#: 1 pM\nerver #: 346 Opened: 13: . 13:00\n“or”\n——\nSODA\nCHEESE STEAK\n+AMERICAN CHS 0/75\nChix Cheesesteak ee\nSUB-TOTAL ‘ 25.22\nFood Tax 1.74\nLiquor Tax | 0.00\nOther Taxes 0.00\nTotal Tax 1.74\nTHANK YoU!",
  "checksum": "unchecked",
- "runtime_s": 2.281632666941732,
+ "runtime_s": 1.3913583769999605,
  "rectify_info": {
   "fallback": null,
   "quad": null

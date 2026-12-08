@@ -1,7 +1,7 @@
 {
  "items": [
   {
-   "name": "eee Mate",
+   "name": "een Mil",
    "qty": 1,
    "price": 2.49
   },
@@ -16,7 +16,7 @@
    "price": 0.75
   },
   {
-   "name": "Chix Cheesesteak ae",
+   "name": "Chix Cheesesteak ee",
    "qty": 1,
    "price": 25.22
   }
@@ -24,10 +24,10 @@
  "subtotal": 1.74,
  "tax": 0.0,
  "tip": null,
- "total": null,
- "raw_text": ": \\\nHOLLYWOOD CAFE\nAM Dining Rf\"\novers: 2 Person#: 1\nerver #: 346 Opened: 12: 13: oo PH _oeeer\neee Mate 2.49\nSODA 10.49\nCHEESE STEAK 100\n+AMERICAN CHS 0,75\n+FRD ONION 1 & 19\nChix Cheesesteak ae\nSUB-TOTAL 25.22\nFood Tax 1.74\nLiquor Tax 0.00\nOther Taxes 0.00\nTotal Tax a 1.74\nTHANK you!",
- "checksum": "unchecked",
- "runtime_s": 1.5659271262120456,
+ "total": 1.74,
+ "raw_text": ": \\\nHOLLYWOOD CAFE\nAM Dining RA\novers: 2 Person#: 1\nerver #: 346 Opened: 12: 43! oo PH ee\neen Mil 2.49\nSODA 10.49\nCHEESE STEAK 100\n+AMERICAN CHS 0,75\n+FRD ONION 1 & 19\nChix Cheesesteak ee\nSUB-TOTAL 25.22\nFood Tax 1.74\nLiquor Tax | 0.00\nOther Taxes 0.00\nTotal TX 1.74\nTHANK you!",
+ "checksum": "fail",
+ "runtime_s": 1.2604833959999269,
  "rectify_info": {
   "fallback": false,
   "quad": [

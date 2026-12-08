@@ -1,0 +1,104 @@
+{
+ "items": [
+  {
+   "name": "Little Hasburger",
+   "qty": 1,
+   "price": 5.19
+  },
+  {
+   "name": "Pickles",
+   "qty": 1,
+   "price": 0.0
+  },
+  {
+   "name": "Tomatoes",
+   "qty": 1,
+   "price": 0.0
+  },
+  {
+   "name": "Grilled Onions",
+   "qty": 1,
+   "price": 0.0
+  },
+  {
+   "name": "Grilled Mushroors",
+   "qty": 1,
+   "price": 0.0
+  },
+  {
+   "name": "Mustard",
+   "qty": 1,
+   "price": 0.0
+  },
+  {
+   "name": "Ketchup",
+   "qty": 1,
+   "price": 0.0
+  },
+  {
+   "name": "Jalapeno Peppers",
+   "qty": 1,
+   "price": 0.0
+  },
+  {
+   "name": "Large Fry",
+   "qty": 2,
+   "price": 85.79
+  },
+  {
+   "name": "Kayo",
+   "qty": 1,
+   "price": 0.0
+  },
+  {
+   "name": "Lettuce",
+   "qty": 1,
+   "price": 0.0
+  },
+  {
+   "name": "Pickles",
+   "qty": 1,
+   "price": 0.0
+  },
+  {
+   "name": "BBQ Sauce",
+   "qty": 1,
+   "price": 0.0
+  },
+  {
+   "name": "Regular Soda",
+   "qty": 1,
+   "price": 2.7
+  }
+ ],
+ "subtotal": 30.31,
+ "tax": 2.35,
+ "tip": null,
+ "total": 32.66,
+ "raw_text": "FIVE GUYS\nSTORE # CA-166)\n2640 Reynolds Ranch Pkuy - Ste 140\nLodi, CA 95240\nPhone (203) 333-9750\n1:00:17 Ps\n17\nae oe AAAP2FOWAEBP\n47 ~ FIVE GUYS\nEmployee: Robert C\nee\n4]\nCee eee ene nen an\nCE A\n1 Little Hasburger $5.19\nLettuce $0.00\nPickles $0.00\nTomatoes $0.00\nGrilled Onions $0.00\nGrilled Mushroors $0.00\nMustard $0.00\nKetchup $0.00\nJalapeno Peppers $0.00\n2 Large Fry (85.79) $11.5€\n1 Large Soda $2.¢\n1 Cheeseburger $7.8.\nKayo $0.00\nLettuce $0.00\nPickles $0.00\nBBQ Sauce $0.00\n1 Regular Soda $2.70\nSub Total $30.31\nSales Tax $2.35\nOrder Total $32.66\nHasterCard $32.66\nCard#: seeessenssss293}\nAuthorization: 728762\na oo --> Order Closed <--\nSEKESESSEEEDCESOEEEEEDDEEESE8SSOO89SESESS\npi, Don't throw away your receipt!!!\n/: Help Five Guys and you could win!\nLog online to ww. fiveguys.com/survey\n/ and fill out a brief survey!\n10 lucky people will win a\nfoo. Five Guys Gift Card each month\nJ worth $25 each!\nNo purchase necessary\nSweepstakes ends 12/31/2017.\nMust be at least 18 years old and\nsubmit survey within 30 days\nof the receipt date to enter.\nPlease visit waw. fiveguys.cos/survey\nfor Official Rules and how to enter\nwithout making a purchase or\nconpleting a survey.\nVoid where prohibited.\nepee AE LILI iirii ttt tit iititity yy",
+ "discount": null,
+ "checksum": "fail",
+ "runtime_s": 8.48249469600023,
+ "rectify_info": {
+  "fallback": false,
+  "quad": [
+   [
+    126.66876220703125,
+    0.0
+   ],
+   [
+    546.6937255859375,
+    0.0
+   ],
+   [
+    546.6937255859375,
+    999.0
+   ],
+   [
+    126.66876220703125,
+    999.0
+   ]
+  ],
+  "method": "paper+crop"
+ }
+}

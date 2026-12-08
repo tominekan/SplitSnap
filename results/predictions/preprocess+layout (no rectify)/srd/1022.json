@@ -6,18 +6,18 @@
    "price": 29.88
   },
   {
-   "name": "anne eee ern eee",
+   "name": "eae eee ern eee",
    "qty": 1,
-   "price": 29.88
+   "price": 29.68
   }
  ],
  "subtotal": null,
  "tax": null,
  "tip": null,
  "total": 87.37,
- "raw_text": "Moonstar Restaurant\n383 Gellert Blvd,, Daly City, CA 94915\n(650) 992-2888\nPAID REPRINT 1\nlabig32 PTs #2406\naves NAME /P PRICE\nWEEKDAY DINNER $29.88 29, 88\n~ anne - eee ern + eee -\nSALES TOTAL iL\n\\ 87, 37\nsuntv 4 29.88\n15% sen CHARGE ry wT\nx(B, 75%)! { 3.01\n(\n100, 00\n62.63\n| inn\n10/29/2018 19:51\n|\nTHANK YOU",
+ "raw_text": "Moonstar Restaurant\n383 Gellert Blvd,, Daly City, CA 94915\n(650) 992-2888\nPAID REPRINT 1\nfabig32 PTs #2406\navis NAME /P PRICE\nWEEKDAY DINNER $29.88 29, 88\n~ eae - eee ern + eee -\nSALES TOTAL a\n\\ 87. 37\nits 4 29.68\n15% sen CHARGE rn wT\nx(B, 75%): ( 3.01\né\n100, 00\n62.63\n| inn\n10/29/2018 19:51\n|\nTHANK YOU",
  "checksum": "fail",
- "runtime_s": 4.9937565410509706,
+ "runtime_s": 1.6875991959998373,
  "rectify_info": {
   "fallback": null,
   "quad": null

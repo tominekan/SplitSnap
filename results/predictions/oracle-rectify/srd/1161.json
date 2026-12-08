@@ -1,7 +1,7 @@
 {
  "items": [
   {
-   "name": "Dine j",
+   "name": "Dine i",
    "qty": 1,
    "price": 15.95
   },
@@ -30,9 +30,9 @@
  "tax": null,
  "tip": null,
  "total": null,
- "raw_text": "Dominican Restaurant\n1019 Front St.\n516-292-5700\n| Guest Party of 2\nFable Ticket 12005\nSERVERS\nDate 11/10/18\nre\na\" te go Enc\nHab Ro. Red Bean\nDine j 15,95\nSpaghetti Con Pollo\nse Gandules A\nlab Rojas . Red Bean\nDine in 14.95\nCopa Vino\nWhite Glass Pinot Gr 5.50\nLemonada\nDine in 3.50\nJugo de Chinola\nDine in 160z 4.00\nGratuity.\nSub Total\nSales Tax",
+ "raw_text": "urant\nal ais\n516-292-5700\nParty of 2\nTicket 12005\nSERVERS\nDate 11/10/18\nJomilla Enc\nlules\nHab Ro. * Red Bean\nDine i 15,95\nSpaghetti Con Pollo\nse Gandules A\nlab Rojas . Red Bean\nDine in 14.95\nCopa Vino\nWhite Glass Pinot Gr 5.50\nLemonada\nDine in 3.50\nJugo de Chinola\nDine in 160z 4.00\nGratuity.\nSub Total\nSales Tax",
  "checksum": "unchecked",
- "runtime_s": 0.8377148760482669,
+ "runtime_s": 0.6614027780001379,
  "rectify_info": {
   "fallback": false,
   "quad": [

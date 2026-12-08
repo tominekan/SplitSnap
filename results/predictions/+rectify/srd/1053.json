@@ -4,9 +4,9 @@
  "tax": null,
  "tip": null,
  "total": null,
- "raw_text": "A\nPrimo}\nFamily Restaurant\n: bil",
+ "raw_text": "Primo?\nFamily Restaurant 7\nsener:\nTeble to\nDeck to: 137",
  "checksum": "unchecked",
- "runtime_s": 0.2028486249037087,
+ "runtime_s": 0.23437855799988938,
  "rectify_info": {
   "fallback": false,
   "quad": [

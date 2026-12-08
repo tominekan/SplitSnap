@@ -1,0 +1,39 @@
+{
+ "items": [
+  {
+   "name": "ne",
+   "qty": 1,
+   "price": 93.06
+  }
+ ],
+ "subtotal": null,
+ "tax": null,
+ "tip": null,
+ "total": null,
+ "raw_text": "—_ —— 10.08\natoee and Oven % —_ae —_ ne = 93,06\nae - 1096\nB80 Sauce\nie end priied ue & VEE\n4 EA Tas tp pas\nca Y 4 Q. u gant _\nand tart ad aux\new\nveowene. ceseees + aed af b) ¥\nnin etuffed in out yo oe\nsemnener sees <p, aS\nme wanteg ne Fase saihe oy)\n4 1\nee | ‘ Soft AY} ime f 4\n@ cajun seeson' e .\nmh fries or rice & fan a\ncncvecacensannsensees stutar rH 13\nax 7 08\n_. . Tota Paro\nime Pie, Ca 9 oy\n‘\nlax\nstate ck CICSEO\n-_o wan amen",
+ "discount": null,
+ "checksum": "unchecked",
+ "runtime_s": 2.5496172969999407,
+ "rectify_info": {
+  "fallback": false,
+  "quad": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    326.1824951171875,
+    0.0
+   ],
+   [
+    326.1824951171875,
+    449.0
+   ],
+   [
+    0.0,
+    449.0
+   ]
+  ],
+  "method": "otsu+crop"
+ }
+}

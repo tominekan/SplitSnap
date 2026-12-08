@@ -15,9 +15,9 @@
  "tax": null,
  "tip": null,
  "total": 11000.0,
- "raw_text": "@11000\nCC we Ste el\n——— wavrurat\n1\nDONAT GULA 11,000\n1. 00xITEHs\nSUBTOTAL 11,000\nTOTAL 11,000\n11,000",
+ "raw_text": "@11000\nCC wee el\n——— wavrurat\n1\nDONAT GULA 11,000\n1.00xITEHs\nSUBTOTAL 11,000\nTOTAL 11,000\n11,000",
  "checksum": "fail",
- "runtime_s": 3.8558491659350693,
+ "runtime_s": 2.667022609000014,
  "rectify_info": {
   "fallback": true,
   "quad": null,

@@ -1,0 +1,49 @@
+{
+ "items": [
+  {
+   "name": "Pres Glass So",
+   "qty": 3,
+   "price": 72.5
+  },
+  {
+   "name": "we Neggie",
+   "qty": 1,
+   "price": 27.0
+  },
+  {
+   "name": "reels",
+   "qty": 1,
+   "price": 52.47
+  }
+ ],
+ "subtotal": null,
+ "tax": null,
+ "tip": null,
+ "total": null,
+ "raw_text": "Ain\nFamil y J Restaurant\n9 8:14 PH\nDARWIN D. Table: 0 Checks 137\n3 Pres Glass 7.50 So $ 72.50\n1 we Neggie. 627. 00 $27.00\n“Sb-Total ~ g9.50\nSales Tex ek 29\ntotal en\nreels #296170 $52.47\nArount Due $0.0\nCharge Receipt\nrver OARAIN 0.",
+ "discount": null,
+ "checksum": "unchecked",
+ "runtime_s": 2.338473281000006,
+ "rectify_info": {
+  "fallback": false,
+  "quad": [
+   [
+    31.42223358154297,
+    -10.42694091796875
+   ],
+   [
+    271.1942138671875,
+    -10.42694091796875
+   ],
+   [
+    289.1771240234375,
+    357.991943359375
+   ],
+   [
+    18.511428833007812,
+    357.991943359375
+   ]
+  ],
+  "method": "paper"
+ }
+}

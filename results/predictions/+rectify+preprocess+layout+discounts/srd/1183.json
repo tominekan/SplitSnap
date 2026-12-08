@@ -1,0 +1,27 @@
+{
+ "items": [
+  {
+   "name": "Water",
+   "qty": 1,
+   "price": 0.0
+  },
+  {
+   "name": "Processing Fee",
+   "qty": 1,
+   "price": 0.27
+  }
+ ],
+ "subtotal": null,
+ "tax": 0.74,
+ "tip": null,
+ "total": 10.0,
+ "raw_text": "24 Hashes\n512-285-4048\nnik\nBs\nor\nCheck 94S Table.6\n} NOENT HEE\nGuests 1\nWater 0.00\nCaldo de Camaron, “nr BBS\nSubtotal =SSSStS*S~S~S~D\nSales Tax 0.74\nProcessing Fee 0.27\nTOTAL 10.00\nBALANCE DUE 10.00\nProcessing fee will be removed\nif the check is paid in cash.\nS+tTUANl VAIL COD CHANCTEDS LlOse",
+ "discount": null,
+ "checksum": "fail",
+ "runtime_s": 0.8398078339998847,
+ "rectify_info": {
+  "fallback": true,
+  "quad": null,
+  "method": "fallback"
+ }
+}

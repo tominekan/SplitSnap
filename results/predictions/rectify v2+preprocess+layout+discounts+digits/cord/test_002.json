@@ -1,0 +1,49 @@
+{
+ "items": [
+  {
+   "name": "olSHINE MT CL",
+   "qty": 1,
+   "price": 24006.0
+  },
+  {
+   "name": "WCONUT JELLY CL",
+   "qty": 1,
+   "price": 4000.0
+  },
+  {
+   "name": "SUB ThA",
+   "qty": 1,
+   "price": 28000.0
+  }
+ ],
+ "subtotal": null,
+ "tax": null,
+ "tip": null,
+ "total": 28000.0,
+ "raw_text": "olSHINE MT CL) 24,006\n|\nWCONUT JELLY CL 4,000\n: oe s+ . -- -{\nSUB ThA 28,000\n- y - : rete - -t\nTOTAL 5A+3 | 28,000\nTOTAL Weds\nCASH 100,000\ni\nCHANGE | 72,000",
+ "discount": null,
+ "checksum": "fail",
+ "runtime_s": 3.205553208000083,
+ "rectify_info": {
+  "fallback": false,
+  "quad": [
+   [
+    0.0,
+    241.08038330078125
+   ],
+   [
+    863.0,
+    241.08038330078125
+   ],
+   [
+    863.0,
+    1295.0
+   ],
+   [
+    0.0,
+    1295.0
+   ]
+  ],
+  "method": "paper+crop"
+ }
+}

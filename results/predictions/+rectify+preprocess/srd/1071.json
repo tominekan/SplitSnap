@@ -6,11 +6,6 @@
    "price": 11.0
   },
   {
-   "name": "Pot Roast",
-   "qty": 1,
-   "price": 18.0
-  },
-  {
    "name": "Fish An Chips",
    "qty": 1,
    "price": 16.0
@@ -25,9 +20,9 @@
  "tax": null,
  "tip": null,
  "total": null,
- "raw_text": "Order 217510\n02/18/17 10:20 PM Check 101244\nTable 15 Cust. 2 Server 21 Kelly Bowe\nBAKO ISCO CO OOOO OO OOOO OOOO IORI IIR\n1 Quesadilla 11.00\n1 Pot Roast 18.00\n1 Fish An Chips 16.00\n1 Side Salad 4.00\n1 Dft Shock top 5. 50\n2 Dft Guiness 15, 00\ntaxable:\nSub-total:\nTax:\nTotal Due:",
+ "raw_text": "Order 217510\n02/18/17 10:20 PM Check 101244\nTable 15 Cust. 2 Server 21 Kelly Bowe\nZOHO OOOO OOO OOOO OOOO OC OOO IIR\n1 Quesadilla 11.00\n1 Pot Roast 18. 00\n1 Fish An Chips 16.00\n1 Side Salad 4.00\n1 Dft Shock top 5. 50\n2 Dft Guiness 15. 00\nlaxable:\nSub-total:\nTax:\nTotal Due:",
  "checksum": "unchecked",
- "runtime_s": 2.3696069580037147,
+ "runtime_s": 1.0598624189999555,
  "rectify_info": {
   "fallback": false,
   "quad": [

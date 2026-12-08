@@ -1,0 +1,64 @@
+{
+ "items": [
+  {
+   "name": "2PC R&B MEAL",
+   "qty": 4,
+   "price": 5.99
+  },
+  {
+   "name": "SWING MEAL",
+   "qty": 1,
+   "price": 6.99
+  },
+  {
+   "name": "SWING MEAL",
+   "qty": 1,
+   "price": 6.99
+  },
+  {
+   "name": "SWING MEAL",
+   "qty": 1,
+   "price": 6.99
+  },
+  {
+   "name": "COLL GRN SMALL",
+   "qty": 1,
+   "price": 1.19
+  },
+  {
+   "name": "TXTL",
+   "qty": 1,
+   "price": 2.43
+  }
+ ],
+ "subtotal": null,
+ "tax": null,
+ "tip": null,
+ "total": 30.58,
+ "raw_text": "wenn mem be B- Bd O\nSs\nWINGS & THING\n519 FULTON AVE. HEMPSTEAD NY\nTHANKS CALL AGAIN 516-483-09\n#195 IN\n4 187 2PC R&B MEAL 5.99\nICED TEA\nSUB CORNBREAD\n1 #3 SWING MEAL 6.99\nSIERRA\n1 SUB FIXN\nMAC&CHZ\n1 #3 SWING MEAL 6.99\nICED TEA\n1 SUB FIXN\nSP RICE\n1 #3 SWING MEAL 6.99\nICED TEA\n1 SUB FIXN\nMAC&CHZ\n1 COLL GRN - SMALL 1.19\nTXTL 2.43\nTOTL\nCASH 30.58",
+ "discount": null,
+ "checksum": "pass",
+ "runtime_s": 2.9935661859999527,
+ "rectify_info": {
+  "fallback": false,
+  "quad": [
+   [
+    147.91250610351562,
+    145.0250244140625
+   ],
+   [
+    681.887451171875,
+    152.97503662109375
+   ],
+   [
+    703.0875244140625,
+    1023.5
+   ],
+   [
+    89.61251831054688,
+    1023.5
+   ]
+  ],
+  "method": "paper"
+ }
+}

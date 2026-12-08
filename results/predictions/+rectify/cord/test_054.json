@@ -1,18 +1,12 @@
 {
- "items": [
-  {
-   "name": "KACANG HERAH",
-   "qty": 1,
-   "price": 10000.0
-  }
- ],
- "subtotal": 10000.0,
+ "items": [],
+ "subtotal": null,
  "tax": null,
  "tip": null,
- "total": 10000.0,
- "raw_text": "KACANG HERAH 10,000\nSUBTOTAL 10,000\nTOTAL 10,000",
- "checksum": "pass",
- "runtime_s": 0.433957208879292,
+ "total": null,
+ "raw_text": "",
+ "checksum": "unchecked",
+ "runtime_s": 0.7868408659999204,
  "rectify_info": {
   "fallback": false,
   "quad": [

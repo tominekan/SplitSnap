@@ -6,7 +6,7 @@
  "total": null,
  "raw_text": "I, Yeson Mexican Restaurant\nServer: IGOR Station: 33\nOrder #: 18533, Dine\nTable: Al Giests: 2\n1 SOPA DE TORTILA BOML 5.5\n1 TACO SALAD\nCHK\n1 HOUSE MARGARITA JUMBO 1\n1 Dr Pepper 6\n1 SIDE CHEESE 1.5\n1 HOUSE MARGARITA JUMBO\nSUB TOTAL: 4\nTax 1:\nTO",
  "checksum": "unchecked",
- "runtime_s": 0.313219373812899,
+ "runtime_s": 0.29601156100011394,
  "rectify_info": {
   "fallback": null,
   "quad": null

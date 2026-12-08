@@ -1,0 +1,44 @@
+{
+ "items": [
+  {
+   "name": "ASO TAU L",
+   "qty": 1,
+   "price": 93181.0
+  },
+  {
+   "name": "CS IM",
+   "qty": 1,
+   "price": 13000.0
+  }
+ ],
+ "subtotal": null,
+ "tax": null,
+ "tip": null,
+ "total": null,
+ "raw_text": "ASO TAU L 93,181 V3.1B\\\nCS IM, 1 14.009 13.000 CQ\nTOTAL W AGL\n|\nTAX 10.001. 5.18 5\nBev TOTrs. uN / n 4\nHLUNAL ‘on EP\n—_._— > y ™",
+ "discount": null,
+ "checksum": "unchecked",
+ "runtime_s": 2.585761505999926,
+ "rectify_info": {
+  "fallback": false,
+  "quad": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    830.1365966796875,
+    0.0
+   ],
+   [
+    863.0,
+    1175.6339111328125
+   ],
+   [
+    0.0,
+    1227.1500244140625
+   ]
+  ],
+  "method": "paper"
+ }
+}

@@ -10,9 +10,9 @@
  "tax": null,
  "tip": null,
  "total": 22128.0,
- "raw_text": "1X S-Hazelnut KOI Cafe @25,000 25,000\n25%\nLess Ice\nPBI; DC\nbtotal: 22,128\nTotal: 25,000\nCash: 100 ,000\nr2e)\n=\nCHANGE: 75,000",
+ "raw_text": "1X S-Hazelnut KOI Cafe @25,000 25,000\n25%\nLess Ice\nPBI; DUC\nbtotal: 22,128\nTotal: 25,000\nCash: 100 ,000\nr2e)\n=\nCHANGE: 75,000",
  "checksum": "fail",
- "runtime_s": 0.5740207920316607,
+ "runtime_s": 0.852634321000096,
  "rectify_info": {
   "fallback": false,
   "quad": [

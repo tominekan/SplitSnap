@@ -1,7 +1,7 @@
 {
  "items": [
   {
-   "name": "TAL OUE",
+   "name": "TAL OU",
    "qty": 1,
    "price": 154.78
   }
@@ -10,9 +10,9 @@
  "tax": null,
  "tip": 25.56,
  "total": null,
- "raw_text": "stk Wise) Beech\nCollins Ave\nwiast, FL 93140\n100 SERVER\n7103/1 1959\n8:03PM\n25AUG'17\nDining\nTAvion Stiver RX 18.1\nrgarita rx\n4] Staub 0\nVAvion Silver @X 16.\nmargerita ry\nFDA Deleonico 14 52.\n} Truffle Fries 13\n1 Mac/Cheese 12\n1 Asparagus 3\n1 BAKED COOKIE 10.\nSUBTOTAL 1421\nAdd-On Tax Food = T\nad-On Tax Bev 2\nResort Tax\nFor your convenience\nsuggested gratuities\n‘are shown below\n18x gratuity $25.56\n20% gratuity $28.40\n22k gratuity $31.24\n2\nTAL OUE $154.78\n00\n00\n08\noo\n00\n00\n00\n00\n00\n70\n28",
+ "raw_text": "stk Wise) Be2ch\nCollins Ave\nwiant, FL 33140\n100 SERVER\n7103/1 1959\n8:03PM\n25AUG'17\nDining\nVAvion Stiver RX 18.\nroarita rx\n41 Staub 0\n{Avion Silver @X 16.\nmargerite ry\nFDA Deleonico 14 52.\n} Truffle Fries 13\n1 Mac/Cheese 12\n1 Asparagus 3\n1 BAKED COOKIE 10.\nSUBTOTAL 1421\nAdd-On Tax Food = T\nad-On Tax Bev 2\nResort Tax\nFor your convenience\nsuggested gratuities\n‘are shown below\n18x gratuity $25.56\n20% gratuity $28.40\n22k gratuity $31.24\n2\nTAL OU $154.78\n00\n00,\n98\noo\n00\noo\n00\n00\n00\n70\n28",
  "checksum": "unchecked",
- "runtime_s": 0.47954558301717043,
+ "runtime_s": 0.4969611330002408,
  "rectify_info": {
   "fallback": false,
   "quad": [

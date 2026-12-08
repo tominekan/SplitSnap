@@ -1,7 +1,7 @@
 {
  "items": [
   {
-   "name": "TMAC8CHZ - SMALL",
+   "name": "TMAC&CHZ - SMALL",
    "qty": 1,
    "price": 1.19
   },
@@ -25,9 +25,9 @@
  "tax": null,
  "tip": null,
  "total": null,
- "raw_text": "WINGS & THINGS\n1717 DUTCH BRDY ELMONT, NY 11003\nTHANKS CALL AGAIN 516-341-7075\n#168 , OUT\nTMAC8CHZ - SMALL 1.19\n1 COLL GRN - SMALL 1.19\n“1 CORN BREAD 62\n“TS WINGS 5.75\nSPCY FRY\nTXTL 75\nTOTL 9.50\nCASH 3.50\nCHNG\nTHANK YOU COME AGATN\n#1\n0168 20:14 #04 MAR.19'17 REGOOO!\nPH",
+ "raw_text": "WINGS & THINGS\n1717 DUTCH BRDY ELMONT, NY 11003\nTHANKS CALL AGAIN 516-341-7075\n#168 , OUT\nTMAC&CHZ - SMALL 1.19\n1 COLL GRN - SMALL 1.19\n“1 CORN BREAD 62\n“TS WINGS 5.75\nSPCY FRY\nTXTL 75\nTOTL 9.50\nCASH 3.50\nCHNG\nTHANK YOU COME AGATN\nPM #1\n0168 20:14 #04 MAR.19'17 REGOOOT",
  "checksum": "unchecked",
- "runtime_s": 0.7706044160295278,
+ "runtime_s": 0.7870095900002525,
  "rectify_info": {
   "fallback": false,
   "quad": [

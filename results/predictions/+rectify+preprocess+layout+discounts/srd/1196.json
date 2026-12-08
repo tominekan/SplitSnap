@@ -1,0 +1,44 @@
+{
+ "items": [
+  {
+   "name": "TIKKA MASALA",
+   "qty": 1,
+   "price": 20.0
+  },
+  {
+   "name": "VEGAN BENGAN BHARTA",
+   "qty": 1,
+   "price": 17.0
+  }
+ ],
+ "subtotal": null,
+ "tax": null,
+ "tip": null,
+ "total": null,
+ "raw_text": "4\ni\nya a\ni.\nUd\nWE\n“gs\nof,\nSESE SS:\nNAME: CHARES\nCHECKS 71128.1\nClosed to Credit Card\nDATE : “Of:\nDATE/TIME: jey3i/2018 6:06:02 PH\nSTATION: 01\nSo happy about your visit!\nIteaCont: 8\n1 TIKKA MASALA “$20.00\nreat)\nAREER GCHEESE) ;\n1 VEGAN BENGAN BHARTA® $17.00\nSubtotal = 8=8=»=©»)—=CS«& SO\nTotal before tip: 130\nTip anount:",
+ "discount": null,
+ "checksum": "unchecked",
+ "runtime_s": 0.7650296029999026,
+ "rectify_info": {
+  "fallback": false,
+  "quad": [
+   [
+    0.0,
+    3.664886474609375
+   ],
+   [
+    298.37518310546875,
+    0.0
+   ],
+   [
+    300.2196044921875,
+    347.0
+   ],
+   [
+    0.0,
+    347.0
+   ]
+  ],
+  "method": "paper"
+ }
+}

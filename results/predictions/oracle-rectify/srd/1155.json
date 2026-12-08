@@ -1,18 +1,12 @@
 {
- "items": [
-  {
-   "name": "J Haricots Vert",
-   "qty": 1,
-   "price": 4.95
-  }
- ],
+ "items": [],
  "subtotal": null,
  "tax": null,
  "tip": null,
  "total": null,
- "raw_text": "Narco Pierre mite\nSteakhouse Gel)\n20) 6771155\nmarcopterravhtte; te/Danson\n40006 Char}\nTb) 15/1\nStation 1\n1802 FHL Ae Po\nAu Po\n1 Onion Ring ies\nJ Haricots Vert 4.95\n8.95\n33,00\n1501 Gst 2\n1 Ghoc Truf Cake\n1 Lunta\n‘87 Balance Due",
+ "raw_text": "Narco Pierre mite\nSteakhouse 4 Gel\n20) 6779155\nmarcopterrevhtte; te/Danson\n40006 Char}\nTb) 15/1\nStation 1\n1802 FAI Ae Po\nfu Po\n1 Gnion Ring 3 2\n1 Hartoots vert is\n8:95,\n39.00\n1501 Gst 2\n1 Ghoc Truf Cake\n1 Lunta\n‘87 Balance Due",
  "checksum": "unchecked",
- "runtime_s": 0.31537195784039795,
+ "runtime_s": 0.3417769339998813,
  "rectify_info": {
   "fallback": false,
   "quad": [

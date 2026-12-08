@@ -1,0 +1,33 @@
+{
+ "items": [],
+ "subtotal": null,
+ "tax": null,
+ "tip": null,
+ "total": 1.02,
+ "raw_text": "Deccan Spice\n771 Newark Avenue\nJersey City Local, NJ 07308\n(201) 604-1772\nDine In\n1 Paneer Butter Masala\n2 rice\n1 Deccan Special Biryani\n1 ric\nSUB TOTAL:\nTax 1:\n18% TIPS:\nTOTAL:\n$1.02\n7/26/2019 10:56:49 PH\npeetatrtrst strstr rttsreter teste erst ttt\nNo returns or cancellations accepted once order\nis placed. Exchange only for faulty items ONLY.\nHERE EEF ERHESESE EEEEEEEREEREEEEEREEREER ES\nAc",
+ "discount": null,
+ "checksum": "unchecked",
+ "runtime_s": 1.7409266270001353,
+ "rectify_info": {
+  "fallback": false,
+  "quad": [
+   [
+    73.06251525878906,
+    0.0
+   ],
+   [
+    576.5625,
+    0.0
+   ],
+   [
+    577.887451171875,
+    999.0
+   ],
+   [
+    84.98751831054688,
+    999.0
+   ]
+  ],
+  "method": "paper"
+ }
+}

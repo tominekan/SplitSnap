@@ -1,12 +1,18 @@
 {
- "items": [],
+ "items": [
+  {
+   "name": "BBQ Chicken",
+   "qty": 1,
+   "price": 44000.0
+  }
+ ],
  "subtotal": null,
  "tax": null,
  "tip": null,
  "total": null,
- "raw_text": "| 4 i”\n|| ' - Tidak Pedas 0 | won\n| 7 AROOD\n‘| BS ae\nPay Cash 50,000 Change 9.000 | | i |\n' | | Surseccectesuerecuqcecesrcueaneseeascnenseeanceacces es : | | | | | |\ni |\n| | nn MW\n‘\n\\ |",
+ "raw_text": "CCUM AN eee |\nBBQ Chicken 44000 | |!\n|\nint a\n| | i “Tidak Pedas = | ey\n| | Bees 7 en\n|| | Pay Cash 50,000 Change :9,000 | | | |\nyoy, |\n| ] ” aye ian i 7 \\s | | :\ni ;",
  "checksum": "unchecked",
- "runtime_s": 7.05427141697146,
+ "runtime_s": 3.6557147630001054,
  "rectify_info": {
   "fallback": null,
   "quad": null

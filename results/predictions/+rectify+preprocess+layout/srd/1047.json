@@ -1,14 +1,9 @@
 {
  "items": [
   {
-   "name": "tan",
+   "name": "mginal tan",
    "qty": 1,
    "price": 48.0
-  },
-  {
-   "name": "Grey Goose",
-   "qty": 1,
-   "price": 28.5
   },
   {
    "name": "Rocks",
@@ -16,18 +11,18 @@
    "price": 3.0
   },
   {
-   "name": "ax",
+   "name": "Coy",
    "qty": 1,
-   "price": 5.57
+   "price": 79.5
   }
  ],
- "subtotal": 79.5,
+ "subtotal": null,
  "tax": null,
  "tip": null,
- "total": 85.07,
- "raw_text": "EEE’ “a\nKitch & bar Veo nw\nmn\nay lave yraveln.cam |\n9 Ave ‘\naS) 130 Waa 02139-3308 §-* \\\ncame Or 860° gpu0\n09/23/2017 ast!\nse Megan 9:40 PM\nale VI 30062\nnaa 91S. 2\nwer int a: !\nmyonal tan (3 316.00) 48 .00\n(3)Makers Mark\nGrey Goose (3 ¢9,50) 28.50 65.\nRocks (3 81.00) 3.00\n| Subtotal 79.50 —\n[ax 5.57\nTotal 85.07\nBalance Due 8507\nSUGGESTED GRATUTTY PRIOR TO DESCOUNT\n| re a",
+ "total": 5.57,
+ "raw_text": "EEE “as,\nKitch & bar Veo NU\n7 tavenn .\n3 pyoraveln cam qu\n. g Ave\na) 130 Waa 02139-3308 as \\\ncame! Or g¢8- 8800\n09/23/2017 ast!\na Megan 9:40 PM\nyle 3/! 30062\naa 9S. 2\nint & 4d\nmginal tan (3 316.00) 48.00\n(3)Makers Nar 50)\nGrey Goose (3 6. 28.50 $5.\nRocks (3 @1.00) 3.00 .\nCoy —\nPuptotal 79,50\n5.57 —\ni\notal 85.07\nBalance Que 85.07\nSUGGESTED GRATUTTY PRIOR TO OQESCOUNT\n| 77% O07 4)",
  "checksum": "fail",
- "runtime_s": 2.297003958839923,
+ "runtime_s": 1.3651481169999897,
  "rectify_info": {
   "fallback": false,
   "quad": [

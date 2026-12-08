@@ -1,12 +1,23 @@
 {
- "items": [],
+ "items": [
+  {
+   "name": "WEEKEND DINNER BUFFET 19.99",
+   "qty": 2,
+   "price": 39.98
+  },
+  {
+   "name": "WEEKEND DINNER KIDS (3-5Y",
+   "qty": 1,
+   "price": 7.99
+  }
+ ],
  "subtotal": null,
  "tax": null,
  "tip": null,
  "total": null,
- "raw_text": "Newark Buffet\n35201 Newark Blvd. #W Newark CA 94560\n§10-818-1136\nhttp://w newarkbuffet.com\n05:25 PM 06/29/2019\nServer: Tim-11\n1 WEEKEND DINNER (6-107)\n4 SODA DRINK 1.89) 7298\n1 WEEKEND SENIOR DINNER\nT\nswt",
+ "raw_text": "Newark Buffet\n35201 Newark Blvd. #W Newark CA 94560\n§10-818-1136\nhttp://w newarkbuffet .com\n05:25 PM 6/29/2019\nServer: Tim-11\nany NAME L/P PRICE.\n2 WEEKEND DINNER BUFFET 19.99 39.98\n1 WEEKEND DINNER KIDS (3-5Y) 7.99\n1 WEEKEND DINNER KIDS (6-10¥)\n4 SODA DRINK 1.89) 77298\nWEEKEND SENIOR DINNER",
  "checksum": "unchecked",
- "runtime_s": 0.45683116698637605,
+ "runtime_s": 0.49164535399995657,
  "rectify_info": {
   "fallback": false,
   "quad": [

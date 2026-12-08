@@ -4,20 +4,15 @@
    "name": "GON NGAN",
    "qty": 6,
    "price": 6006.0
-  },
-  {
-   "name": "yy",
-   "qty": 1,
-   "price": -214000.0
   }
  ],
  "subtotal": null,
  "tax": null,
  "tip": null,
  "total": null,
- "raw_text": ". ~~\n,\n* BAKSO BNUKS 1s O00\n6 GON NGAN 6, 006\nyy -214, 000\nckSut 30. QaOo\nCG @ 000\nTERRIERS WESTIN\n| wat hates reg",
+ "raw_text": "ry m #4\n,\n' BAKSO BNUKS 1s O00\n6 GON NGAN 6, 006\n1 -21, 000\nckStt 30 Qao\nCG @ 000\nTERRES WESIM\n| = wih: Tea",
  "checksum": "unchecked",
- "runtime_s": 0.8674470002297312,
+ "runtime_s": 0.9543486309999025,
  "rectify_info": {
   "fallback": null,
   "quad": null

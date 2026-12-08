@@ -3,21 +3,21 @@
   {
    "name": "Propolis Cair z",
    "qty": 1,
-   "price": 186000.0
+   "price": 146000.0
   },
   {
-   "name": "Tunar",
+   "name": "Tunal",
    "qty": 1,
    "price": 156000.0
   }
  ],
- "subtotal": 156000.0,
+ "subtotal": 186000.0,
  "tax": null,
  "tip": null,
  "total": null,
- "raw_text": "Propolis Cair 1 z\n156000 186000\nSub Total 156000\nTunar 156000\nKembahan Rp 0 OO",
+ "raw_text": "Propolis Cair 1 z\n156000 146000\nSub Tofal 186000\nTunal 156000\nKembahan Rp 0 OO",
  "checksum": "unchecked",
- "runtime_s": 1.4976378320716321,
+ "runtime_s": 0.9666176769999311,
  "rectify_info": {
   "fallback": false,
   "quad": [

@@ -1,7 +1,7 @@
 {
  "items": [
   {
-   "name": "wines (6",
+   "name": "WIncs (5) oan",
    "qty": 1,
    "price": 12.5
   },
@@ -15,9 +15,9 @@
  "tax": null,
  "tip": null,
  "total": null,
- "raw_text": "Bk sour Foo &\n11818 YONKERS\nYONKERS, NY >0he\n914-237-6083\nJune 23, 2019 at 2:33 PM\nORDER # 1019\nAdimin\nan\nwines (6) “) 12,50\nWAC & CHEESE\nYAMS\nSIDE (SM) x3 12.00",
+ "raw_text": "Bk sour Foo &\n11818 YONKERS\nYONKERS, NY >0he\n914-237-6083\nJune 23, 2019 at 2:33 PM\nORDER # 1019\nAdain\nWIncs (5) oan) 12.50\nac & CHEESE\nYAMS\nSIDE (SM) x3 12.00\nYAMS\nMAC & CHEESE\nCOLLARD GREENS\neS. a\nSubtota! 24.5\nGa Tex 21\nDiscount 0.0\nTota! 26.",
  "checksum": "unchecked",
- "runtime_s": 0.382766623981297,
+ "runtime_s": 0.6060261789998549,
  "rectify_info": {
   "fallback": false,
   "quad": [

@@ -11,7 +11,7 @@
    "price": 65000.0
   },
   {
-   "name": "lf Hatplate Tahu",
+   "name": "l Heatplate Tahu",
    "qty": 1,
    "price": 58000.0
   },
@@ -26,7 +26,7 @@
    "price": 88000.0
   },
   {
-   "name": "Siew Mai",
+   "name": "Ll Siew Mai",
    "qty": 1,
    "price": 38800.0
   },
@@ -41,18 +41,23 @@
    "price": 38000.0
   },
   {
-   "name": "Onde-Onde",
+   "name": "L Onde-Onde",
    "qty": 1,
    "price": 38009.0
+  },
+  {
+   "name": "PGI",
+   "qty": 1,
+   "price": 60394.0
   }
  ],
  "subtotal": null,
  "tax": null,
  "tip": 42135.0,
  "total": null,
- "raw_text": "katie ~iil~di-wi-dih, Minoo —E-- Ik-allt> dt a oe a oe ee ee ee a --\nwe eee Re RRB ST TST eS >= 7 eae OT - Oe\nof 1 XLB Org Park 10x 78,990\n“241 2 Sicite Babi 65,000\n‘lf 2 Hatplate Tahu 58,000\n-cstf 2 OF Fish Fillet Garle 108,000\n: 1 LM Pork Belly 88,000\n1 Siew Mai 38,800\n5 Kwan Yin Cup 50,000\nL Herbal Jelly 38,000 BS\n1 Onde-Onde 38,009 ns\n‘\nee ee ee ee ee ee ee. ee SS ee\nITEMS :13 561,800\nService charge 42,135 :\nPRA 60,3594\n“7 =» rears a *~ ,\nTeh aweneces ey : 20\nrw tae of”\n~ fr of . . coe ad an Wn Nilsen, Sn, Eicadtiaeed",
+ "raw_text": "katie ~iil~di-wi-dih, Minoo — Et kali d a ot A ee ee ee --\nee a are ed -7 7 = re - ras\nof 1 XLB Org Park 10x 78,990\n“24. 1 Sicite Babi 65,000\n~l 4) 1) Heatplate Tahu 58,000\n-cstf 2 OF Fish Fillet Garle 108,000\n: 1 LM Pork Belly 88,000\nLl Siew Mai 38,800\n5 Kwan Yin Cup 50,000\nL Herbal Jelly 38,000 bE\nL Onde-Onde 38,009 ns\n‘\nee ee ee ee ee ee ee ee ere ae. Se ee ee 2 ee\nITEMS :13 561,800\nService charce 42,135 :\nPGI 60,394\nTe ATONCY LS\n=»\ntah . ‘a a tm\nse aOVaalE£S rw am | tae a”\neos — =\n- 7 we . . moe Los San Whanellline Se. Wadia",
  "checksum": "unchecked",
- "runtime_s": 26.12819758290425,
+ "runtime_s": 16.70332985800019,
  "rectify_info": {
   "fallback": null,
   "quad": null

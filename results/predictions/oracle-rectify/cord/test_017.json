@@ -25,9 +25,9 @@
  "tax": null,
  "tip": null,
  "total": null,
- "raw_text": "Goblin's Mace 1 25,000\nMozarella Hot 2 38,000\nDog\nChili Pepper 1 14,000\nCroquette\nCheese 1 14,000\nCroquette\nPlastik Amook — 1 °\nPlastik Putin | io}\nTake Away ae\nSubtotal\nDiscount",
+ "raw_text": "Goblin's Mace 1 25,000\nMozarella Hot 2 38,000\nDog\nChili Pepper 1 14,000\nCroquette\nCheese 1 14,000\nCroquette\nPlastik Amook — 1 °\nPlastik Putin 4 io}\nTake Away arse\nSubtotal\nDiscount",
  "checksum": "unchecked",
- "runtime_s": 0.3393368332181126,
+ "runtime_s": 0.3771478720000232,
  "rectify_info": {
   "fallback": false,
   "quad": [

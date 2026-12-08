@@ -1,12 +1,18 @@
 {
- "items": [],
+ "items": [
+  {
+   "name": "Rp.62.000 xi",
+   "qty": 1,
+   "price": 62000.0
+  }
+ ],
  "subtotal": null,
  "tax": null,
  "tip": null,
  "total": null,
- "raw_text": "Rp.06.000 x1 Rp56 . 000\nS003-Chakorete Cookies\nRp.62.000 xt Rp. 62 000\n6002-Flastic Bag Medium",
+ "raw_text": "fp.06.000 x1 Rp56 . 000\n5003-Chakorete Cookies\nRp.62.000 xi Rp. 62,000\n6002-Flastic Bag Medium",
  "checksum": "unchecked",
- "runtime_s": 0.37530891597270966,
+ "runtime_s": 0.4723661059999813,
  "rectify_info": {
   "fallback": false,
   "quad": [

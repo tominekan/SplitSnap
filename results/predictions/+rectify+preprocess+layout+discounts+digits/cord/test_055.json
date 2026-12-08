@@ -1,0 +1,44 @@
+{
+ "items": [
+  {
+   "name": "APPLE CINNAMON PASTRY",
+   "qty": 1,
+   "price": 22000.0
+  },
+  {
+   "name": "ROYAL CHEESE TART",
+   "qty": 2,
+   "price": 32000.0
+  }
+ ],
+ "subtotal": null,
+ "tax": null,
+ "tip": null,
+ "total": 0.0,
+ "raw_text": "1 APPLE CINNAMON PASTRY 22,000\n2 ROYAL CHEESE TART 32,000\nTOTAL 0 ,000\nCARD Dé ,000\nSag #\n.\nvo\n——d",
+ "discount": null,
+ "checksum": "fail",
+ "runtime_s": 2.1675215690002005,
+ "rectify_info": {
+  "fallback": false,
+  "quad": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    863.0,
+    0.0
+   ],
+   [
+    863.0,
+    1295.0
+   ],
+   [
+    0.0,
+    1295.0
+   ]
+  ],
+  "method": "otsu+crop"
+ }
+}

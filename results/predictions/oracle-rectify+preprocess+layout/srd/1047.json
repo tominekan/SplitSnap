@@ -1,7 +1,7 @@
 {
  "items": [
   {
-   "name": "Manat tan",
+   "name": "Mgnt tan",
    "qty": 1,
    "price": 616.0
   },
@@ -13,16 +13,16 @@
   {
    "name": "Rocks",
    "qty": 1,
-   "price": 1.0
+   "price": 61.0
   }
  ],
  "subtotal": null,
  "tax": null,
  "tip": null,
  "total": null,
- "raw_text": "enn Kitchon & Patty\n130 {av 7 3nt ave! n,.com\n. 97139-3308\nS cash 1097 “60-8000\n09/23/2011\nver Megan 9:40 Pl\nyie 3/1 3006\nPritt 2\npoor 8: 1\nManat tan (3 616.00) 48.0\n(3)Makers Mark\nsrey Goose (3 @9.50) 28.5\nRocks (3 &1.00) 3.(\nubtotal\nax 19,5\nes\ntal\n85.0\nVance Due\n85.0\nTMEGEOTED GRATUPEY PRIOR TO Obs cone\n47e 0 V7 44\nJTW @ thoy\ntere @ tet",
+ "raw_text": "| yo Kitchon & Patve\n130 | avoriy.cam\n. 97139-3308\nS camh' 1097 “60-8800\n09/23/201\nle yl 3006\nrman s: |\nMgnt tan (3 616.00) 48 .0\n(3)Makers Mark\nsrey Goose (3 @9.50) 28.5\nRocks (3 61.00) 3.0\nubtotal 79.5\nax &\nlance Due 850\n“MOGEOTED GRATUEEY PRIOR TOO bSscooNr\n47u 0 V7 4\nPTUW @ Phe ote\ntore™ee@ a 9",
  "checksum": "unchecked",
- "runtime_s": 2.5356579159852117,
+ "runtime_s": 1.3068996580000203,
  "rectify_info": {
   "fallback": false,
   "quad": [

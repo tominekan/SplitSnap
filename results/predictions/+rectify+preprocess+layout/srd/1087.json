@@ -1,12 +1,12 @@
 {
  "items": [
   {
-   "name": "res",
+   "name": "eres",
    "qty": 8,
-   "price": 9.95
+   "price": 9.99
   },
   {
-   "name": "hat Que",
+   "name": "In",
    "qty": 1,
    "price": 10.81
   }
@@ -15,9 +15,9 @@
  "tax": null,
  "tip": null,
  "total": null,
- "raw_text": "8 res\n7 $9.95\n7 ne\nSpr w/Tax: $10.8!\nhat Que: $10.81\n—_———\nwan Pett",
+ "raw_text": "8 eres\n: $9.99\nSuptotal\nTax: $9.6\nSrl w/Taex $10.8\"\nIn $10.81",
  "checksum": "unchecked",
- "runtime_s": 0.8866116260178387,
+ "runtime_s": 0.5580705429999853,
  "rectify_info": {
   "fallback": false,
   "quad": [

@@ -1,0 +1,39 @@
+{
+ "items": [
+  {
+   "name": "ASADA TACO",
+   "qty": 3,
+   "price": 8.1
+  }
+ ],
+ "subtotal": 8.85,
+ "tax": 0.73,
+ "tip": null,
+ "total": 9.58,
+ "raw_text": "MEXICAN FOOD\n11732 ARTESIA BLVD.\nARTESIA, CA.\n\\. Phi (562) 860-2530\nPHONE ORDERS WELCOME\nORDER # 01029\n3 ASADA TACO 8.10\nATM CHARGE 0.75\nSUBTOTAL $ 8,85\nTAX TOTAL $ 0.73\nTOTAL $ 9.58\nATM $ 9.58\nRECALL 3636",
+ "discount": null,
+ "checksum": "fail",
+ "runtime_s": 3.5033151220000036,
+ "rectify_info": {
+  "fallback": false,
+  "quad": [
+   [
+    -18.998260498046875,
+    153.70123291015625
+   ],
+   [
+    621.2840576171875,
+    120.69696044921875
+   ],
+   [
+    683.2647094726562,
+    1023.8436889648438
+   ],
+   [
+    -18.998260498046875,
+    1023.8436889648438
+   ]
+  ],
+  "method": "hough"
+ }
+}

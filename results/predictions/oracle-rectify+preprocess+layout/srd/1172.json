@@ -6,23 +6,23 @@
    "price": 3.99
   },
   {
-   "name": "LUNCH FAJLTAS p",
+   "name": "LUNCH FASI[AS p",
    "qty": 1,
-   "price": 1.28
+   "price": 1.25
   },
   {
-   "name": "SOUR CREAM",
+   "name": "SOUR GREAM",
    "qty": 1,
    "price": 16.32
   }
  ],
- "subtotal": null,
+ "subtotal": 1.06,
  "tax": null,
  "tip": null,
  "total": null,
- "raw_text": "xican Restaurant\n305 W.C John St\nMatthews ,fkC} me\nsae\nServer: corti sate 10\nOrder #. 403593 . Dine In\nTable: 9 Guests: |\n1 GUACAMOLE DIP 3.99\n1 DIET COKE 2.15\n‘ 1 LUNCH FAJLTAS p TS\n1 TORTILCAS (3) 1.28\n1 SOUR CREAM as\nSUB TOTAL: 16.32\nfax I: ) Is 36\nTOTAL: A ry a\n\\ ») Ticket #1\n12/2/2017 11:48:\nTHANK YOU!",
+ "raw_text": "—n— |r\nxican Restaurant\n305 Wd J ee\nYatthews, me\neae\nSeryer: corti sat 10\nOrder ¥. 400593 n Dine In\nTable: 9 Guests: |\n1 GUACAMOLE DIP 3.99\n1 DIET COKE 2.15\n1 LUNCH FASI[AS p 0S\n1 TORTILCAS (3) 1.25\n1 SOUR GREAM 2\nSUB TOTAL: 16.32\nsub 1 1.06\n1B\nAt NW: mt\n(Ora: ,\n\\ )») wast Wy",
  "checksum": "unchecked",
- "runtime_s": 1.4998043330851942,
+ "runtime_s": 0.771312953000006,
  "rectify_info": {
   "fallback": false,
   "quad": [

@@ -1,23 +1,28 @@
 {
  "items": [
   {
-   "name": "s e Apple French Toast",
+   "name": "Apple French Toast",
    "qty": 1,
    "price": 7.99
   },
   {
-   "name": "he La Coffee",
+   "name": "Coffee",
    "qty": 1,
    "price": 2.29
+  },
+  {
+   "name": "Vax",
+   "qty": 1,
+   "price": 0.62
   }
  ],
  "subtotal": 10.28,
- "tax": 0.62,
+ "tax": null,
  "tip": null,
  "total": 10.9,
- "raw_text": "a f ,;. ©» ¢ ry J . ‘eg Oe vv. wal 4 4\neee tx Woes % 4, Se gee ev :% << yu ae. -\n— rn an a “eipte «8 Tee aS\nmem og © 44 ~7 Smee wf e <Poias . 4 . . a\n~- > n\n—— tee a 0 tm” . -e.e ¢ oy @ ; ait 7 ;\nSat ty Px) : a aa we 2 . _, a . kg\n—_ a * WF x or) 2) eee ee. ° ww ~~ ? - - —\nAaa : , -$ Son ; a. -\neee a * oe Fa ~”, wl ow” ao , (as a. at ip\n——=-*-” ot. , <p an “f . - ) a >a 4a ~” a?\n-~ os “sg ‘ cae - * Stee - @ rv pe. Ae - 1.»\n— 9 iw oe O- , an ay MOE :\n- « 2 « % -s, “¢ «, ‘eo oy .\n“9. ‘ “a v “uy 4 »” BR’: Oe ad\n® ~4 r. ’ o. ae se. Lae . mm fe “eo F, ad 4\n> * € ar x ~ 4 . . ’, ry * .\nWo ° >>.) Rd — a ee ee | ‘\no¢ o o”\nOe\na ae a.’ 6\n— «. how .\nop A ” L-\na oud °¢ a\nyy ioe\nx 4 ,,\nVS ~*~ ig & CO tL\n4 %- oe &\nMee\nOo. 8 7 4\n7 ‘ , +’ te ’\noes ae\n“* (Bes of , ;\nb of “ <?;\n_« arn “4,\nF; . + s 2,\ns »’ 4 yr? e\nhe La\n. ¢ ria %?\nPan A -\nwe Py\nDM qt giy™\neee ee\n, a? ev a\no \"=n. . “8\n* ad . a :\na yi. ; tad?\nOS ee -°\na e. / ‘. ‘ ‘\nva ~ 7. oe .\n. . ““« ,\nwt . bd ad a\no” el we:\nf° -o ~ a\n. > > a\nating ~~. 5\n«. :\nan\nRiver Village Family, Restaurant\n2825 Huron River Or\nRockwood,MI 48173\n(734)236-4033\n\\e 12/19 8:02 AM\n/ Table 23\nServer: Jasmine G\nCheck #7\n| Apple French Toast $7.99\nCoffee $2.29\nSubtotal | $10.28\nTax $0.62\nTotal $10.90\n2.99 early bird breakfast special\nMonday- Friday 7am - Bam ©\nRiver village kayaking now open\n\\\nSunday-Thursday 7:00am-8 :00pm\nFriday/Saturday 7:00am-9:00pm\nPay at the cash register\nThank you! !",
- "checksum": "pass",
- "runtime_s": 12.071445749839768,
+ "raw_text": "“mw } « i; 7» ¢ e J . \"oe Ce vv. aw ry 4\neee te WLe _ (Xe gee ev ene qu ~~. +\nmney. ¢ a w 4 2 . ve 5 “g@ leet os\n=. . n\n= - , ; , > ‘ : or > .\n=’. & wie le “ ss et = : ww Yi _ * o-\nSea. - ’ «of Soom .« -, .\na. ° . on . . 5 ,\n# “ee ce ¢ : ‘ Ce “ ~” —_ P| oy” om , ‘ af - * vy te as\nmn - = © . an : o¢ - e . . aal . 7\" es)\nats .: ‘ v-, irs 2 oa 8 \\.\n“ - e cam f “. eo’ a oF os ye\n— 4 ie oy @ . rg .8 ? A on se , *\n“= e & % -. “¢ a ’ . e\nose od %, ¥ “a4 »*” wepe- re @\n® ~» ara 9 e ad ar oar . a te “oe @, ad 4\na * € ar) ¥ ~~ § . ry ’, e * ’\nYY ° >) Rd — a ae ee ‘\n. * : So\ne¢@ o- o”\nae\n‘Ze o* .\n— «| tow .\n= . ge 5?\nad od e 07 7\na ad\n. * . ¥ ey @\n* “¢- -\nA ‘\nRiver Village Family, Restaurant\n2825 Huron River Or\nRockwood,MI 48173\n(734)236- 4033\n\\e 12/19 8:02 AM\nTable 23\nServer: Jasmine G\nCheck #7\n| Apple French Toast $7.99\nCoffee $2.29\nSubtotal \\ $10.28\nVax $0.62\nTotal $10.90\n2.99 early bird breakfast special\nMonday- Friday 7am - Bam ©\nRiver village kayaking now open\n\\\nSunday-Thursday 7:00am-8 :00pm\nFriday/Saturday 7:00am-9:00pm\nPay at the cash register\nThank you! !",
+ "checksum": "fail",
+ "runtime_s": 4.638854832999641,
  "rectify_info": {
   "fallback": null,
   "quad": null

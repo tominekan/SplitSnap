@@ -4,9 +4,9 @@
  "tax": null,
  "tip": null,
  "total": null,
- "raw_text": "TRAD KY TOAST CARTE\nITEMS 1.00\nSUBTTL\nPB-1 10%\nTOTAL\nCASH\neee",
+ "raw_text": "TRAD KY TOAST CARTE\nITEMS 1.00\nSUBTTL\nPB-1 10%\nTOTAL\nCASH",
  "checksum": "unchecked",
- "runtime_s": 4.475708166137338,
+ "runtime_s": 3.812745077000045,
  "rectify_info": {
   "fallback": false,
   "quad": [

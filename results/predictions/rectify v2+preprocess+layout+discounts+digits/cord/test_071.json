@@ -1,0 +1,49 @@
+{
+ "items": [
+  {
+   "name": "rogue",
+   "qty": 1,
+   "price": 198000.0
+  },
+  {
+   "name": "Tunal",
+   "qty": 1,
+   "price": 200200.0
+  },
+  {
+   "name": "Koembalian",
+   "qty": 1,
+   "price": 22000.0
+  }
+ ],
+ "subtotal": 1981000.0,
+ "tax": null,
+ "tip": null,
+ "total": null,
+ "raw_text": "SS\nCuka Apel Tetes 1\nrogue eles 198000\nSub Total 1981000\nTunal 200200\nKoembalian 22000\n————\nee\niaaTY YY eeeeeVVVVVYYYYLVe UU CUCU UY CY",
+ "discount": null,
+ "checksum": "unchecked",
+ "runtime_s": 1.747761470000114,
+ "rectify_info": {
+  "fallback": false,
+  "quad": [
+   [
+    18.87841796875,
+    -25.320587158203125
+   ],
+   [
+    591.2783813476562,
+    17.037017822265625
+   ],
+   [
+    591.2783813476562,
+    871.0578002929688
+   ],
+   [
+    -17.75518798828125,
+    825.2657470703125
+   ]
+  ],
+  "method": "paper"
+ }
+}

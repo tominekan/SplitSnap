@@ -1,12 +1,18 @@
 {
- "items": [],
+ "items": [
+  {
+   "name": "Oe",
+   "qty": 1,
+   "price": 1594.0
+  }
+ ],
  "subtotal": 15909.0,
  "tax": null,
  "tip": null,
- "total": 20000.0,
- "raw_text": "an O02 Gm a= © a «a\nmmeses weoweaeene-\nana 2 en on oe\n{ Choco Devil\nSubTotal: 15,909¢!\nee Loot |\notal: ~\nChanges 20,000 y\n& 7300\nas ow Sow oe ~.\n== TSN eae ee wo —\n- ee",
- "checksum": "fail",
- "runtime_s": 22.87706904183142,
+ "total": null,
+ "raw_text": "ean @0 © ae oe on\nean ae a ae ow owe en\nana 2 en on oe\n{ Choco Devil\nSubTotal: 15,909¢\nOe 1,594 |\notal: ~~\nChange: 20 , 000 y\n000\nexe eee ae en ous om SD OD Om\nTae ee oe ne es OD oe OD\n> eee",
+ "checksum": "unchecked",
+ "runtime_s": 4.134352110999771,
  "rectify_info": {
   "fallback": true,
   "quad": null,

@@ -1,12 +1,12 @@
 {
  "items": [
   {
-   "name": "6-Bubb Te Milk Tea",
+   "name": "Bubble Milk Tea",
    "qty": 1,
    "price": 20000.0
   },
   {
-   "name": "MX $-Caranel Milk Teh",
+   "name": "MX $-Caranel ilk Teh",
    "qty": 1,
    "price": 20000.0
   }
@@ -15,9 +15,9 @@
  "tax": null,
  "tip": null,
  "total": 40000.0,
- "raw_text": "1 6-Bubb Te Milk Tea €20,000 20,000\nMX $-Caranel Milk Teh €20,000 20,000\nox\n2 eRe we Cem ewes seem eee te mene eee ton\n\"Total: 40,000\nCash: 40,000\nCHANGE / 0\nence cwosueesee > ena\n{A",
+ "raw_text": "1X 8: Bubble Milk Tea €20,000 20,000\nMX $-Caranel ilk Teh @20,000 20,000\nox\n2 8 Re we Cement ee seem ee ete mene newer ton\n\"Total: 40,000\nCash: 40,000\nCHANGE / 0\necw cr ewosuersee > ena\n(A",
  "checksum": "pass",
- "runtime_s": 6.11045008408837,
+ "runtime_s": 3.0080591790001563,
  "rectify_info": {
   "fallback": null,
   "quad": null

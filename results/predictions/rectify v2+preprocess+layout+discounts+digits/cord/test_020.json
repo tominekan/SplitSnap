@@ -1,0 +1,39 @@
+{
+ "items": [
+  {
+   "name": "Ded tNS2",
+   "qty": 1,
+   "price": 44500.0
+  }
+ ],
+ "subtotal": null,
+ "tax": null,
+ "tip": null,
+ "total": null,
+ "raw_text": "om ee pee Sm ont , oe Pr wai i mr me\n1 cashee sure chbkn 64,200\nom, yet . - Bw ~ tae J eee Pe\ni garlic sepner beer 7, OU\non we ot = - am 1% ot, Fond i ss \"\n1 red curry beei 4? 500\nPs an ro: A ore\n2 Ded tNS2 44, 500\nfs - oo one ae oo om 9 3 at %\n“oo stegned fice a? AGD\nannrTeTs mg omy ee\nSLB i G i fet gen q GU\nFaw hd ™\nCry arts tat ? ~ eyo\ngery Ele Lrir if, fue\n. hp r or, 4 - om ots ty\nOe Pi 54 30)\nAD Se & wet awe\nqouw 0660 tome 000d tee G0! SOD DE GOL HO Ome HO! 5G SPW 1070 COED Cem wed E190) tome { a D0 OAs Obs btm -004 ARG Ome Wet cee cmee ene bien\neee ame oem 088\npee nme com pete owe come eres pees 0069 CuuD SOMD ster Seay One att) mam com eves wane ovne Sam eons wm ew (0; Gam ats were ee wet hee\n4060 anes cate amb Gude Fes Cone Dou CUM OECD ibe pw «00 wah ORD TERE COND cone Ene: bend OFM a HE END) Ofer 0064 tae O50 yon eoeiboct inert candi amadbaelem\nhated + + 2 en tem\ntom ane ame some 80-0 10R\n0\n? ap Coes O9 er COED 0018 > mee ee peep\nAd eas, cane tote evan anes ¢ se wen MH0d Otee CeeD ons teas\ne\n\"",
+ "discount": null,
+ "checksum": "unchecked",
+ "runtime_s": 8.256600095000067,
+ "rectify_info": {
+  "fallback": false,
+  "quad": [
+   [
+    61.325103759765625,
+    0.0
+   ],
+   [
+    863.0,
+    0.0
+   ],
+   [
+    863.0,
+    1295.0
+   ],
+   [
+    61.325103759765625,
+    1295.0
+   ]
+  ],
+  "method": "paper+crop"
+ }
+}

@@ -6,6 +6,11 @@
    "price": 0.0
   },
   {
+   "name": "2 135.Sesame chicken",
+   "qty": 1,
+   "price": 13.9
+  },
+  {
    "name": "L)Veg Spare Ribs .BBS",
    "qty": 1,
    "price": 7.65
@@ -15,9 +20,9 @@
  "tax": null,
  "tip": null,
  "total": null,
- "raw_text": "Sora FPS ee eee:\nRED & HOT II\n349 7 AVE. (CORNER OF LOST)\nBROOKLYN, NY 11215\nTEL:(718)309-2577\nTEL(718)309-8897\nDine In\nDate: 10-20-2018 Time 1237PM ss #18\nServer: WAITERI\nTAB#: C2\nNo. of Guest : |\n1 Vegetable Roll 0.00\n_ Egg Roll\n2 1.35.Sesame chicken SPE)\n1 WR\n1 F/R\n1 (L)Veg Spare Ribs .BBS 7.65\nW/R\nAmount :\n8.875%)",
+ "raw_text": "STS se FPS Te eee:\nRED & HOT II\n349 7 AVE. (CORNER OF LOST)\nBROOKLYN, NY 11215\nTEL:(718)309-2577\nTEL(718)309-8897\nDine In\nDate: 10-20-2018 Time: 1237PM ss #18\nServer: WAITERI\n_ TAB#: C2\nNo. of Guest : |\n1 Vegetable Roll 0.00\n_ Egg Roll\n2 135.Sesame chicken 13.90\n1 WR\n1 FR\n1 (L)Veg Spare Ribs .BBS 7.65\nW/R",
  "checksum": "unchecked",
- "runtime_s": 0.7612289579119533,
+ "runtime_s": 0.7246523920000527,
  "rectify_info": {
   "fallback": false,
   "quad": [

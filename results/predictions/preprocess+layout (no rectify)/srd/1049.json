@@ -1,7 +1,7 @@
 {
  "items": [
   {
-   "name": "Table: Table",
+   "name": "Date: PH",
    "qty": 1,
    "price": 6.0
   },
@@ -29,15 +29,25 @@
    "name": "Snow Comba",
    "qty": 1,
    "price": 0.0
+  },
+  {
+   "name": "Kickin Sauce",
+   "qty": 1,
+   "price": 0.0
+  },
+  {
+   "name": "Mild",
+   "qty": 1,
+   "price": 74.0
   }
  ],
  "subtotal": 3.49,
- "tax": null,
+ "tax": 77.43,
  "tip": null,
  "total": null,
- "raw_text": "KICKIN KAJUN KAPOLEI\nKa Makana Ali‘i\n91-5431 Kapolei Parkway, Suite 426\nKapolei, HI 96707\n(808) 628-4771\nServer: Chenay B\nTable: Table 2\nSubtotal:\nTotal Tax: $3.49\nMargarita $6.00\nAdd Tequila +$4.00\nStrawberry Daiquiri $6.00\nAdd Vodca +$4.00\nSnow Comba $54.00\n+$0.00\nKickin Sauce\nTotal:\nReceipt Total:\nSuggested Gratuity",
+ "raw_text": "KICKIN KAJUN KAPOLEI\nKa Makana Ali‘i\n91-5431 Kapolei Parkway, Suite 426\nKapolei, HI 96707\n(808) 628-4771\nServer: Chenay B\nTable: Table 2\nDate: 7/18/19, 5:47 PH\nMargarita $6.00\nAdd Tequila +$4.00\nStrawberry Daiquiri $6.00\nAdd Vodca +$4.00\nSnow Comba $54.00\nKickin Sauce +$0.00\nMild +$0.00\nSubtotal: $74.00\nTotal Tax: $3.49\nTotal: $77.43\nReceipt Total:\nSuggested Gratuity",
  "checksum": "unchecked",
- "runtime_s": 3.7863876258488744,
+ "runtime_s": 1.944410096999718,
  "rectify_info": {
   "fallback": null,
   "quad": null

@@ -1,0 +1,59 @@
+{
+ "items": [
+  {
+   "name": "Cappucino (Hot/Iced",
+   "qty": 1,
+   "price": 36303.0
+  },
+  {
+   "name": "Hot Chocolate Marsniallo",
+   "qty": 1,
+   "price": 30303.0
+  },
+  {
+   "name": "Chicken Cesar Salad",
+   "qty": 1,
+   "price": 43290.0
+  },
+  {
+   "name": "Mineral Water",
+   "qty": 1,
+   "price": 12987.0
+  },
+  {
+   "name": "Chicken Maryland",
+   "qty": 1,
+   "price": 47619.0
+  }
+ ],
+ "subtotal": 316017.0,
+ "tax": null,
+ "tip": 43982.0,
+ "total": null,
+ "raw_text": "|\ntO\nChicken Maryland 47619.00\nCappucino (Hot/Iced) 36303 .110\nNaga Lychee Juice 34632.\nCafe .atte 30303. Ub\nHot Chocolate Marsniallo 30303 G1\nChicken Cesar Salad 43290 .0u\nMineral Water 12987 .Of\nMineral Water 12987.\nLychee/Peach/Lemon/Mango 2° 74.09\nChicken Maryland 47619 .00\nSubtotal 316017 60\nService Charge 5% + 43982 .68\nme 365000.00",
+ "discount": null,
+ "checksum": "unchecked",
+ "runtime_s": 5.832265009999901,
+ "rectify_info": {
+  "fallback": false,
+  "quad": [
+   [
+    47.210418701171875,
+    31.053619384765625
+   ],
+   [
+    611.9783935546875,
+    31.053619384765625
+   ],
+   [
+    611.9783935546875,
+    1035.4248046875
+   ],
+   [
+    47.210418701171875,
+    1035.4248046875
+   ]
+  ],
+  "method": "paper+crop"
+ }
+}

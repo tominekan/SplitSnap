@@ -1,12 +1,12 @@
 {
  "items": [
   {
-   "name": "Goblin's Mace",
+   "name": "Goblin’s Mace",
    "qty": 1,
    "price": 25000.0
   },
   {
-   "name": "Mozarella Hot",
+   "name": "Mozarella Flot",
    "qty": 1,
    "price": 38000.0
   },
@@ -25,9 +25,9 @@
  "tax": null,
  "tip": null,
  "total": 91000.0,
- "raw_text": "ata\nyo\nGoblin's Mace { 25,000\nMozarella Hot 2 38,000\nDog\nChili Pepper 1 14.000\nCroquette\nCheese 1 14.000\nCroquette\nPlastik Amook 1 0\nPlastik Putin 1 0\nTako Away\nSubtotal 91 000\nDiscount (0)\nTOTAL Rp. 91,000\nDebit 91 000\nOOOOOOXOOXOKKK",
+ "raw_text": "en - oa ee ee ee\nata\nGoblin’s Mace { 25,000\nMozarella Flot 2 38,000\nDog\nChili Pepper 1 14.000\nCroquette\nCheese 1 14.000\nCroquette\nPlastik Amook 1 0\nPlastik Putin 1 0\nTako Away\nSubtotal 91 000\nDiscount (0)\nTOTAL Rp. 91,000\nDebit 91.000\nXXKKKKKXXOKOKOK",
  "checksum": "pass",
- "runtime_s": 2.8228206248022616,
+ "runtime_s": 1.4212065890001213,
  "rectify_info": {
   "fallback": false,
   "quad": [

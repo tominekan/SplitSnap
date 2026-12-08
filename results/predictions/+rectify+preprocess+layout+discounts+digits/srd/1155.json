@@ -1,0 +1,59 @@
+{
+ "items": [
+  {
+   "name": "Boz F11 Bearn",
+   "qty": 1,
+   "price": 35.95
+  },
+  {
+   "name": "8oz Fil Au Po",
+   "qty": 1,
+   "price": 35.95
+  },
+  {
+   "name": "Onion Ring",
+   "qty": 1,
+   "price": 4.96
+  },
+  {
+   "name": "Haricots Vert",
+   "qty": 1,
+   "price": 4.95
+  },
+  {
+   "name": "Choe Truf Cake",
+   "qty": 1,
+   "price": 6.95
+  }
+ ],
+ "subtotal": null,
+ "tax": null,
+ "tip": null,
+ "total": 129.75,
+ "raw_text": "Marco Plerre mite\nSteaknoase 6 Get!\nDanson Street\nVAT: 6573338?\nTel:01 6771159\nsarcoplerrewmhite. 1e/Deson\n40008 Chartie\nto) 15/1, Chk 1501 cst 2 =:\nStation 1 to6Feb 19 24:31 at\n1 Boz F11 Bearn ~ 35.95\n1 8oz Fil Au Po 35.95\n1 Onion Ring 4.96\n1! Haricots Vert 4.8\n1 Choe Truf Cake 6.95\n1 Lunta\n22:57 Balance Due 129.75\nThank you for your custoa.\nPlease call again\nVisit us online at\nearcopierrewbite 'e/dawsor",
+ "discount": null,
+ "checksum": "fail",
+ "runtime_s": 3.2018121480000445,
+ "rectify_info": {
+  "fallback": false,
+  "quad": [
+   [
+    0.5850067138671875,
+    0.0
+   ],
+   [
+    316.001220703125,
+    0.0
+   ],
+   [
+    316.001220703125,
+    449.0
+   ],
+   [
+    0.5850067138671875,
+    449.0
+   ]
+  ],
+  "method": "edges+crop"
+ }
+}

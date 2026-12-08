@@ -1,0 +1,49 @@
+{
+ "items": [
+  {
+   "name": "Draft Beer",
+   "qty": 1,
+   "price": 9.94
+  },
+  {
+   "name": "Fountain Drink",
+   "qty": 1,
+   "price": 2.17
+  },
+  {
+   "name": "MOD Pizza",
+   "qty": 1,
+   "price": 8.67
+  }
+ ],
+ "subtotal": null,
+ "tax": null,
+ "tip": null,
+ "total": 2.53,
+ "raw_text": "96902 92nd Ave HH\nSuite A\nStanwood, WA 98292\nPhone 360.205 9680\n5/19/2019 4:06:54 PM\nOrder Id: AABT4HNGACCH (\n#77 - HERE\nDraft Beer (2 @ 4.97) $9.94\nFountain Drink (1602) $2.17\nMOD Pizza $8.67\nSales Tax\nirder Total $2.53\n$29 98\nV'Se\n¢ ltp $29 98\naide sesgeeeseee 3052 $3 Sg\nes 77",
+ "discount": null,
+ "checksum": "fail",
+ "runtime_s": 4.231882158999724,
+ "rectify_info": {
+  "fallback": false,
+  "quad": [
+   [
+    -13.790481567382812,
+    75.61788940429688
+   ],
+   [
+    320.93585205078125,
+    75.61788940429688
+   ],
+   [
+    337.5412292480469,
+    429.8658142089844
+   ],
+   [
+    -0.9004058837890625,
+    459.45635986328125
+   ]
+  ],
+  "method": "hough"
+ }
+}

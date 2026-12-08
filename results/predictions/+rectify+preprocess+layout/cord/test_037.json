@@ -1,7 +1,7 @@
 {
  "items": [
   {
-   "name": "Popcorn Salt (S",
+   "name": "Popcorn Salt",
    "qty": 1,
    "price": 20000.0
   }
@@ -10,9 +10,9 @@
  "tax": null,
  "tip": null,
  "total": null,
- "raw_text": "lm ew es ¢\n’- @ «2\n~* Pa ’\n1 Popcorn Salt (S) 20,000\nTOTAL 20.000\nCASH 60.000\nCHANGED 30.000\nOe @ we § 6 00 -e @ CHed\n@% v ood",
+ "raw_text": "@ lm ew em ¢\n* e &\nee * id\n1 Popcorn Salt ($) 20,000\nTOTAL 20.00\nCASH 50.000\nCHANGED 30.000\ntO @ we | 6 O--ee @ ew\né% vr aed",
  "checksum": "unchecked",
- "runtime_s": 1.3632827918045223,
+ "runtime_s": 1.3711302510000678,
  "rectify_info": {
   "fallback": false,
   "quad": [

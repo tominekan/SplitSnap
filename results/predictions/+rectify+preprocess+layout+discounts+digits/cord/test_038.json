@@ -1,0 +1,84 @@
+{
+ "items": [
+  {
+   "name": "Park 10x",
+   "qty": 1,
+   "price": 78000.0
+  },
+  {
+   "name": "t Sicite Babi",
+   "qty": 1,
+   "price": 65000.0
+  },
+  {
+   "name": "Hetplate Tahu",
+   "qty": 4,
+   "price": 58000.0
+  },
+  {
+   "name": "OF Fish Fillet Garic",
+   "qty": 42,
+   "price": 108000.0
+  },
+  {
+   "name": "vd LM Pork Belly",
+   "qty": 1,
+   "price": 8800.0
+  },
+  {
+   "name": "Siew Mat",
+   "qty": 24,
+   "price": 38800.0
+  },
+  {
+   "name": "sf Kwan Yin Cup",
+   "qty": 1,
+   "price": 50006.0
+  },
+  {
+   "name": "L Herbal Jelly",
+   "qty": 1,
+   "price": 38000.0
+  },
+  {
+   "name": "Onde",
+   "qty": 1,
+   "price": 3005.0
+  },
+  {
+   "name": "TEMS",
+   "qty": 1,
+   "price": 561300.0
+  }
+ ],
+ "subtotal": null,
+ "tax": null,
+ "tip": null,
+ "total": null,
+ "raw_text": "o a . a Pad » ake an “<\nSy mM a . 9K; . 3 Ra 2\nRee bak Pe Sania\n‘\n- ome tt Tet esse crest - c,d\n_ 2 oe “ete wc aeen —-— 2am oe er\n“S) Ll XL Org Park 10x ‘78, 000\n* 1 t Sicite Babi 65,000\n4 2 Hetplate Tahu 58,000\n“77 42 OF Fish Fillet Garic 108,000\nvd 1 LM Pork Belly $8,000\n24 1 Siew Mat 38,800\nsf 2 Kwan Yin Cup 50,006\n~{ L Herbal Jelly 38,000\niy 1) Onde- Onde 3,005\nSs TEMS 13 561,300\n“af S@rvice charge 42,135\ncA PEA 60, 394\na iT © 2Aleorar ote wy’ fy\n= iN - { ~~ .t e.,.- = a _ —_— , a es “oe -—m™ om ~e@ -oe\noT. -.. Pb n - too tes, res cae y-s— . ~\neo “Say 0 ies » x ale ye a at oe moo, Wig Tes, oot ren: ee Tia ee ;\n“ = ‘ aaa ‘ : a ‘ “_ . * i. ° Pat :\n<4, eT rr wo aye oe be eae Ra ss to fekos, Peay ; i\nwe ge yl 74, - a i Oe cr - Pr iid 200 2 tn “a” rr open?",
+ "discount": null,
+ "checksum": "unchecked",
+ "runtime_s": 11.996219018000147,
+ "rectify_info": {
+  "fallback": false,
+  "quad": [
+   [
+    147.14886474609375,
+    263.142578125
+   ],
+   [
+    1948.979248046875,
+    263.142578125
+   ],
+   [
+    1948.979248046875,
+    3215.5390625
+   ],
+   [
+    147.14886474609375,
+    3215.5390625
+   ]
+  ],
+  "method": "paper+crop"
+ }
+}

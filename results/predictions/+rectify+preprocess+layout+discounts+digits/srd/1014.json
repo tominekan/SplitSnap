@@ -1,0 +1,16 @@
+{
+ "items": [],
+ "subtotal": null,
+ "tax": null,
+ "tip": null,
+ "total": null,
+ "raw_text": "0 Loaded Caer Blvd\nBre Flower , CA 90706\n135 Nathalie\nDine In\n2 Enchi Omelete\nSHREDDED BEEF\n1 Open Food\nSHREDDED BEEG\n1 Open Food\n1 Hashbrowns Side\n1 Hashbrowns Side\n1 Coffee Hot\n1 Diet Coke\nSUBTOTAL\nTAX\n10:51AM TOTAL DUE 48\nTHANK YOU_FOR VISITING",
+ "discount": null,
+ "checksum": "unchecked",
+ "runtime_s": 1.9557480490000216,
+ "rectify_info": {
+  "fallback": true,
+  "quad": null,
+  "method": "fallback"
+ }
+}

@@ -4,9 +4,9 @@
  "tax": null,
  "tip": null,
  "total": null,
- "raw_text": "A\nlacSfource",
+ "raw_text": "2\nlocSfource",
  "checksum": "unchecked",
- "runtime_s": 0.19292858289554715,
+ "runtime_s": 0.18149012199978642,
  "rectify_info": {
   "fallback": false,
   "quad": [

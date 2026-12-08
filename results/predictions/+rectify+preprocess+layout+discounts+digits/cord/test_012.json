@@ -1,0 +1,33 @@
+{
+ "items": [],
+ "subtotal": null,
+ "tax": null,
+ "tip": null,
+ "total": null,
+ "raw_text": "LT\no” |\nt\nhe on Oe:\n, ' . \\\n* ,\n, ~ . . :\n. a)\n4 \"os ,\nere\n| a re 1\n4 vd Qo. ‘ |\n\"SU ue: LARA A Rad dE pwn eee, tahini: Vk oe ee",
+ "discount": null,
+ "checksum": "unchecked",
+ "runtime_s": 1.4569303219998346,
+ "rectify_info": {
+  "fallback": false,
+  "quad": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    575.0,
+    0.0
+   ],
+   [
+    575.0,
+    839.2733764648438
+   ],
+   [
+    0.0,
+    839.2733764648438
+   ]
+  ],
+  "method": "paper+crop"
+ }
+}

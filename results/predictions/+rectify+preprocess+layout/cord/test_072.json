@@ -4,9 +4,9 @@
  "tax": null,
  "tip": null,
  "total": null,
- "raw_text": "c\n{ Choco Devil 15,905. |\naialatetan _™~",
+ "raw_text": "(\n4\n{ Choco Devil 15,905. y\nahaa tet _™",
  "checksum": "unchecked",
- "runtime_s": 19.11537358397618,
+ "runtime_s": 3.1349865550000686,
  "rectify_info": {
   "fallback": false,
   "quad": [

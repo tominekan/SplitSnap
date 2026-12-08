@@ -4,9 +4,9 @@
  "tax": null,
  "tip": null,
  "total": null,
- "raw_text": "MIGUELS MEXICAN\n3035 W. KENNEDY BLYD\nTAWPA, FL.\n(813) 876 - 2587\n187 MEGAN F\n(hk 3923 Gst 2\nJu105'17 05:53PH\nDINE IN\n2 WaieR 0,\n1 ENCH VERDE 2\nTol 42/1\n1\n1 ENCH WANLEL 2\nSubtotal B.\nTax A\n06:11PM Total © 27.0)\nPLEASE PAY YOUR SERVER\nTHANK YOU\nFOR CHOOSING MIGUELS CAFE\nTear Here-~\nTable: aaa §\nDas B28\nMEGAN\n1",
+ "raw_text": "MIGUELS MEXICAN\n3035 W. KENNEDY BLYD\nTAWPA, FL.\n(813) 876 - 2587\n187 MEGAN F\n(hk 3923 st 2\nJu105'17 05:53PH\nDINE IN\n2 WATER 0,\n1 ENGH VERDE 2:\nTol 42/1\n1\n1 ENCH WANUEL 2\nSubtotal B.\nTax A\n06:11PM Total «= 27.0\nPLEASE PAY YOUR SERVER:\nTHANK YOU\nFOR CHOOSING HIGUELS CAFE\nTear Here-~\nTanto: se aeaE §\nDas BER\nMEGAN\n1",
  "checksum": "unchecked",
- "runtime_s": 0.41064191586337984,
+ "runtime_s": 0.3785482559999309,
  "rectify_info": {
   "fallback": false,
   "quad": [

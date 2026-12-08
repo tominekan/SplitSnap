@@ -1,11 +1,6 @@
 {
  "items": [
   {
-   "name": "Side Caesar",
-   "qty": 1,
-   "price": 6.0
-  },
-  {
    "name": "Woodford Reserve (2 @12. 00",
    "qty": 1,
    "price": 24.0
@@ -20,9 +15,9 @@
  "tax": 5.43,
  "tip": null,
  "total": 142.93,
- "raw_text": "Flrepotnt Grill\n3739 west Chester Pike\nNewtown Square. PA 19013\n484-428-3093\nServer will 12/07/2016\n§3/1 6:53 PM\nGuests 2\n#90024\nReprint #: 1\nOrder Type: Send\nArea: Dining\nMakers Mark (2 @11. 50) 23. 00\nAs Old Fashioned\nSide Caesar 6.00\nChicken & Rib Combo 29. 00\nWoodford Reserve (2 @12. 00) 24.00\nOn the Rocks\nFrisee Salad 10. 00\nPoached Shrimp Cocktail 17.50\nNY Stip 802 28. 00\nComplete Subtotal 137. 50\nSubtotal 137. 50\nTotal Tax 5.43\nTotal 142.93\nBalance Due 142.93\nTHANK YOU\nyo Visit us Online at\nwww FirepointGril).com",
+ "raw_text": "= | ae\nFlrepotnt Grill\n3739 West Chester Pike\nNewtown Square. PA 19013\n484-428-3093\nServer will 12/07/2016\n§3/1 6:53 PM\nGuests 2\n#90024\nReprint #: 1\nOrder Type: Send\nArea: Dining\nMakers Mark (2 @11. 50) 23. 00\nAs Old Fashioned\nSide Caesar 6. 00\nChicken & Rib Combo 29. 00\nWoodford Reserve (2 @12. 00) 24.00\nOn the Rocks\nFrisee Salad 10. 00\nPoached Shrimp Cocktail 17.50\nNY Stip 802 28. 00\nComplete Subtotal 137. 50\nSubtotal 137. 50\nTotal Tax 5.43\nTotal 142.93\nKe <4 Balance Due 142.93\nUy op THANK YOU\naos Visit us Online at\nwww FirepointGril).com",
  "checksum": "fail",
- "runtime_s": 3.5291623340453953,
+ "runtime_s": 2.4572393620001094,
  "rectify_info": {
   "fallback": false,
   "quad": [

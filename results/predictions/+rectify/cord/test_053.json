@@ -4,9 +4,9 @@
  "tax": null,
  "tip": null,
  "total": null,
- "raw_text": "FICC OOOO IOI\n1 Pecel Komplit + Nasi 42 ant\nfT ouo KUDUS 4? 006\n2 Mineral Water 18. 001\nSubtotal 107. 001\nServi Charge 94 ‘ Sel\nPajak Rest 10% 23!",
+ "raw_text": "FICC OOOO IOI\n1 Pecel Komplit + Nasi 42 aot\n1 oulo KUDUS 4? 00(\n2 Mineral Water 18. 001\nSubtotal 107. 001\nServi Charge 94 re 351\nPajak Rest 10% 23!",
  "checksum": "unchecked",
- "runtime_s": 0.7081683340948075,
+ "runtime_s": 0.942975714999875,
  "rectify_info": {
   "fallback": false,
   "quad": [

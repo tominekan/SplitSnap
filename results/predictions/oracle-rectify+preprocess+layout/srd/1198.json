@@ -1,12 +1,18 @@
 {
- "items": [],
+ "items": [
+  {
+   "name": "Resort \"ax",
+   "qty": 1,
+   "price": 2.86
+  }
+ ],
  "subtotal": null,
  "tax": 2.24,
  "tip": 25.56,
  "total": null,
- "raw_text": "-te Myget Seach\nctling ave\nwae + 3314\nsERVEO\n103 1359\nsae + 8 3PM\nDining\na m Stover 4 ih\nsergaritea «« ;\nStaut 0 ¢\naston Si-ve RY 6%\neargarita rx\nD4 Deleonico ‘4 of Ur\n“ruffle Feles 13° 0n\n' Wac/Cheese 12 Ou\n' asparagus 13° 0n\n' BARKED COOKIE 10 0\nSUBTOTAL 42 Ov\nAdd-On \"ax Fuvo > 70\nAdd-On Tax Bev 2 24\nResort tax 2.86\nTova: QUE SGIS4.78\nFor your conventence\nsuggested gratuities\nare shown below\n'8¥ gratuity $25 56\n20% gratuity $28 40\n223 gratull, $31 24",
+ "raw_text": "-te Miger Seach\nctling ave\nwas 6 Ut\nsr Rv bS\n103 1359\nfSAen ! 8 3PM\nDining\na me Stiver Rs 4 thi\nsergeritea\nStaul Oo\nayton Si ve RY 6%\neargarita rx\nQA Delaonico ‘4 og UI\n“-uffle Feles 13° 0n\n' Wac/Cheese 2 Ou\n' asearagus 13°08\n' BAKED COOKIE 10 OF\nSUBTOTAL 42 Ov\nAdd-On \"ax Fuvo 7 70\nadd-On tax Bev 2 24\nResort \"ax 2.86\nTOv'Ae QUE SGIS4.78\nFor your conventence\nsuggested gratuities\nare shown below\n'8¥ gratuity $25 56\n20% gratuity $28 40\n228 gratult, $31 24",
  "checksum": "unchecked",
- "runtime_s": 1.098026208113879,
+ "runtime_s": 0.899270013999967,
  "rectify_info": {
   "fallback": false,
   "quad": [

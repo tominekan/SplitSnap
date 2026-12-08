@@ -11,7 +11,7 @@
    "price": 12.0
   },
   {
-   "name": "Hater",
+   "name": "Water",
    "qty": 1,
    "price": 0.0
   },
@@ -25,9 +25,9 @@
  "tax": 2.01,
  "tip": null,
  "total": 21.76,
- "raw_text": "C1) Gato Nogro\n300 Hate ison Ave\nNew Orleans, LA 70124\nPhone: (504) 488-0107\n123 Daniel P\nTol 90/1 Chk 4650 Gst 1\nAug23'19 12:07PM\n*** Memo Check #+*\n-_MMee moe nt wee ree enews eee wow wee ee eee em eee\nSeat: 1\n1 Fajita Vegetable 7.75\n1 Taco Shrimp Fresh Catch 3. 12.00\n*DON'T MAKE*\n1 Hater 0.00\nFood 19.75\nTax 2.01\nTotal 21.76",
+ "raw_text": "C1) Gato Nogro\n300 Hate leon Ave\nNew Orleans, LA 70124\nPhone: (504) 488-0107\n23 Daniel P\nTol 90/1 Chk 4650 Gst 1\nAug23'19 12:07PM\n*** Memo Check #+*\n<Q SMe een swe ne ee wwe eee wow ween ne wee em eee\nSeat:1\n1 Fajita Vegetable 7.75\n1 Taco Shrimp Fresh Catch 3 12.00\n*DON'T MAKE*\n1 Water 0.00\nFood 19.75\nTax 2.01\nTotal 21.76",
  "checksum": "fail",
- "runtime_s": 2.5890447918791324,
+ "runtime_s": 1.2694872580000265,
  "rectify_info": {
   "fallback": false,
   "quad": [

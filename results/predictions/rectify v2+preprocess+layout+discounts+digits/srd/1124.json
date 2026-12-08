@@ -1,0 +1,69 @@
+{
+ "items": [
+  {
+   "name": "Malbec Trivento",
+   "qty": 1,
+   "price": 8.0
+  },
+  {
+   "name": "Blood Orange Marg",
+   "qty": 1,
+   "price": 9.0
+  },
+  {
+   "name": "Cup-Italian Wedding Soup",
+   "qty": 1,
+   "price": 2.95
+  },
+  {
+   "name": "Spaghetti Marinara",
+   "qty": 1,
+   "price": 17.95
+  },
+  {
+   "name": "Smal] Wedge Salad (Dinner",
+   "qty": 1,
+   "price": 4.95
+  },
+  {
+   "name": "Creme Brulee",
+   "qty": 1,
+   "price": 4.0
+  },
+  {
+   "name": "Baileys",
+   "qty": 1,
+   "price": 7.0
+  }
+ ],
+ "subtotal": 77.8,
+ "tax": 9.64,
+ "tip": null,
+ "total": null,
+ "raw_text": "Firefly American Bistro q a\n5525 New Albany Road West —\nNew Albany, OH 43054 iy\nBe\nServer: Harry M 12/28/18 7:54 PH ge\nCheck #140 Table 24 Se -\nMalbec Trivento $8.00 eS\nBlood Orange Marg - $9.00 Ye\n~Cup-Italian Wedding Soup $2.95 b _\nSpaghetti Marinara $17.95 4\nAdd One Meatball we\nAdd Two Meatbal1 ak =\nFettuccine Alfredo $23.95 ° 1a\nAdd Steak pe=\nSmal] Wedge Salad (Dinner) $4.95 4t\nCreme Brulee $4.00 sym\nBaileys $7.00 Y=\nSubtotal $77.80 ia\nTax $9.64\nTotal $83.64 = |: i=\nCome See Us Again! A\n| =",
+ "discount": null,
+ "checksum": "unchecked",
+ "runtime_s": 4.1668008949995965,
+ "rectify_info": {
+  "fallback": false,
+  "quad": [
+   [
+    17.04376220703125,
+    -7.343719482421875
+   ],
+   [
+    736.5187377929688,
+    -29.86871337890625
+   ],
+   [
+    736.5187377929688,
+    1028.80615234375
+   ],
+   [
+    23.66876220703125,
+    999.65625
+   ]
+  ],
+  "method": "paper"
+ }
+}

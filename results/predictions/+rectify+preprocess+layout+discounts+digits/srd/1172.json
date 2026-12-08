@@ -1,0 +1,59 @@
+{
+ "items": [
+  {
+   "name": "GUACAMOLE DIP",
+   "qty": 1,
+   "price": 3.99
+  },
+  {
+   "name": "OLET COKE",
+   "qty": 1,
+   "price": 2.15
+  },
+  {
+   "name": "LUNCH FASI[AS",
+   "qty": 1,
+   "price": 7.75
+  },
+  {
+   "name": "TORTILCAS",
+   "qty": 1,
+   "price": 1.25
+  },
+  {
+   "name": "SOUR GREAM",
+   "qty": 1,
+   "price": 1.25
+  }
+ ],
+ "subtotal": 16.39,
+ "tax": 1.36,
+ "tip": null,
+ "total": 1.15,
+ "raw_text": "Mexican Restaurant\nSt\n305 WA .\nHatthews, 1054\nme) 7 \\\nServer: ccovthunt Station: 10\no A a ‘ —_—\nOrder #. 403593 « Dine In\nTable: 9 Qests: 1\n1 GUACAMOLE DIP 3.99\n1 OLET COKE 2,15\n«\\ LUNCH FASI[AS ; 7.75\n1 TORTILCAS (3) 1.25\n* 1 SOUR GREAM 1.25\nSUB TOTAL. 16.39\nTax t: 1.36\n12/2/2017 11:48:\nTHANX YOU!\na /\nTOTAL: $1.15\n| ») itt ((",
+ "discount": null,
+ "checksum": "fail",
+ "runtime_s": 3.0566237549999187,
+ "rectify_info": {
+  "fallback": false,
+  "quad": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    337.0,
+    0.0
+   ],
+   [
+    337.0,
+    449.0
+   ],
+   [
+    0.0,
+    449.0
+   ]
+  ],
+  "method": "paper+crop"
+ }
+}

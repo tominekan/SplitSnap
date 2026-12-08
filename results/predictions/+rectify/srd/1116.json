@@ -30,9 +30,9 @@
  "tax": null,
  "tip": null,
  "total": 34.12,
- "raw_text": "Villaggio Grille\n4780 Wharf Parkway\nOrange Beach, AL 36561\nPHONE: 251-224-6510\nrder 9862 06/08/19 11:45 AM\nfei. 14 eas 3 Server 156 ie\n| P-VILLAGIO BREEZE 0.01\n| ADD SALAD 3.00\n| LUNCH SEAFOOD PASTA 14,00\n| KID PEPERONI PIZZA 7.00\nJ go ALFREDO 7.00\nSub-total : 31.01\nTax: Salli!\nTotal te 34.12",
+ "raw_text": "Villaggio Grille\n4780 Wharf Parkway\nOrange Beach, AL 36561\nPHONE: 251-224-6510\nrder 9862 06/08/19 11:45 AM\nfebie 14 eas 3 Server 156 a\n| P-VILLAGIO BREEZE 0.01\n| ADD SALAD 3.00\n| LUNCH SEAFOOD PASTA 14,00\n| KID PEPERONI PIZZA 7.00\nJ go ALFREDO 7.00\nSub-total : 31.01\nTax: Sail!\nTotal ame 34.12",
  "checksum": "fail",
- "runtime_s": 0.7102578328922391,
+ "runtime_s": 0.7241817699998592,
  "rectify_info": {
   "fallback": false,
   "quad": [

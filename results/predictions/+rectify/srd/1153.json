@@ -1,7 +1,7 @@
 {
  "items": [
   {
-   "name": "Pinas Cup",
+   "name": "Pina's Cup",
    "qty": 1,
    "price": 14.0
   },
@@ -56,7 +56,7 @@
    "price": 13.0
   },
   {
-   "name": "pbtetal",
+   "name": "pbteal",
    "qty": 1,
    "price": 290.0
   },
@@ -70,9 +70,9 @@
  "tax": null,
  "tip": null,
  "total": null,
- "raw_text": "Gordon Ramsay Steak\nParts Las Vegas\nar Steak\nCheck: 2042367 Yyable: 1-35\nServer: Lonberto Guests: 2\nTern\nRegular\n1 Pinas Cup 14.00\n2 The Orifter 28.00\n14,00\n1 Kobe Beef Slider 18.00\n1 New York 63.00\nJ Aner Kobe Filet 79.00\n1 Lobster Tail 38.00\n1 Potato Puree 12.00\n1 Grlld Asparagus 13.00\n1 Peppercorn 6.00\n1 Pepsi 6.00\n1 Choc Pot De Cren 13.00\npbtetal 290.00\nex 23.49\notal 313,49,",
+ "raw_text": "Gordon Ramsay Steak\nParts Las Vegas\nar Steak\nCheck: 2042367 Y Table: 1-35\nServer: Lonberto Guests: 2\nTern\nRegular\n1 Pina's Cup 14.00\n2 The Orifter 28.00\n14,00\n1 Kobe Beef Slider 18.00\n1 New York 63.00\nJ Aner Kobe Filet 79.00\n1 Lobster Tail 38.00\n1 Potato Puree 12.00\n1 Grlld Asparagus 13.00\n1 Peppercorn 6.00\n1 Pepsi 6.00\n1 Choc Pot De Cren 13.00\npbteal 290.00\nex 23,49\notal. 313.49,",
  "checksum": "unchecked",
- "runtime_s": 0.4280165422242135,
+ "runtime_s": 0.4498472799998581,
  "rectify_info": {
   "fallback": false,
   "quad": [

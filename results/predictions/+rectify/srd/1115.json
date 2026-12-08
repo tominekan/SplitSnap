@@ -4,9 +4,9 @@
  "tax": null,
  "tip": null,
  "total": null,
- "raw_text": "ROS@bud on Rush\n720 North Rush Street\nChicago, IL\n312- 266-6444\nDate: Jul15’17 04:07PM\nCard Type: Visa\nAcct XXXXXXKXXXXX 34 26\nCard Entry: SWIPED\nTrans Type: PURCHASE\nTrans Key: G1G005625257/23\nAuth Code: 190275\nCheck: ies)\nTable: 81/1\nServer: 226 Chelsea\nSubtotal: See. |G\nEd\nTOTAL i es + Sai\nSIGNATURE\nys 18 ROSEBUD’ 7s copy |\nAMERIC\n/tThank You! EXPR",
+ "raw_text": "ROoS@bud on Rush\n720 North Rush Street\nChicago, IL\n312-266-6444\nDate; Jul15¢18 04907PH\nCard Type: Visa\nAcct #4 9 XXXXXXXXXXXX3426\nCard Entry: SWIPED\nTrans Type: PURCHASE\nTrans Key: G1G005625257/23\nAuth Code: 190275\nCheck: 1738\nTable: 81/1\nServer: 226 Chelsea\nSubtotal: See. 1G\nPer\nTOTAL pee een\nSIGNATURE\nTyas 18 ROSEBUD’ 7s copy |\nAMERIC\n/tThank You! EXPR",
  "checksum": "unchecked",
- "runtime_s": 0.9545806248206645,
+ "runtime_s": 0.883079811000016,
  "rectify_info": {
   "fallback": false,
   "quad": [

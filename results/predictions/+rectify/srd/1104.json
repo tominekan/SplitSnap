@@ -4,9 +4,9 @@
  "tax": null,
  "tip": null,
  "total": null,
- "raw_text": "Don Juan Mexican Restaurant\n124 East Park Ave\nLong Beach, NY 11561\n(516) 442-4944\nServer: Recing #8 +~—”—”~—O—«CSSttation: 4",
+ "raw_text": "Don Juan Mexican Restaurant\n124 East Park Ave\nLong Beach, NY 11561\n(516) 442-4944\nServer: Reading §+~—”~—™—«CSStattiorn: 4",
  "checksum": "unchecked",
- "runtime_s": 0.30466537503525615,
+ "runtime_s": 0.3652516680001554,
  "rectify_info": {
   "fallback": false,
   "quad": [

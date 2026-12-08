@@ -1,22 +1,22 @@
 {
  "items": [
   {
-   "name": "Short Stack",
+   "name": "Short Sta ck",
    "qty": 1,
    "price": 7.99
   },
   {
-   "name": "not",
+   "name": "Coffee",
    "qty": 1,
-   "price": 2.99
+   "price": 8.59
   },
   {
-   "name": "NO Sausage",
+   "name": "NO Song ouesadt 1a",
    "qty": 1,
    "price": 13.99
   },
   {
-   "name": "Led SP nach",
+   "name": "Grilled Spinach",
    "qty": 1,
    "price": 80.0
   },
@@ -29,10 +29,10 @@
  "subtotal": null,
  "tax": null,
  "tip": null,
- "total": 59.38,
- "raw_text": "Spiral Diner & 6\n608 E Hickory st”\nDenton, TX 76205\nOrder# 185736\nat In Order\nServer: Sarah A\nte oe oe\neee\nwm me ee\nReal Smooth\nwee nw\na\nShort Stack $7.99\nnot fee $8 59\nreakfast Q $2.99\nNO Sausage | $13.99\nsous Led SP nach 80.00\nSouthern Comfort $10.99\nSubtotal: __. TT aes\nTatal Tax: Pe\nTotal: §59 38\nIrder Balance due: $50.38\nwww.spiraldiner.com\nFollow Us On\nfacebook.com/spiraldiner\ninstagram.com/spiraldiner\nThanks for your business!\nnnn",
+ "total": 50.38,
+ "raw_text": "c— sf - 4\nSpiral Diner & Bak\n608 E Hickory St”\nDenton, TX 76205\nOrder# 185736\nat In Order\nServer: Sarah A\nte oe ee\nee meee\nReal Smooth\n“=. —\nmm een\nCe\nShort Sta $7.99\nCoffee ck $8.59\nreakfast Que .\nNO Song ouesadt 1a $13.99\nGrilled Spinach +80.00\nSouthern Comfort | $10.99\nSubtotal: __ eae 54\nTatal Tax: eo oA\nTotal: $50.38\nIrder Balance due: $50.38\nwww.spiraldiner.com\nFollow Us On\nfacebook.com/spiraldiner\ninstagram.com/spiraldiner\nThanks for your business!\nN Seen",
  "checksum": "fail",
- "runtime_s": 2.0533862500451505,
+ "runtime_s": 2.009512561000065,
  "rectify_info": {
   "fallback": false,
   "quad": [

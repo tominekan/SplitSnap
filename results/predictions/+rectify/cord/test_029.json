@@ -4,9 +4,9 @@
  "tax": null,
  "tip": null,
  "total": null,
- "raw_text": "COLD OCHA\nBCA FROMO\n‘-ABURA UDON SPICY\n!-KAKE UDON\nSKEWERED SHUMAI\nSKEWERED TOFU ROLL\nPURA\nUDON (KIDS)\nPRPBRHPHPHHEE",
+ "raw_text": "COLD OCHA\nBCA FROMO\n‘-4ABURA UDON SPICY\n!-KAKE UDON\nSKEWERED SHUMAI\nSKEWERED TOFU ROLL\nPURA\nUDON (KIDS)\nBPRPBRHPPHEE",
  "checksum": "unchecked",
- "runtime_s": 0.5804675000254065,
+ "runtime_s": 0.7123328409998066,
  "rectify_info": {
   "fallback": false,
   "quad": [

@@ -1,7 +1,7 @@
 {
  "items": [
   {
-   "name": "wiles SHA",
+   "name": "wiles SH",
    "qty": 1,
    "price": 3.0
   }
@@ -10,9 +10,9 @@
  "tax": null,
  "tip": null,
  "total": null,
- "raw_text": "Bar Rua\n32 Claredon Street\nTable #520\nTranst: 201605, Serv: Siecn\nNT/08/2018 OF:40:22 PH souk\n6.00\n1 wiles SHA 3.00\n1 FRESH COO 30\n1 SHELLEISH POT 2D\n1 FISH OAKES cm)\n1 PORTION BREAD LAGE\nFacebook : BAR RUA\nTwitter : @BARRUADUB\nREVIEW / TRIPADVISOR\n<-REPRINTED->\n_",
+ "raw_text": "Bar Rua\n32 Claredon Street\nTable #520\nTranst: 201605, Serv: Siecn\n7/08/2018 OF:40:22 PH staat\n6.80\n1 wiles SH 3.00\n1 FRESH CoO 30\n1 SHELLEISH POT 2D\n1 FISH OAKES 130\n1 PORTION BREAD LAGE\nFacebook : BAR RUA\nTwitter : @BARRUADUB\nREVIEW / TRIPADVISOR\n<-REPRINTED->\n_",
  "checksum": "unchecked",
- "runtime_s": 0.38923533307388425,
+ "runtime_s": 0.3470817520003493,
  "rectify_info": {
   "fallback": false,
   "quad": [

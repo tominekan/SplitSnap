@@ -25,9 +25,9 @@
  "tax": null,
  "tip": null,
  "total": null,
- "raw_text": "MOD Pizza\n26902 92nd Ave NW\nSuite A\nStanwood, WA.'98292\nPhone 360.205 9680\n5/19/2019 4:06:54 PH\nOrder Id: Be HNEACCH\n#77 - HER (\nDraft Beer (2 @ 4.97) $9.94\nFountain Drink (160z) $2.17\nMOD Pizza $8.67\nMini MOD $6.67\nSub Total $27 45\nSales Tax\n(rder Total Ri ag\ny'1se\n' $23. 99\nltp\n+t $3.5",
+ "raw_text": "MQD Pizza\n26902 92nd Ave NW\nSuite A\nStanwood, WA ‘98292\nPhone 360.205 9680\n5/19/2019 4:06:54 PM\nOrder Id: Be NGAGE\n#77 - HER (\nDraft Beer (2 @ 4.97) $9.94\nFountain Drink (160z) $2.17\nMOD Pizza $8.67\nMini MOD $6.67\nSub Total $27 45\nSales Tax\n(rder Total Ri a3\ny'sa\n' $23 99\nL1p\n+t $35\n“qiqh seesssnerte#3300 9",
  "checksum": "unchecked",
- "runtime_s": 0.7109296249691397,
+ "runtime_s": 0.7104729340001086,
  "rectify_info": {
   "fallback": false,
   "quad": [

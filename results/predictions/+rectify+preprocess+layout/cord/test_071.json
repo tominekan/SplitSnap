@@ -3,10 +3,10 @@
   {
    "name": "Cuka Apel Tetes",
    "qty": 1,
-   "price": 199000.0
+   "price": 198000.0
   },
   {
-   "name": "Tuna",
+   "name": "Tunal",
    "qty": 1,
    "price": 200200.0
   },
@@ -16,13 +16,13 @@
    "price": 22000.0
   }
  ],
- "subtotal": 1981000.0,
+ "subtotal": 1981600.0,
  "tax": null,
  "tip": null,
  "total": null,
- "raw_text": "nl \\ meelhrwwrey Neth eee ney coor ody\nmeee\nCuka Apel Tetes 1\n198000 199000\nSub Total 1981000\nTuna 200200\n<ombalian 22000\n_____\n_\nTerr rereyerverereery eevee uye TY oo",
+ "raw_text": "lV bare tween te mea\nmeee\nCuka Apel Tetes 1\n198000 198000\nSub Total! 1981600\nTunal 200200\n<ombalian 22000\nEET\nee\nTerre reeeeyereveree eV evurVUTT UY ou”",
  "checksum": "unchecked",
- "runtime_s": 3.8212923749815673,
+ "runtime_s": 2.6760761550003735,
  "rectify_info": {
   "fallback": false,
   "quad": [

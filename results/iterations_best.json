@@ -1,0 +1,5 @@
+{
+ "digit_conf": null,
+ "rectify": "v2@85",
+ "chosen_on": "CORD validation + SRD validation, mean item F1 (src/dev/iterations_dev.py)"
+}

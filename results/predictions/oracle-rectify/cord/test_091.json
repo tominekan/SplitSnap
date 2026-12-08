@@ -10,9 +10,9 @@
  "tax": null,
  "tip": null,
  "total": null,
- "raw_text": "MAL Am\n- ay\nore\nsnes\n1 BAKSO BNGKS 6. 000\n8 GORENGAN -6, 000\nTL -21,006\nCASH “30,\ncs 78,",
+ "raw_text": "1 BAKSO BNGKS 15, 600\n8 GORENGAN +6, 000\nTL -21,006\nCASH 30,\ncs",
  "checksum": "unchecked",
- "runtime_s": 0.2683778752107173,
+ "runtime_s": 0.22764138299976366,
  "rectify_info": {
   "fallback": false,
   "quad": [

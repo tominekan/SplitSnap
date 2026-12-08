@@ -1,0 +1,49 @@
+{
+ "items": [
+  {
+   "name": "Db] Qtr Chees",
+   "qty": 1,
+   "price": 5.99
+  },
+  {
+   "name": "ADD Leaf Lettics",
+   "qty": 1,
+   "price": 0.25
+  },
+  {
+   "name": "ADD Mac Sauce",
+   "qty": 1,
+   "price": 0.4
+  }
+ ],
+ "subtotal": 6.64,
+ "tax": 0.63,
+ "tip": null,
+ "total": 7.27,
+ "raw_text": "McDonald’: %e3 aract 43100\n1617 N ESSTy AvEN_=\nLOS ANGELES, 0% 3! 323-1353\nTELH 23) 4 7907\n—— K3# 2 wT #2013 03:08 PM\nSidel Order 97\n1 Db] Qtr Chees: 5.99 |\na Special] Requa: t ta )\nADD Leaf Lettics 0.25\n| ADD Mac Sauce 0.40 |\nSubtota | 6.64\nTax 0.63\nTake-Out Total 7.27\nCashless 7.27 :\nChange 0.00 Me\nBe\nMER# 439206 on ve\nCARD T'SSUER At ).NTH 7\nBOW DEBIT CARD & fk: ssh baste\nTRANSACTION AMI. h T 1.27\nCHIP RIEAD\nAUTHORIZATION ChE: =~ 212 341\nSEQ# 039988\nAID: ADO0000004: 2.1:\nMcDonald’s now avait ai 3 an JberEATs",
+ "discount": null,
+ "checksum": "pass",
+ "runtime_s": 5.078652398000031,
+ "rectify_info": {
+  "fallback": false,
+  "quad": [
+   [
+    -22.0687255859375,
+    -29.96246337890625
+   ],
+   [
+    763.65625,
+    -29.96246337890625
+   ],
+   [
+    702.7062377929688,
+    1028.71240234375
+   ],
+   [
+    26.956268310546875,
+    1028.71240234375
+   ]
+  ],
+  "method": "paper"
+ }
+}

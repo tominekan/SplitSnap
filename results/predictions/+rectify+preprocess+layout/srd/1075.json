@@ -1,18 +1,18 @@
 {
  "items": [
   {
-   "name": "FXN DIET BIRCH",
+   "name": "FULL BOX",
    "qty": 1,
-   "price": 4.5
+   "price": 12.0
   }
  ],
- "subtotal": 12.09,
+ "subtotal": 13.5,
  "tax": null,
  "tip": null,
  "total": null,
- "raw_text": "SmokeBoxBBa\n2361 whitney Ave\nHamden, CT 06518\n203 909 6545\nORDER# 39\nCash\nCASHIER #\n5/22/2014 2:00:48 PM GUESTS 1\n; FXN DIET BIRCH «4,50\n1 FULL BOX ie\nSUBTOTAL: 12.09\nTAX: O38\nSERVER T#O000074 --------.--\nTOTAL:\nTHANK YOU!!",
+ "raw_text": "SmokeBoxBBa\n2361 whitney Ave\nHamden, CT 06518\n203 909 6545\nORDER# 39\nCash\nCASHIER #\n5/22/2014 2:00:48 PM GUESTS 1\n; FXN DIET BIRCH «i,\n1 FULL BOX 12.00\nSUBTOTAL : 13.50\nTAX: 0.86\nSERVER T#O000074 -----------\nTOTAL:\nTHANK YOU!!",
  "checksum": "unchecked",
- "runtime_s": 2.2147312918677926,
+ "runtime_s": 1.6111875870001313,
  "rectify_info": {
   "fallback": false,
   "quad": [

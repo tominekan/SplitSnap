@@ -1,0 +1,64 @@
+{
+ "items": [
+  {
+   "name": "Tctal",
+   "qty": 1,
+   "price": 20.62
+  },
+  {
+   "name": "Coke",
+   "qty": 1,
+   "price": 2.29
+  },
+  {
+   "name": "Db] Stack Cheeseturger",
+   "qty": 1,
+   "price": 8.99
+  },
+  {
+   "name": "Bacon",
+   "qty": 1,
+   "price": 0.99
+  },
+  {
+   "name": "Jax",
+   "qty": 1,
+   "price": 0.86
+  },
+  {
+   "name": "Tctal",
+   "qty": 1,
+   "price": 13.13
+  }
+ ],
+ "subtotal": 19.27,
+ "tax": 1.35,
+ "tip": null,
+ "total": 33.75,
+ "raw_text": "Amici Conyers\n1805 Parker RD gu;\nC5 Parkeuit? 6110\n(878) 80-2005\nServer: Nicole\nTable 52/1 8/10/2018\nGuests: 2 “soo,\nSeat 1\nEEE ERRREREPPEET ERS ttre\n+\nCoke\nMargherita Calzcne 433\nSide Caesar 499\nSubtctal 19.27\nTax 1.35\nTctal 20.62\nSeat 2\nPETE eS STITT SETI TTE TATE STITT Le TTT eRe T TTT\nCoke 2.29\nDb] Stack Cheeseturger 8,99\nBacon 0.99\nSubtctal 12,27\nJax 0.86\nTctal 13.13\ni\nSubtotal 31.54\nTotal 3.75\n33.75\nBalance Due\nThank you for dining with us!\nSUGGESTED GRATUITY:\nA",
+ "discount": null,
+ "checksum": "fail",
+ "runtime_s": 4.3985869470000125,
+ "rectify_info": {
+  "fallback": false,
+  "quad": [
+   [
+    0.0,
+    35.35003662109375
+   ],
+   [
+    749.0,
+    0.0
+   ],
+   [
+    749.0,
+    999.0
+   ],
+   [
+    46.768768310546875,
+    999.0
+   ]
+  ],
+  "method": "paper"
+ }
+}

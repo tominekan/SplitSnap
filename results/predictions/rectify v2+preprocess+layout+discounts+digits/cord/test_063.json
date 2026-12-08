@@ -1,0 +1,39 @@
+{
+ "items": [
+  {
+   "name": "Kopi Susu Kampung. x2",
+   "qty": 1,
+   "price": 38006.0
+  }
+ ],
+ "subtotal": 57000.0,
+ "tax": null,
+ "tip": null,
+ "total": null,
+ "raw_text": "wenn me ewe ee we ewe Re Be me ew wwe Hew meee eee\nwe wt ew tee we we RM we we ww Ee RB eww eee ewe Ee mew eee\nKopi Susu Kampung. xl 19.00\nIce\nKopi Susu Kampung Less Ice 0\nKopi Susu Kampung. x2 38.00C\nIce\nSubtotal == (ast 57.000\nlotal = tti(‘isS & 57.000\nCash 60.000\nChange * 3.000\nam |",
+ "discount": null,
+ "checksum": "unchecked",
+ "runtime_s": 3.836820222999904,
+ "rectify_info": {
+  "fallback": false,
+  "quad": [
+   [
+    -21.62811279296875,
+    696.656005859375
+   ],
+   [
+    721.921630859375,
+    696.656005859375
+   ],
+   [
+    763.21044921875,
+    1295.343994140625
+   ],
+   [
+    -21.62811279296875,
+    1295.343994140625
+   ]
+  ],
+  "method": "hough"
+ }
+}

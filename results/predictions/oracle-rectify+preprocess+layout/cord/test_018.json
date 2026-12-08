@@ -1,7 +1,7 @@
 {
  "items": [
   {
-   "name": "Propolis Cair t",
+   "name": "Propolis Car t",
    "qty": 1,
    "price": 186000.0
   },
@@ -11,13 +11,13 @@
    "price": 16000.0
   }
  ],
- "subtotal": 456000.0,
+ "subtotal": 4156000.0,
  "tax": null,
  "tip": null,
  "total": null,
- "raw_text": "Propolis Cair 4 t\n156000 186000\nSub Total 456000\nTunal 16000\neee LCL a Nm\nKembalan Rp 0",
+ "raw_text": "Propolis Car 4 t\n156000 186000\nSub Total 4156000\nTunal 16000\ncetttte 5 aeceeibtasAMAAAAAALcNLASALELEORRNDAMAER A AA SAA AA\nKembalian Rp 0",
  "checksum": "unchecked",
- "runtime_s": 1.781183416955173,
+ "runtime_s": 1.0174104390000593,
  "rectify_info": {
   "fallback": true,
   "quad": null,

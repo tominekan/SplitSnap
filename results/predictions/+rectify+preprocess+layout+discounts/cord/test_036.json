@@ -1,0 +1,39 @@
+{
+ "items": [
+  {
+   "name": "Tatal",
+   "qty": 1,
+   "price": 0.0
+  }
+ ],
+ "subtotal": null,
+ "tax": null,
+ "tip": null,
+ "total": null,
+ "raw_text": "r\n1 SEL Cnspy Chicken #0 000\n0\n1 -Sedang\nITEMS :1 a5 800\n0,000\nTatal\nPay Gash 100,000 Change 60,000\nee BAAS RES aa T AES a\n_ Rms 2 a\nron ee SeeE\n—_e -\nom. _\n“NAA,",
+ "discount": null,
+ "checksum": "unchecked",
+ "runtime_s": 9.374194830000079,
+ "rectify_info": {
+  "fallback": false,
+  "quad": [
+   [
+    0.0,
+    68.3009033203125
+   ],
+   [
+    2303.0,
+    68.3009033203125
+   ],
+   [
+    2303.0,
+    3606.835205078125
+   ],
+   [
+    0.0,
+    3606.835205078125
+   ]
+  ],
+  "method": "paper+crop"
+ }
+}

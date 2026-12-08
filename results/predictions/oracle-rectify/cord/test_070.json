@@ -26,7 +26,7 @@
    "price": 163000.0
   },
   {
-   "name": "BIHUN GORENG dJ",
+   "name": "BIHUN GORENS dd",
    "qty": 1,
    "price": 116000.0
   },
@@ -39,6 +39,11 @@
    "name": "NASI PUTIH 16,000",
    "qty": 1,
    "price": 70000.0
+  },
+  {
+   "name": "FOOD",
+   "qty": 1,
+   "price": 1213000.0
   },
   {
    "name": "BEVERAGES",
@@ -60,9 +65,9 @@
  "tax": null,
  "tip": null,
  "total": null,
- "raw_text": "UDANG RE 216,000 432,000\n=SLARGEX==\nAYM GR JUN NJAN 108,000\n=XMEDIUME=\nSAPO TH SEAFOOD 172 5000\n=tLARGEF==\nPOCAI 3 111,000 222,000\n=kMEDIUMX=\nGURAME FILLET M 163,000\nASAM MANIS\nBIHUN GORENG dJ 116,000\n=%LARGE%=\nICED TEA 12, 000 40,000\nNASI PUTIH 16,000 70,000\nFOOD 1,213, 000\nBEVERAGES ~ \"60,000\nOTHERS 70,000\nSUBTOTAL 1,343,000\nSERVICE CHARGE 80, 580\nTax 10% 142,358.\nDU 1,565,758",
+ "raw_text": "UDANG RE 216,000 432,000\n=SLARGEX==\nAYM GR JUN NJAN 108,000\n=XMEDIUME= ;\nSAPO TH SEAFOOD 172 5000\n=tLARGEF==\nPOCAI 3 111,000 222,000\n=kMEDIUMX=\nGURAME FILLET M 163,000\nASAM MANIS\nBIHUN GORENS dd 116,000\n=%LARGE%=\nICED TEA 12, 000 40,000\nNASI PUTIH 16,000 70,000\nFOOD 1,213,000\nBEVERAGES ~ \"60,000\nOTHERS 70,000\nSUBTOTAL 1,343,000\nSERVICE CHARGE 80, 580\nTax 10% 142,358.\nDU 1,565,758",
  "checksum": "unchecked",
- "runtime_s": 0.8745287512429059,
+ "runtime_s": 0.9248407809998298,
  "rectify_info": {
   "fallback": false,
   "quad": [

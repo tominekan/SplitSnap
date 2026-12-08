@@ -15,9 +15,9 @@
  "tax": 0.83,
  "tip": null,
  "total": 9.58,
- "raw_text": "CAFE PARISIEN LARCHMONT LLC\n242 N LARCHMONT BLVD\nLOS ANGELES, CA 90004\n(310) 815-8222\nDine In\nServer. Kimberly L. Jan 24, 2019\nReceipt. YWG5S 10:29 AM\nTable: 36\n——_—EElEl EEE rr\nitem(s)\nCROISSANT AUX RAISINS $4.00\nCappucino $4.75\nSubtotal $8.75\nSales Tax (9.5%) $0.83\nTotal $9.58\nCustomer Copy\ness",
+ "raw_text": "CAFE PARISIEN LARCHMONT LLC\n242 NLARCHMONT BLVD\nLOS ANGELES, CA 90004\n(310) 815-8222\nDine In\nServer. Kimberly L. Jan 24, 2019\nReceipt. YWG5 10:29 AM\nTable: 36\n_—lrr llr EEE re\nitem(s)\nCROISSANT AUX RAISINS $4.00\nCappucino $4.75\nSubtotal $8.75\nSales Tax (9.5%) $0.83\nTotal $9.58\nCustomer Copy\nsss",
  "checksum": "pass",
- "runtime_s": 2.6579943341203034,
+ "runtime_s": 1.7626565999996728,
  "rectify_info": {
   "fallback": false,
   "quad": [

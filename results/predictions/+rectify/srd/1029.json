@@ -4,9 +4,9 @@
  "tax": null,
  "tip": null,
  "total": null,
- "raw_text": "RINCON MEXICANO\n99 BROADWAY\nSOMERVILLE, MA 02145\n6179661387\nORDER: 45\nDine In\nCashier: LORENZO REYES\n09-May-2017 7:19:46P\nArroz\nTaco De Pescado\n74\nZi\n2 Taco Tuesday Pollo\n1 Taco D Carne Asada\n1 Taco D Chorizo\n1\n1\n1\n1\n1\nTaco Tuesday Pastor\nHorchata\nTaco Tuesday Pollo\nTaco D Cochinita\nTaco D Carnitas\nSubtotal\nTax\nTotal\nOrder 7JTOG77X6ANR8",
+ "raw_text": "RINCON MEXICANO\n99 BROADWAY\nSOMERVILLE, MA 02145\n6179661387\nORDER: 45\nDine In\nCashier: LORENZO REYES\n09-May-2017 7:19:46P\nArroz\nTaco De Pescado\n74\n2\n2 Taco Tuesday Pollo\n1 Taco D Carne Asada\n1 Taco D Chorizo\n1\n1\n1\n1\n1\nTaco Tuesday Pastor\nHorchata\nTaco Tuesday Pollo\nTaco D Cochinita\nTaco D Carnitas\nSubtotal\nTax\nTotal\nOrder 7JTOG77X6ANR8",
  "checksum": "unchecked",
- "runtime_s": 0.6913386669475585,
+ "runtime_s": 0.791080207999812,
  "rectify_info": {
   "fallback": false,
   "quad": [

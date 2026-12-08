@@ -1,23 +1,23 @@
 {
  "items": [
   {
-   "name": "ASo TA",
+   "name": "Miso TAU",
    "qty": 1,
-   "price": 435181.0
+   "price": 43161.0
   },
   {
-   "name": "CS Jw",
+   "name": "CS aw",
    "qty": 1,
    "price": 13000.0
   }
  ],
  "subtotal": null,
- "tax": null,
+ "tax": 5118.0,
  "tip": null,
  "total": null,
- "raw_text": "ASo TA? 1 43,161 435.181\nCS Jw. 1 15,059 13.000\nTOTEL M5181 >\nTAX 100.0 ' 5.118 &\nRYO TOT WIN\nTUNAI (> GN\n= ea",
+ "raw_text": "Miso TAU 1 43.161 A5.18\\\nCS aw. 115.09) 13,000\nTOTAL . BS .1GL >\nTAX 100.\" 5.118\nRYO TOT nan S\nTUNA (™ GN\n——— TT\nnee a",
  "checksum": "unchecked",
- "runtime_s": 13.983795166946948,
+ "runtime_s": 3.102343782999924,
  "rectify_info": {
   "fallback": null,
   "quad": null

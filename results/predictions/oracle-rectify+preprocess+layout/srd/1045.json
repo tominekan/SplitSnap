@@ -1,18 +1,18 @@
 {
  "items": [
   {
-   "name": "Steak Greese ty Holle",
+   "name": "Steak Greese tay Malls",
    "qty": 1,
    "price": 4.49
   }
  ],
  "subtotal": 0.6,
- "tax": null,
+ "tax": 0.0,
  "tip": null,
  "total": 22.03,
- "raw_text": "UM's RES (AURANS\nar is aud brow m4\nPeet sO.\nWalk_In\nGroay, }\nSe “Ug pa IS tbs 347\nVurnss -\nSteak Greese ty Holle (2) 4.49\n4 Wings « Fe bt nes 720\nMunbos\n\\ 4 Wings +: Fier nw tet nee 720\nPhang S\n\"KA sauce tl\nDomenic cb bee 189\nFood Subtoiak 20.°°8\nEev Subtotal 0.60\nX Be : Tax 0.CO\nTotal: 22.03\nRecewed: 2203\nChange 0.00\nPAID Cash\nWtrssanh Veo",
+ "raw_text": "A\nY en = “~\n1. UM'S RES TAURAN;\ntr aunt Brow m4\n1 Ob s0c..\nSona Shh 347\nSun, (18 ob Nts 346\nVurns .\nSteak Greese tay Malls (2) 4.49\n4 Wangp fre tit os 720\nMunbos\n\\ 4 Wings v Fre nthe ned 720\nPaannsS ¢°\nHet sauce\nbomen cr aber 189\nFood Subtoiah 20..°8\nEiev Subtotal 0.60\nFood Tax 125\n\\ Bu > Tax 0.00\nTotal: 22.03\nRecewed: 2203\nChange 0.09\nPAID Cash\nWRosanat Vou",
  "checksum": "fail",
- "runtime_s": 1.7856386250350624,
+ "runtime_s": 1.1053394099999423,
  "rectify_info": {
   "fallback": false,
   "quad": [

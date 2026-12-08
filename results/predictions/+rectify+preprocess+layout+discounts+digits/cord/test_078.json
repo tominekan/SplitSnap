@@ -1,0 +1,49 @@
+{
+ "items": [
+  {
+   "name": "Lemon Tea (L",
+   "qty": 1,
+   "price": 25000.0
+  },
+  {
+   "name": "Extra Jelly Lychee",
+   "qty": 1,
+   "price": 5000.0
+  },
+  {
+   "name": "ASH",
+   "qty": 1,
+   "price": 30000.0
+  }
+ ],
+ "subtotal": null,
+ "tax": null,
+ "tip": null,
+ "total": null,
+ "raw_text": "UD RP OS ER Sie EE ED EW UD OW NS ee FEY ERE GW GED EG) GEN UE GET NE OED tt eH AD Pie FEE GON Ge te a ID GN EY Be GD ee OY OEE EE OD\n1 Lemon Tea (L) 25. 000\n1 Extra Jelly Lychee 5. 000\nTOTAL 40, 000\nASH 30. 000\nCHANGED 0",
+ "discount": null,
+ "checksum": "unchecked",
+ "runtime_s": 10.174380833999976,
+ "rectify_info": {
+  "fallback": false,
+  "quad": [
+   [
+    455.37286376953125,
+    0.0
+   ],
+   [
+    2303.0,
+    0.0
+   ],
+   [
+    2303.0,
+    2740.787109375
+   ],
+   [
+    455.37286376953125,
+    2740.787109375
+   ]
+  ],
+  "method": "paper+crop"
+ }
+}

@@ -4,9 +4,9 @@
  "tax": null,
  "tip": null,
  "total": null,
- "raw_text": "flue Bear Tavern\n216 {ith Street\n(215)922-3427\nwww bluebeartavern - com\nCheck #: 00225\npate; 01/13/2012 10:16 PM Check :\nStation: Pos3\nGuests: 1\n\\ Crimini\n\\ Salami\n\\ Olives\n1 Lrg Clams\\mussels\n4 Reg Ketel One\n1 House Cab\nSub Tota}\nily Liauer Tax\nPhilly Pe Seles 7\nTOTAL\n= g\nServer: Srcre",
+ "raw_text": "flue Bear Tavern\n216 § {1th Street\n(215)922-3427\nwww bluebeartavern - com\nCheck #: 00225\npate; 01/13/2012 10:16 PM Check z :\nServer: {rcre\nStation: Pos3\nGuests: |\n\\ Crimini\n\\ Salami\n\\ Olives\n1 Lrg Clams\\mussels\n4 Reg Ketel One\n1 House Cab\nSub Tota]\nPhilly Liquor Tax\nPhil}y Pa Sales 7\nTOTAL",
  "checksum": "unchecked",
- "runtime_s": 0.6260607501026243,
+ "runtime_s": 0.869088668999666,
  "rectify_info": {
   "fallback": false,
   "quad": [

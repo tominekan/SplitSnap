@@ -1,28 +1,18 @@
 {
  "items": [
   {
-   "name": "RED Veggte",
+   "name": "V RED Vegote",
    "qty": 1,
    "price": 27.0
-  },
-  {
-   "name": "Sales ee",
-   "qty": 1,
-   "price": 2.57
-  },
-  {
-   "name": "rarereaRO",
-   "qty": 1,
-   "price": 52.47
   }
  ],
  "subtotal": 49.59,
  "tax": null,
  "tip": null,
  "total": null,
- "raw_text": "alg Ne\nFamily Restaurant\n/3/19 8:14 PH\nGARMIN. Table:10 checks 137\n3 Pres Glass 07.50 $22 50.\n\"RED Veggte €27.000 £27.00\nSub-Total $49.59\nSales ee _ 2.57\nTotal bia\nrarereaRO ##86170 ; $52.47\nArount Due $).00\nCharge Receipt\nServer NO.\nTahlia hin in\n1",
+ "raw_text": "FMA\nFamily Restaurant\n/3/19 8:44 PA\nCARWIND. Table:10 chek. 137\n3 Pres Glass ¢7.50 po $22 50.\nV RED Vegote €27.000 £27.00\nSb-Total $49.59\nSales TeX. eal\nTotal saa\nbASTERCARD #086170 $82.47\nArcunt Que $).00\nCharge Receiot\nServer uO.\nTahlia hin in\n|",
  "checksum": "unchecked",
- "runtime_s": 1.0683461669832468,
+ "runtime_s": 0.9348204550001356,
  "rectify_info": {
   "fallback": false,
   "quad": [

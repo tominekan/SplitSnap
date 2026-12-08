@@ -15,9 +15,9 @@
  "tax": null,
  "tip": null,
  "total": 22.03,
- "raw_text": "YUms RES AURANT\nWalk_in\ngH19 1 347\nnemmaee Hat Ha 1.89\n20.78\n0.00\n1.25\nBe 9.00\nTotal: 22.03\nRecoived: 2203\nChange, 0.09\nPAID Cash\n1\niv —",
+ "raw_text": "UMS RE STAURANT\nWalk_in\ngi19 1 347\nnemmaee Hat Ha 1.89\n20.78\n0.00\n1.25\nBe 9.00\nTotal: 22.03\nRecoived: 2203\nChange, 0.09\nPAID Cash\n1\nar —",
  "checksum": "fail",
- "runtime_s": 0.26643416727893054,
+ "runtime_s": 0.27765735699995275,
  "rectify_info": {
   "fallback": false,
   "quad": [

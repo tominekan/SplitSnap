@@ -4,9 +4,9 @@
  "tax": null,
  "tip": null,
  "total": null,
- "raw_text": "Total Tay Included:\n‘otal:\nCustomer Paid Cash:\nCustomer Change:",
+ "raw_text": "Total Tay Included:\n‘otal:\nCustomer Paid Casn:\nCustomer Change:",
  "checksum": "unchecked",
- "runtime_s": 1.1656337091699243,
+ "runtime_s": 1.146635422999907,
  "rectify_info": {
   "fallback": false,
   "quad": [

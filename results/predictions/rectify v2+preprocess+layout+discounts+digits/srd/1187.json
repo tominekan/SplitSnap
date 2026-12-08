@@ -1,0 +1,49 @@
+{
+ "items": [
+  {
+   "name": "Breakfast Quesadilla",
+   "qty": 1,
+   "price": 13.99
+  },
+  {
+   "name": "Grilled Spinach",
+   "qty": 1,
+   "price": 1.98
+  },
+  {
+   "name": "Southern Comfort",
+   "qty": 1,
+   "price": 10.99
+  }
+ ],
+ "subtotal": 46.54,
+ "tax": 3.84,
+ "tip": null,
+ "total": 50.38,
+ "raw_text": "swe fh LE\nSpiral Diner @ Bakery\n7 608 E Hickory St\nmy\nDenton, TX 76205\nOrders 165736\nEat In Order\nServer: Sarah A\nReal Smooth\nShort Stack on eg\nBreakfast Quesadilla $13.99\nNO Sausage . +$0 00\nGrilled Spinach +$1.98\nSouthern Comfort $10.99\nSubtotal: _— $46 54\nTotal Tax: $3.84\nee\nAO at an me ced dO ie sa OP OO meh a me Atel Oe me Om ome me\nTotal: $50.38\nOrder Balance due:\nwaw.sptraldiner.com\nFollow Us On\nfacebook.com/spiraldiner\ninstagram.com/spiraldiner\n' Thanks for your business!",
+ "discount": null,
+ "checksum": "fail",
+ "runtime_s": 3.9391008409997994,
+ "rectify_info": {
+  "fallback": false,
+  "quad": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    1023.0,
+    0.0
+   ],
+   [
+    1023.0,
+    1293.482421875
+   ],
+   [
+    0.0,
+    1293.482421875
+   ]
+  ],
+  "method": "paper+crop"
+ }
+}

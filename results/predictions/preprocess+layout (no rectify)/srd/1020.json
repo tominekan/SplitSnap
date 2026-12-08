@@ -1,12 +1,12 @@
 {
  "items": [
   {
-   "name": "Deccan Special Biryani",
-   "qty": 1,
+   "name": "rice",
+   "qty": 2,
    "price": 3.98
   },
   {
-   "name": "rice",
+   "name": "Deccan Special Biryani",
    "qty": 1,
    "price": 14.99
   },
@@ -14,15 +14,20 @@
    "name": "Online Offer",
    "qty": 1,
    "price": 8.99
+  },
+  {
+   "name": "ORDER TOoTAr",
+   "qty": 1,
+   "price": 38.93
   }
  ],
  "subtotal": 35.95,
  "tax": 2.98,
  "tip": null,
- "total": 38.93,
- "raw_text": "Deccan Spice\n771 Newark Avenue\nJersey City Local, NU 07306\n(201) 604-1772\nServer: Com Station: 6\nOrder #: 80110 rs\nine In\nTable: 2. _ Guests: 6\nVDal Fry mes\n1 Paneer Butter Masala 12°58\n2 rice 3.98\n1 Deccan Special Biryani 14,99\n1 rice 33\nOnline Offer (8.99)\nSUB TOTAL: 35.95\nTax 1: 2.98\nORDER TOTAL: 38.93 ip\n18% TIPS: 8.09\nTOTAL: qH1.02\n7/26/2019 10:56:49 PM\niF pyeritetreritriicertirotrrreriit series\n}, No returns or cancellations accepted once order\npe is placed. Exchange only for faulty items ONLY.\nHAEEERAEEKALETE EEEEEAEREEREREEESEREER ESE\nPATON",
+ "total": 1.02,
+ "raw_text": "Deccan Spice\nler ye, qewark Avenue\nversey City Local, NJ 07306\n(201) 604-1779\nServer: Com Station: 6\nOrder #: 80110 ie,\nDine In\nTable: 2. Guests: 6\nVDal Fry\n| Paneer Butter Masala 12°55\n2 rice 3.98\n1 Deccan Special Biryani 14,99\n1 rice se\nOnline Offer (8.99)\nSUB TOTAL: 35.95\nTax 1: 2,98\nORDER TOoTAr - 38.93 ?\n18% TIPS: 8.09 ”\nTOTAL: $1.02\n7/26/2019 10:56:49 PM\niF pyeritetreritriicertirotrireriitt erie st\n}, No returns or cancellations accepted once order\npe is placed. Exchange only for faulty items ONLY.\nHREEERAEEKELETE EEEEAEREEREREEE SERRE ER ESE\n| AND",
  "checksum": "fail",
- "runtime_s": 6.436524748802185,
+ "runtime_s": 2.484609811999917,
  "rectify_info": {
   "fallback": null,
   "quad": null

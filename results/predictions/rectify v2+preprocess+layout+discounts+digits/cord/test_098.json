@@ -1,0 +1,49 @@
+{
+ "items": [
+  {
+   "name": "Taste/R PEPPER MEATBALL PAS",
+   "qty": 4,
+   "price": 79000.0
+  },
+  {
+   "name": "a4 SERVIC FARL GREY MILK TEA",
+   "qty": 1,
+   "price": 59000.0
+  },
+  {
+   "name": "Prompt",
+   "qty": 1,
+   "price": 29790.0
+  }
+ ],
+ "subtotal": null,
+ "tax": null,
+ "tip": null,
+ "total": null,
+ "raw_text": "eae,\n— ss = . Ro\nVignes\nFOOD\n- Taste/Ras oo) Me oe ue a od . ee ‘ul Wess\n4] “‘BEVERA\n4 Quality/\n5 Presenta\n4 Taste/R we tre eS SESS SSS SES st.\ni ° 1 BLACK PEPPER MEATBALL PAS 79,000\na4 1 TRUFFLE CREAM fT ,QO00\n| SERVIC 1 FARL GREY MILK TEA 59 ,000\n“A Friendlin SUBTTL 218 ed\nService Charge 6% \\2 SOK\nPrompt TAX 10% 29790\n“q Attentiv ee eee ee Wee wee\nTime/W TOTAL 2 50, B90\nOTHERS | -\nCleanline\nAmbiance\nValue for | oo",
+ "discount": null,
+ "checksum": "unchecked",
+ "runtime_s": 6.753589766000005,
+ "rectify_info": {
+  "fallback": false,
+  "quad": [
+   [
+    124.12158203125,
+    364.7872314453125
+   ],
+   [
+    1717.0047607421875,
+    364.7872314453125
+   ],
+   [
+    1717.0047607421875,
+    2047.0
+   ],
+   [
+    124.12158203125,
+    2047.0
+   ]
+  ],
+  "method": "paper+crop"
+ }
+}

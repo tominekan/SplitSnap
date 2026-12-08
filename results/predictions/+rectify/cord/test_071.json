@@ -1,23 +1,12 @@
 {
- "items": [
-  {
-   "name": "Cuka Apel Tetes 1",
-   "qty": 1,
-   "price": 499000.0
-  },
-  {
-   "name": "Tunal",
-   "qty": 1,
-   "price": 200200.0
-  }
- ],
- "subtotal": 198000.0,
+ "items": [],
+ "subtotal": null,
  "tax": null,
  "tip": null,
  "total": null,
- "raw_text": "Cuka Apel Tetes 1 499000\n498000\nSub Total 198000\nTunal 200200\n22000",
+ "raw_text": "Cuka Apel Tetes 1\n198000\nSub Total\nTunai\nKembalian\n499000\n498000\n200200",
  "checksum": "unchecked",
- "runtime_s": 0.3482940422836691,
+ "runtime_s": 0.4954281010000159,
  "rectify_info": {
   "fallback": false,
   "quad": [

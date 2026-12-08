@@ -16,12 +16,12 @@
    "price": 7.75
   },
   {
-   "name": "TORTILLAS",
+   "name": "TORTILCAS",
    "qty": 1,
    "price": 1.25
   },
   {
-   "name": "SOUR GREAM",
+   "name": "SOUR CREAM",
    "qty": 1,
    "price": 1.25
   },
@@ -35,9 +35,9 @@
  "tax": null,
  "tip": null,
  "total": null,
- "raw_text": "30:\nHat theus i) 105 \\\nSeryer: et Station: 10\norder Y 403503 \\, Dine In\nTable: 9 Guests: 1\n1 GUACAMOLE DIP 3.99\n1 OLET COKE 2,15\n< \\ LUNCH FAJITAS \\ 7.75\n1 TORTILLAS (3) 1.25\n1 SOUR GREAM 1.25\nSUB TOTAL; 16.39\nJax f: 1.36\nTOTAL: si.\n\\ ») tet ‘\n12/2/2017 11:48:28/4AM ,\nTHANK YoU! ’\nweno",
+ "raw_text": "30\nStation: 10\nSeryer: vid\norder ne 403503 \\, Dine In\nTable: 9 Guests: 1\n1 GUACAMOLE DIP 3.99\n1 OLET COKE 2.15\n<1 LUNCH FAJITAS / 7.75\n1 TORTILCAS (3) 1.25\n7? SOUR CREAM 1.25\nSUB TOTAL: 16.39\nJax f: 1.36\nTOTAL: $1.5\nA\n» Ticket f: 1 ‘i\n| 12/2/2017 11:48:28/4AM,\nTHANK YoU! ’\nwenn",
  "checksum": "unchecked",
- "runtime_s": 2.770740458043292,
+ "runtime_s": 0.9014080450001529,
  "rectify_info": {
   "fallback": null,
   "quad": null

@@ -1,0 +1,27 @@
+Validation: CORD 100 receipts, SRD 30 hand-labeled (30 with text); preprocessing {"upscale": true, "clahe": true, "denoise": true, "deskew": true, "binarize": "sauvola"}, psm 4; workers 4
+
+== Iteration 9: discount parsing (same OCR, parse only)
++rectify+preprocess+layout (current best)    score 0.5064 | CORD val F1 0.452 (P 0.604 R 0.361) total 0.306 pass 0.13 | SRD val F1 0.561 total 0.533 disc 0.000 (n=2) pass 0.20 CER 0.207
++discounts                                   score 0.5064 | CORD val F1 0.452 (P 0.604 R 0.361) total 0.306 pass 0.13 | SRD val F1 0.561 total 0.533 disc 0.500 (n=2) pass 0.27 CER 0.207
+
+== Iteration 10: digits-only re-read (one OCR pass, then each policy on cached OCR)
++digits (where the first reading is not a price) score 0.4979 | CORD val F1 0.440 (P 0.576 R 0.356) total 0.327 pass 0.13 | SRD val F1 0.556 total 0.533 disc 0.500 (n=2) pass 0.30 CER 0.207
++digits (where the first reading is not a price, or conf < 50) score 0.4979 | CORD val F1 0.440 (P 0.576 R 0.356) total 0.327 pass 0.13 | SRD val F1 0.556 total 0.533 disc 0.500 (n=2) pass 0.30 CER 0.207
++digits (where the first reading is not a price, or conf < 70) score 0.4979 | CORD val F1 0.440 (P 0.576 R 0.356) total 0.337 pass 0.12 | SRD val F1 0.556 total 0.533 disc 0.500 (n=2) pass 0.30 CER 0.207
++digits (where the first reading is not a price, or conf < 90) score 0.4953 | CORD val F1 0.435 (P 0.569 R 0.352) total 0.337 pass 0.12 | SRD val F1 0.556 total 0.500 disc 0.500 (n=2) pass 0.30 CER 0.207
+-> digit policy: None
+
+== Iteration 11: rectification (OCR per mode; 'ours' = v1)
+rectify ours                                 score 0.4979 | CORD val F1 0.440 (P 0.576 R 0.356) total 0.327 pass 0.13 | SRD val F1 0.556 total 0.533 disc 0.500 (n=2) pass 0.30 CER 0.207
+                                             SRD val corners: IoU 0.815, raw IoU 0.885, detected 0.90, cropped instead of warped 20/30
+rectify v2@85                                score 0.5079 | CORD val F1 0.439 (P 0.582 R 0.352) total 0.337 pass 0.13 | SRD val F1 0.577 total 0.500 disc 0.500 (n=2) pass 0.30 CER 0.240
+                                             SRD val corners: IoU 0.793, raw IoU 0.864, detected 1.00, cropped instead of warped 15/30
+rectify v2@80                                score 0.4910 | CORD val F1 0.408 (P 0.543 R 0.326) total 0.388 pass 0.13 | SRD val F1 0.574 total 0.500 disc 0.500 (n=2) pass 0.33 CER 0.260
+                                             SRD val corners: IoU 0.788, raw IoU 0.864, detected 1.00, cropped instead of warped 11/30
+rectify v2@75                                score 0.4671 | CORD val F1 0.395 (P 0.545 R 0.309) total 0.378 pass 0.13 | SRD val F1 0.540 total 0.533 disc 0.500 (n=2) pass 0.30 CER 0.260
+                                             SRD val corners: IoU 0.785, raw IoU 0.864, detected 1.00, cropped instead of warped 9/30
+rectify v2@65                                score 0.4721 | CORD val F1 0.388 (P 0.522 R 0.309) total 0.378 pass 0.13 | SRD val F1 0.556 total 0.533 disc 0.500 (n=2) pass 0.30 CER 0.267
+                                             SRD val corners: IoU 0.792, raw IoU 0.864, detected 1.00, cropped instead of warped 8/30
+-> rectification v2 mode: v2@85
+
+Wrote results/iterations_best.json in 767s

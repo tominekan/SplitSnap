@@ -15,9 +15,9 @@
  "tax": 3.26,
  "tip": null,
  "total": 46.73,
- "raw_text": "8030 Renaissance Parkway\nDurham, NC 27713\n(984) 329-2900\nServer: ANASTASHIA 05/18/2019\nTable 57/1 12:25 PM\nGuests: 2 g0001\nTaco Salad 15.49\nGround Beef\nAdd Chicken Fajita 8.99\nPechuga de Pollo 18.99\nSubtotal 43.47\nTax 3.26\nTotal 46.73\nBalance Due 46.73\nAsk your Server about the\nUncle Julio's Loyalty Program\nee to Join and tons of rewards to earn!",
+ "raw_text": "8030 Renaissance Parkway\nDurham, NC 27713\n(984) 329-2900\nServer: ANASTASHIA 05/18/2019\nTable 57/1 12:25 PM\nGuests: 2 g0001\nTaco Salad 15.49\nGround Beef\nAdd Chicken Fajita 8.99\nPechuga de Pollo 18.99\nSubtotal 43.47\nTax 3.26\nTotal 46.73\nBalance Due 46.73\nAsk your Server about the\nUncle Julio's Loyalty Program\nee to join and tons of rewards to earn!",
  "checksum": "fail",
- "runtime_s": 1.6762640411034226,
+ "runtime_s": 1.3001505150000412,
  "rectify_info": {
   "fallback": false,
   "quad": [

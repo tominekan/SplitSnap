@@ -1,18 +1,18 @@
 {
  "items": [
   {
-   "name": "HANG E",
+   "name": "2ASH",
    "qty": 1,
-   "price": 4000.0
+   "price": 50000.0
   }
  ],
  "subtotal": null,
  "tax": null,
  "tip": null,
  "total": null,
- "raw_text": "1 2GG TART 3g\n2 SHOCO CUS”ARD PASTRY. 24,8\n1 2EDBEAN BI’EAD 300,\nTOTAL 46 ,000\nHANG E 4,000",
+ "raw_text": "tat , S8t Thu b 4\n1 2GG TART 3a\n2 3HOCO CUS“ARD PASTRY 24° .\n1 2EDBEAN BI’EAD 4\nTOTAL 46 ,000\n2ASH 50,000\nCHANCE 4, 000",
  "checksum": "unchecked",
- "runtime_s": 0.5861255419440567,
+ "runtime_s": 0.9414381530000355,
  "rectify_info": {
   "fallback": false,
   "quad": [

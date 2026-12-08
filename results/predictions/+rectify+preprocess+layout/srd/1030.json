@@ -1,38 +1,38 @@
 {
  "items": [
   {
-   "name": "table",
-   "qty": 1,
-   "price": 3.5
-  },
-  {
    "name": "ffee",
    "qty": 1,
    "price": 9.95
   },
   {
-   "name": "bless House Wine",
+   "name": "Glass House Wine",
    "qty": 1,
    "price": 12.99
   },
   {
-   "name": "Jumbo Coctal! Shr tao",
+   "name": "jusbo Coctal! Shr {a0",
    "qty": 1,
    "price": 10.95
   },
   {
-   "name": "Escargst Bourgutgonns",
+   "name": "Escargct Bourgutgonns",
    "qty": 1,
    "price": 23.95
+  },
+  {
+   "name": "Neal rg Zingar ala Arancio",
+   "qty": 1,
+   "price": 5.95
   }
  ],
- "subtotal": 34.78,
+ "subtotal": null,
  "tax": null,
  "tip": null,
- "total": null,
- "raw_text": "RESTAURAN!\nviid 0 ese icho Toke\n186 1100\"\n1 park.\nstation\nServer Jerry\npire In Guests: 2\ntable. 3 3.50\nffee 9.95\nbless House Wine 12.99\n+ Jumbo Coctal! Shr tao 10.95\n1 Escargst Bourgutgonns 23.95\nZingar .\n1 veal rg al2 Arancio %.95\nSUB TOTAL: a7.\nTOTAL. $34.78\n>> Ticket #: 7 <<\n12/8/2017 4:44:05 PH\nSSSESEESTRESEETESES EEE ESES SSS TE EET ESE TES\nThank you for dining at Ville D'Este\nPlease come again soon.",
- "checksum": "unchecked",
- "runtime_s": 1.5542014997918159,
+ "total": 34.78,
+ "raw_text": "ESTE RESTAURANM!\nvine Jericho Teo\"\n1 park.\norig 16) 354-1355 6\nstation\nServer Jerry\npire In Guests: 2\nffee 9.95\nGlass House Wine 12.99\n+ jusbo Coctal! Shr {a0 10.95\n1 Escargct Bourgutgonns 23.95\nZingar .\n1 Neal rg ala Arancio 5.95\n9B TOTAL: a7.\nTOTAL. $34.78\n>> Ticket #: 7 <<\n12/8/2017 4:44:05 PH\nSSSESEESTRESEETESES TEE ESE ESSE ESET TEES TES\nThank you for dining at Ville D'Este\nPlease come again soon.",
+ "checksum": "fail",
+ "runtime_s": 1.0925639520000914,
  "rectify_info": {
   "fallback": false,
   "quad": [

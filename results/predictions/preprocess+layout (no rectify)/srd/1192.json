@@ -8,7 +8,7 @@
   {
    "name": "V RIBS ST",
    "qty": 1,
-   "price": 8.95
+   "price": 18.95
   },
   {
    "name": "BRG DELUXE",
@@ -16,13 +16,13 @@
    "price": 14.95
   }
  ],
- "subtotal": 0.9,
+ "subtotal": null,
  "tax": null,
  "tip": null,
  "total": 37.29,
- "raw_text": "Jawa\n17 SOUICENTER PAONAY\nTUHILA, MA SBIEB\n208.S75. 7484\n2812 Jarell\nfol 27/1 rk 3685 st 3\n$0030\" 17 07:38PH\n1 CHIC TEND AP 9.35\nV RIBS 1/2 ST 8.95\n1 BRG DELUXE 14.95\nK TIMING :\nSUBTOTAL 0.90\nTAX 3.\nTOTAL QUE 37.29\nHAPPY HOUR,\nMONDAY TO SATLROAY\n3 pa to 6 pa and S ps to close\nSUNDAY HAPPY HOUR ALL DaY\nJoin our EAT CRING & EARN Club\nto éarn rewarcs while dining\na msee\nnee",
+ "raw_text": "5\ndiaw@orn'\nTTIW SOUIMCENTER PAONAY\nTUGHILA, MA SBIED\n208.575.7484\n2812 Janel) 4\nfol 27/1 rk 3685 st 3\n$0030\" 17 07:38°H\n1 CHIC TEND AP 9.35\nV RIBS 1/2 ST 18.95\n1 BRG DELUXE 14.95\nK TIMING :\nSUBTOTAL 2.9\nTAX 3.\nTOTAL QUE 37.29\nHAPPY HOUR,\nMONDAY TO SATLROAY\n3 pa to 6 pa and S ps to close\nSUNDAY HAPPY HOUR ALL DaY\nJoin our EAT CRING & EARN Club\nto éarn reearcs while dining\nsaan",
  "checksum": "fail",
- "runtime_s": 2.283563792007044,
+ "runtime_s": 0.9235934330001783,
  "rectify_info": {
   "fallback": null,
   "quad": null

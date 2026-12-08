@@ -4,9 +4,9 @@
  "tax": null,
  "tip": null,
  "total": null,
- "raw_text": "ICED TT\nTOTAL 2\nCASH\nCHANGE",
+ "raw_text": "ICED TT\nTOTAL\nCASH\nCHANGE",
  "checksum": "unchecked",
- "runtime_s": 0.9736151250544935,
+ "runtime_s": 1.0514666619999389,
  "rectify_info": {
   "fallback": false,
   "quad": [

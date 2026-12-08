@@ -4,9 +4,9 @@
  "tax": null,
  "tip": null,
  "total": 617.0,
- "raw_text": "Bill No. 00027\nBill Time 22:06\nTable No. P\nItem Name\nTANDOORI CHICKEN\nMUTTON RAGON JOSH\nFISH BIRIYANI\n———\notal\n2 ——— ane\ndeeenneneneseanan\n627.00\noa Grand Total Rs, 617.00\n“wo.\n1",
+ "raw_text": "Bill No. 00027\nBill Time 22:06\nTable No. P\nItem Name\nTANDOORI CHICKEN\nMUTTON RAGON JOSH\nFISH BIRIYANI\n————\nTotal\n2 ——— ae\nJ eeeenneneneseanan\n27.00\na Grand Total Rs, 617.00\nwo.\n1",
  "checksum": "unchecked",
- "runtime_s": 0.3995577918831259,
+ "runtime_s": 0.4140344850002293,
  "rectify_info": {
   "fallback": false,
   "quad": [

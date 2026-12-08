@@ -1,12 +1,12 @@
 {
  "items": [
   {
-   "name": "Cb10b",
+   "name": "CbI0b",
    "qty": 1,
    "price": 3.3
   },
   {
-   "name": "sX3",
+   "name": "ax3",
    "qty": 1,
    "price": 4.35
   },
@@ -14,15 +14,25 @@
    "name": "Fr",
    "qty": 1,
    "price": 1.6
+  },
+  {
+   "name": "C Shk",
+   "qty": 1,
+   "price": 2.05
+  },
+  {
+   "name": "Counter-Eat In",
+   "qty": 1,
+   "price": 18.0
   }
  ],
  "subtotal": null,
  "tax": null,
  "tip": null,
- "total": null,
- "raw_text": "*Ot3-CS-1\n\\\n0 L1 T2 , 3:04 PM\nYOUR GUEST NUMBER IS\n: 25\n\\ IN-N-OUT BURGER ESCONDIDO 4:02 PA\n/ 3093-08-10 oa 2 480 2152 ,\nCasmier: ADAM EL\nCreck oo: 25\nCounter-Eat In\nCb10b} 3.30\nWO KM\nsX3 4.35\n> GS only\nFr 1.60\nFF Animal 3150\nlg Coke 170\nted Coke 1'50\n## C Shk { 205\nCounter—-Eat In 18-00\nTAX 8.00% 44\nAmount Due $1 qi. 44",
- "checksum": "unchecked",
- "runtime_s": 1.9945089591201395,
+ "total": 15.44,
+ "raw_text": "| *Ot9-CS-1\n|\n0 L1 12 , 3:04 PM\nYOUR GUEST NUMBER IS\n25\n| IN-N-OUT BURGER ESCONDIDO 3:02 PM\n/ 2093-08-10 a7 2 480 2152 ,\nGastier: ADAM EL\nCreck =: 25\nCounter-Eat In\nCbI0b} 3.30\nWO KM\nax3 4.35\n> GRS only\nFr 1.60\nFF Animal 3150\nlg Coke \"70\nted Coke 150\n## C Shk { 2.05\nCounter-Eat In 18.00\nTAX 8.00% 44\nAmount Due $15.44",
+ "checksum": "fail",
+ "runtime_s": 1.377439905999836,
  "rectify_info": {
   "fallback": false,
   "quad": [

@@ -6,7 +6,7 @@
    "price": 20.0
   },
   {
-   "name": "P, PALAK el SPINA Mey",
+   "name": "P, PALAK el SPINA Me",
    "qty": 1,
    "price": 18.0
   }
@@ -15,9 +15,9 @@
  "tax": null,
  "tip": null,
  "total": null,
- "raw_text": "4\nNAME: CHARES\nah\nSe CHECKS 71128.)\noes\nwoe he\n2 IX\nnes\nsee] ets\nClosed HH credit Card\nae 12/31/2018 6:06:02 PH\nSTATION: bY\nSo happy about your visit!\nItem Count: 8\neee eo es wa ee ee ee eee\nSsesssass:\nSSssecaasssssssrssasasss:\nu TIKKA tat\nP, SPINA\n1 PALAK el Mey\n1 VEGAN BENGAN BHARTA®\n————\n$20.00\n$18.00\nwee ew wee were we ee se resee esses ees seee\nTax\nTotal before tip:\nTip amount:",
+ "raw_text": "4\n, NAME: CHARES\naw\nSe CHECKS 71128.)\nee]\nted\nR. rT\nsee] ets\nClosed HH credit Card\nae 12/31/2018 6:06:02 PH\nSTATION: bY\nSo happy about your visit!\nItem Count: 8\neee eo es wa ee ee ee eee\nSsesssess:\nSSssecaassssssstssasasss:\nu TIKKA tat\nP, SPINA\n| PALAK el Me\n1 VEGAN BENGAN BHARTA®\n————\n$20.00\n$18.00\nwee ew eee were we ee sores ee ees ees seee\nTax\nTotal before tip:\nTip amount:",
  "checksum": "unchecked",
- "runtime_s": 1.811204208061099,
+ "runtime_s": 0.9312496410000222,
  "rectify_info": {
   "fallback": null,
   "quad": null

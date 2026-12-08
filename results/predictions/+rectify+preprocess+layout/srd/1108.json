@@ -8,16 +8,16 @@
   {
    "name": "beverage x2",
    "qty": 1,
-   "price": 64.91
+   "price": 4.91
   }
  ],
  "subtotal": 48.54,
  "tax": 3.52,
  "tip": null,
  "total": 5.06,
- "raw_text": "Go Kongo BBQ\n6662 Stanford Ranch Rd.\nRockiin, CA 95677\n916-632-8829\nReceipt: mongo-042441\nDate: Jan 28, 2018 $:48:07 PM\nServed by: Manager\nItea Price Qty Value\nBBQ Dinner $10.99 x4 $47.18\nbeverage $2.29 x2 64.91\nItems count: 6\nSubtotal: $48 54\nCA Tax 7.25%: $3 .52\nfotal $5? 06\nCash\nfendered: $52.06\nChange: $0 00",
+ "raw_text": "Go Kongo BBQ\n6662 Stanford Ranch Rd.\nRocklin, CA 95677\n916-632-8828\nReceipt: mongo-042441\nDate: Jan 28, 2018 §:48:07 PM\nServed by: Manager\nItea Price Qty Value\nBBQ Dinner $10.99 x4 $47.18\nbeverage $2.29 x2 $4.91\nItems count: 6\nSubtotal: $48.54\nCA Tax 7.254: $3 .52\nfotal $5? 06\nCash\nfendered: $52.06\nChange: $0 00",
  "checksum": "fail",
- "runtime_s": 1.2606497078668326,
+ "runtime_s": 1.414260018999812,
  "rectify_info": {
   "fallback": false,
   "quad": [

@@ -10,9 +10,9 @@
  "tax": 0.7,
  "tip": null,
  "total": 10.7,
- "raw_text": "——eE'\nGENERAL POOR’S\nTAVERN\n45 MAIN STREET\nHACKENSACK, NJ 07601\n(201)487—-5882\nCheck#: 555149 Guests: 0\nDate:04/10/16 Time:12:30pm\nTable: Server : VERONIQUE\nSe ee\n40 BONELESS WINGS SPEC $10.00\nSubtotal: $10.00\nTax:: $0.70\nSbt] w/Tax: $10.70\nAmt Due: $10.70\nroqtaNK You\nCHOOSING\n~~ |",
+ "raw_text": "———\nGENERAL POOR’S\nTAVERN\n45 MAIN STREET\nHACKENSACK, NJ 07601\n(201)487—-5882\nCheck#:555149 Guests: 0\nDate:04/10/16 Time:12:30pm\nTable: Server : VERONIQUE\nSe ee ee\n40 BONELESS WINGS SPEC $10.00\nSubtotal: $10.00\nTax:: $0.70\nSbt] w/Tax: $10.70\nAmt Due: $10.70\nromHANK YOU\nCHOOSING\n~ GENERAL POOR’S1 1\n; ‘ TIN\n~~ |",
  "checksum": "pass",
- "runtime_s": 1.7471217911224812,
+ "runtime_s": 1.6350022689998696,
  "rectify_info": {
   "fallback": false,
   "quad": [

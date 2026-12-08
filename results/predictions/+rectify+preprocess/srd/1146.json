@@ -1,12 +1,12 @@
 {
  "items": [],
- "subtotal": 12.25,
+ "subtotal": null,
  "tax": 1.07,
  "tip": null,
  "total": 13.26,
- "raw_text": "a\nRihanna's Caribbean Restaurant\n12709 BEECHNUT ST STE100\nHOUSTON, TX 77072\n8328902382\nORDER: 12\nCashier. LeeLee\n12 Aug: 2018 3:01-40P\n1 Curry Chicken $1\n1 Beef Pattie $2 28\nSubtotal $12.25\nTax $1.07\nTotal $13.26\nOrder CVrenrolmaern Sf",
- "checksum": "pass",
- "runtime_s": 0.8024379999842495,
+ "raw_text": "s\nRihanna's Caribbean Restaurant\n12709 BEECHNUT ST STE100\nHOUSTON, TX 77072\n8328902382\nORDER: 12\nCashier. LeeLee\n12 Aug: 2018 3:01:40P\n1 Curry Chicken $1\n1 Beef Pattie $2. 28\nTax $1.07\nTotal $13.26\nOrder CYnrenrcolmaasern f",
+ "checksum": "unchecked",
+ "runtime_s": 0.7546809440002562,
  "rectify_info": {
   "fallback": false,
   "quad": [

@@ -6,23 +6,18 @@
    "price": 3.0
   },
   {
-   "name": "e Lunch",
-   "qty": 1,
-   "price": 45.9
-  },
-  {
    "name": "Coke",
    "qty": 1,
    "price": 3.0
   }
  ],
- "subtotal": 51.9,
- "tax": 4.66,
+ "subtotal": 1.9,
+ "tax": 4.68,
  "tip": null,
- "total": 56.58,
- "raw_text": "5305 E PACIFIC COAST HWY\nLong Beach, CA 90804\n(S62) 597-0906\nServer: Francis Station: 3\nOrder #° 69923 Dine In\nTable: Bi _ Guests: 2\n1 Coffee 3. 00\ne Lunch 45.90\n1 Coke 3.00\nSUB TOTAL: 51 90\nTax |: 4.66\nTOTAL: 56 58\n9/c6/e016 12.53:10 PM\nTHANK YOU!\nATEN",
- "checksum": "pass",
- "runtime_s": 2.337287334026769,
+ "total": 6.68,
+ "raw_text": "5305 E PACIFIC COAST HWY\nLong Beach, CA 90804\n(S62) 597-0906\nOrder #° 69923\n1 Coffee\ne Lunch\n1 Coke\nSUB TOTAL:\nTax |:\nTOTAL:\n3/c6/e016 12.53:10 PM\nTHANK YOU!\nAEH\nServer: Francis Station: 3\nDine In\nTable: BIT Guests: 2\n3.00\n4s .90\n3.00\n51 90\n4.68\n$6.68",
+ "checksum": "fail",
+ "runtime_s": 1.9943362660001185,
  "rectify_info": {
   "fallback": false,
   "quad": [

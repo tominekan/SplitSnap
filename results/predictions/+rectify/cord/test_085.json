@@ -1,9 +1,14 @@
 {
  "items": [
   {
-   "name": "Nasi Putih",
+   "name": "Nasi PUtih",
    "qty": 3,
    "price": 30000.0
+  },
+  {
+   "name": "Nasi Tambah",
+   "qty": 1,
+   "price": 7000.0
   },
   {
    "name": "Ayam Pop",
@@ -21,7 +26,7 @@
    "price": 13000.0
   },
   {
-   "name": "IKan Bawal Begg",
+   "name": "Ikan BaWwal Begg",
    "qty": 1,
    "price": 28500.0
   },
@@ -31,7 +36,7 @@
    "price": 10000.0
   },
   {
-   "name": "Teh ES",
+   "name": "Vein EO",
    "qty": 1,
    "price": 2000.0
   },
@@ -41,18 +46,23 @@
    "price": 3000.0
   },
   {
-   "name": "A otal",
+   "name": "TLL Makanan",
    "qty": 1,
-   "price": 173500.0
+   "price": 159509.0
+  },
+  {
+   "name": "Tt MminUmarn",
+   "qty": 1,
+   "price": 20000.0
   }
  ],
  "subtotal": null,
  "tax": null,
  "tip": null,
  "total": null,
- "raw_text": "3 Nasi Putih 30.000\n1 Nasi Tamban ¢.000\n2 Ayam Pop 40.000\n1 Samabal sp 11.000\n1 Sambal Gabus ASiN Cb\n18.000\n1 KeruPUK Kuah 13.000\n1 IKan Bawal Begg 28.500\n1 Telur Dadar 10.000\n1 Teh ES 2.000\n1 Teh Manis 3.000\nA otal 173.500\nSerMeost 100 12. 959\n14 Total 197. 450\nTtl Makanan 159. S00\nTel Minuman 20.000\nCash 197, 450",
+ "raw_text": "ROAR ECE x 4 ¢ x\n3 Nasi PUtih 30.000\n1 Nasi Tambah 7.000\n2 Ayam Pop 40.000\n1 Samabal sp 11.000\n1 Sambal Gabus ASinN Ch\n18.000\n1 KeruPUK Kuah 13.000\n1 Ikan BaWwal Begg 28.500\n1 Telur Dadar 10.000\n| Vein EO 2.000\n1 Teh Manis 3.000\nSubtotal 179.5aQ0\nPajak Rest. 10. 1?. 950\n14 Total 197. 450\nTLL Makanan 159.509\nTt MminUmarn 20.000\nCash 197. 450",
  "checksum": "unchecked",
- "runtime_s": 1.7048331669066101,
+ "runtime_s": 1.7366390610000053,
  "rectify_info": {
   "fallback": false,
   "quad": [

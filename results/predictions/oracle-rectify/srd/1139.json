@@ -4,9 +4,9 @@
  "tax": null,
  "tip": null,
  "total": null,
- "raw_text": "SS PARADISE\nAndhra Style Famlily Restaurant\nVadyaranyapura, BANGALORE-560097\nContact :9148436557/58\nBILL",
+ "raw_text": "SS PARADISE\nAndhra Style Famlily Restaurant\nVadyaranyapura, BANGALORE-560097\nContact :9148436557/58",
  "checksum": "unchecked",
- "runtime_s": 0.2702350409235805,
+ "runtime_s": 0.2551551040000959,
  "rectify_info": {
   "fallback": false,
   "quad": [

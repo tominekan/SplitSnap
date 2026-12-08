@@ -1,9 +1,9 @@
 {
  "items": [
   {
-   "name": "CHIC TEN WP",
+   "name": "OHIC TEM AP",
    "qty": 1,
-   "price": 9.95
+   "price": 9.85
   },
   {
    "name": "RIBS ST",
@@ -11,23 +11,23 @@
    "price": 18.95
   },
   {
-   "name": "BRO OFLU",
+   "name": "BRG DELUKE",
    "qty": 1,
    "price": 14.95
   },
   {
    "name": "K TIMING",
    "qty": 1,
-   "price": 9.55
+   "price": 9.85
   }
  ],
- "subtotal": 3.39,
+ "subtotal": null,
  "tax": null,
  "tip": null,
- "total": null,
- "raw_text": "Th PR Aae CD's\nVAIO SOUIMCENTER PARA\nTULA, WA 98188\n206.575.7454\n28120 Janel) M\nfo) 27/1 Ok 365s 3\n$0030°17 07:26M\n¥ CHIC TEN WP 9.95\n1 RIBS 1/2 ST 18.95\n1 BRO OFLU 14,95\nK TIMING 9.55-\nS.BTOTAL 93.90\n3.39\nALO «© BT.BO\nRAPPY HOUR\nMONDAY TO SATURDAY\n3 pa to 6 pa and 9 pw to clase\nSUNCAY HAPPY HOUR ALL DAY\nJoin our EAT CRING & EAON CIud\nto earn reaarcs while dining\nLee ae Rete reer tibemees-\nig\n|",
- "checksum": "unchecked",
- "runtime_s": 1.6281887078657746,
+ "total": 3.39,
+ "raw_text": "PARR UNOS\nVAIO SOUIMCENTER Paros\nTUUILA, WA 98188\n206.575.7454\n28120 Jarel\nTol 27/1 Ok 385 cst 3\n$0030°17 07:36\n¥ OHIC TEM AP 9.85\n1 RIBS 1/2 ST 18.95\n1 BRG DELUKE 14.95\nK TIMING 9.85-\nSLBTOTAL 93.90\n3.39\nWME 37.29\nRAPPY HOLR\nMONDAY TO SATURDAY\n3 pa to 6 pa and 9 pw to clase\nSUNCAY HAPPY HOUR ALL DAY\nJoin our EAT CRIN & EAQN Cid\nto earn rewarcs while dining\nee gee Remweearcaee— ti ebe weer\nid\n|",
+ "checksum": "fail",
+ "runtime_s": 0.7174348900000496,
  "rectify_info": {
   "fallback": false,
   "quad": [

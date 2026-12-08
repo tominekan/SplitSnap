@@ -6,7 +6,7 @@
    "price": 9.0
   },
   {
-   "name": "Med",
+   "name": "a Med",
    "qty": 1,
    "price": 0.0
   },
@@ -36,7 +36,7 @@
    "price": 3.0
   },
   {
-   "name": "Vegetable Biryani",
+   "name": "Vegetable Biryanl",
    "qty": 1,
    "price": 12.0
   },
@@ -50,9 +50,9 @@
  "tax": 3.71,
  "tip": 10.08,
  "total": 69.79,
- "raw_text": "NAANCHING\n103 MONTGOMERRY ST\nJERSEY CITY, N.J.07302\n2019840709\nORDER: SECOND FLOOR 19\nDine-in\ncashier: Kiran\n24-Mar 2019 7:14:55P\n1. Chicken Lollipop $9.00\n- Med $0.00\n5 1 Thal Fried Rice $12.00\n: Vegetables $0.00\n} Med $0.00\n1. Chicken Tikka Masala $16.00\nMILD PLEASE\n1 Naan $3.00\n1 Vegetable Biryani $12.00\nMAKE IT MILD PLEASE\n1 Mango Lassi $4.00\nSubtotal! $56.00\nTax $3.71\nService Charge (18.0%) $10.08\nTotal $69.79",
+ "raw_text": "NAANCHING\n103 MONTGOMERRY ST\nJERSEY CITY, N.J07302\n2019840709\nORDER: SECOND FLOOR 19\nDine-in\ncashier: Kiran\n24-Mar 2019 7:14:55P\n1. Chicken Lollipop $9.00\na Med $0.00\n5 1 Thal Fried Rice $12.00\n_ Vegetables $0.00\n) Med $0.00\n1. Chicken Tikka Masala $16.00\nMILD PLEASE\n1 Naan $3.00\n1 Vegetable Biryanl $12.00\nMAKE IT MILD PLEASE\n1 Mango Lassi $4.00\nSubtotal $56.00\nTax $3.71\nService Charge (18.0%) $10.08\nTotal $69.79",
  "checksum": "pass",
- "runtime_s": 2.489835125161335,
+ "runtime_s": 1.919803242999933,
  "rectify_info": {
   "fallback": false,
   "quad": [

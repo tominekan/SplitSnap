@@ -1,19 +1,14 @@
 {
  "items": [
   {
-   "name": "Drate",
+   "name": "rate",
    "qty": 1,
    "price": 5.0
   },
   {
-   "name": "Fs",
+   "name": "el",
    "qty": 1,
-   "price": 9.99
-  },
-  {
-   "name": "Our FL",
-   "qty": 1,
-   "price": 0.0
+   "price": 7.0
   },
   {
    "name": "chert ts",
@@ -25,9 +20,9 @@
  "tax": null,
  "tip": null,
  "total": null,
- "raw_text": "Mt Pizzeria & Tavem\nVen Horn\neatin, ur aoe)\n(734) e92-4300\nTinie,\n22037\n2.50\nDrate 5.00\n6:00\nFs 9.99\nOur FL 0.00\nntvore s) 12:50\n08 (3).\nchert ts) 10.00\n«3.00\nTOL:\n1\n» Tidet #: 123 «\n5/12/2017 7!48:12 Px\neux You!",
+ "raw_text": "Mt Pizria& Tavern\nVan for\neto. yt ase)\nC34) e400\n*Tintty,\n22037\n2.50\nrate 5.00\ni 8:00\nel 7.00\nmF 0:00\nlore fe) 12:50\nRigs (6)\nchert ts) 10.00\n3.0\nTOL:\n1:\n» Tidet #: 128 «\n5/12/2017 7!48:12 Pa\nBeue You)",
  "checksum": "unchecked",
- "runtime_s": 0.30022195912897587,
+ "runtime_s": 0.32221079600003577,
  "rectify_info": {
   "fallback": false,
   "quad": [

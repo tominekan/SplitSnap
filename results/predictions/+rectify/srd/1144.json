@@ -4,9 +4,9 @@
  "tax": null,
  "tip": null,
  "total": null,
- "raw_text": "CHLOEB1\n81 Ludlow St\nNew York, NY 10002\nTel 212 677-0067\nCheck Name: HWANG, HYUN\nServer: Bar\nDate: 08/03/18\nTable: Guests: 1\n[Seat 1]—-\n2 HOUSE VODKA\n1 HOUSE TEQUILA\nSubtotal:\nTaxs:\nSub w/Tax:\nGratuity:\nAnt Due:\nVisa EMV",
+ "raw_text": "CHLOEB1\n81 Ludlow St\nNew York, NY 10002\nTel 212 677-0067\nCheck Name: HWANG, HYUN\nServer: Bar\nDate: 08/03/18\nTable: Guests: 1\n[Seat 1]—\n2 HOUSE VODKA\n1 HOUSE TEQUILA\nSubtotal:\nTax::\nSub w/Tax:\nGratuity:\nAmt Due:\nVisa EMV",
  "checksum": "unchecked",
- "runtime_s": 0.5109308750834316,
+ "runtime_s": 0.5360122050001337,
  "rectify_info": {
   "fallback": false,
   "quad": [

@@ -1,7 +1,7 @@
 {
  "items": [
   {
-   "name": "TA) NASI Ka TERI",
+   "name": "TA) NASI Kua TERI",
    "qty": 1,
    "price": 165460.0
   },
@@ -25,9 +25,9 @@
  "tax": null,
  "tip": null,
  "total": 334000.0,
- "raw_text": "Ne\ntral sy\nCustor\n(TA) NASI . Ka TERI 4 165,460\nMEDAN\n(TA) BIHUN GORENG 1 40,456\nSEAFOOD\n(TA) KWETIAW SEAFOOD 1 42,274\nSIRAM\n(TA} NAST GORENC 2 55,456\nITEMS:8 313,646\nr 1 10% 30,305\n2 Rounding 334,011\nRounding i)\nTotal 334,000\nDEBIT &CA 334,000\nA Yungan\nft . '\nLar ar aera , a Oe \\ a ly",
+ "raw_text": "Ne\ntral,\nCustor\n(TA) NASI . Kua TERI\nMEDAN\n(TA) BIHUN GORENG\nSEAFOCD\n(TA) KWETIAW SEAFOOD\nSIRAM\n(TA} NAST GORENC\nITEMS:8\nr 1 10%\n@ Rounding\nRounding\nTotal\nDEBIT &CA\nA yungan\n;\nf .\nbe,\na ne\n7 San ar +\nve 7 te re\n165,460\n40,456\n42,274\n55,456\n303,646\n30,365\n334,011\ni}\n334,000\n334,000\nta\n4\n4. aM,\non ry “, 2\nyn ae\n~ \"44-4\nve ,\nhe Nay\n1 pore ‘\nof ary ve\nos iif ¥,*\nST ,' ome\nta, OF,\na “ate\na ty\nyo. NAT\na ern a\nLife\n/ ‘, , regs\ners, wy\nay tay\na * a4 44)",
  "checksum": "fail",
- "runtime_s": 3.4696789579465985,
+ "runtime_s": 3.6852582809999603,
  "rectify_info": {
   "fallback": null,
   "quad": null

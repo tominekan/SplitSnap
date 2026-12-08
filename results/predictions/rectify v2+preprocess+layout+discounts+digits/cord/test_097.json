@@ -1,0 +1,39 @@
+{
+ "items": [
+  {
+   "name": "SATEZATIZG0",
+   "qty": 1,
+   "price": 9000.0
+  }
+ ],
+ "subtotal": null,
+ "tax": null,
+ "tip": null,
+ "total": 55000.0,
+ "raw_text": "63.000\nSATEZATIZG0 9,000\n6.00x1T\nTOTAL 55.000\nCASH 55.000\n‘es a be Nh\ncaseicm om\naddhhat ohh a uielaacluasnetinesitieeees",
+ "discount": null,
+ "checksum": "fail",
+ "runtime_s": 1.6088826570000947,
+ "rectify_info": {
+  "fallback": false,
+  "quad": [
+   [
+    -6.8961639404296875,
+    160.65196228027344
+   ],
+   [
+    489.21673583984375,
+    144.01402282714844
+   ],
+   [
+    489.21673583984375,
+    621.58056640625
+   ],
+   [
+    -12.961013793945312,
+    621.58056640625
+   ]
+  ],
+  "method": "hough"
+ }
+}

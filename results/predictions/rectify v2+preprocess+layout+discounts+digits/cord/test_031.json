@@ -1,0 +1,33 @@
+{
+ "items": [],
+ "subtotal": null,
+ "tax": null,
+ "tip": null,
+ "total": null,
+ "raw_text": "re rr\nrn rn are 2\now Om ow ee oe\n=_ en\n0 em> mae ons ane eos cee nn DS ee ee oe oe oe ove ane ape ome\n= <= a un oe a> a one en 0 Ow ey ww cas me on OD ON OE ES ney en ame es we\n<n CRn Cn cam cam Ene ew wae UO\nvee G8e Ses Om Ow ee eee Es ee oe ase Can TS Oo em OD eS\nSRS ED Uy CEE SEE ems OOD See Ee Re End ED ERS BER ED OE CRY OD ow\nSD ae ee ne Oe BS EES FEE AE WT WEN Gees mew Oe ema toe meee WE Oat TD FUP OA GED OSD SAE PAE SND ONY GAD GEA? SETS\n1 SALMON PESTO\n1 SALMON PESTO\nDisc -100%(ITMO6)\nSUBTTL\nSVC CHG 6%\nPB1 10%\nCy GO Os CS Gee GEE Ge OSD Oe © ED 628 WS 8 Ow EE EO Ce ee es eet Oe ee ee ee Oe ee See ee Oe? Ce",
+ "discount": null,
+ "checksum": "unchecked",
+ "runtime_s": 9.302242875000047,
+ "rectify_info": {
+  "fallback": false,
+  "quad": [
+   [
+    233.343994140625,
+    314.342529296875
+   ],
+   [
+    2192.563232421875,
+    314.342529296875
+   ],
+   [
+    2192.563232421875,
+    2740.30078125
+   ],
+   [
+    233.343994140625,
+    2740.30078125
+   ]
+  ],
+  "method": "paper+crop"
+ }
+}

@@ -4,9 +4,9 @@
  "tax": null,
  "tip": null,
  "total": 17.8,
- "raw_text": "x\n“oe oa ee mes a,\nMicros Demo System\nAelcome to Yogurtland\n12502 North Kendall Drive\nMiemi, FL 33186\n(05) 279-3478\nDate: Sep07'18 09:28PM\nCard Typ: VISA\nAcct #: XXXXXXXXXXXX3862\nCard Entry: SWIPED\nTrans Type: PURCHASE\nTrans Key: I111008007193348\nAuth Coda: 071410\nCheck: : 1082\nServer: 1041 melanie\nTota 17.80\n*4NO SIGNATURE REQUIRED\nFOR PURCHASES UNDER $20 .00++",
+ "raw_text": ".\n“oe a nel ae me aoe\nMicros Demo System\nAelsome to Yogurtland\n12502 North Kendall Drive\nMiémi, FL 33186\n(05) 279-3478\nDate: Sep07'18 09:28PM\nCard Typ: VISA\nAcct #: XXXXXXXXXXXX3862\nCard Entry: SWIPED\nTrans Type: PURCHASE\nTrans Key: I11008007193348\nAuth Coda: 071410\nCheck: : 1082\nServer: 1041 melanie\nTota 17.80\n*4NO SIGNATURE REQUIRED\nFIR PURCHASES UNDER $20 .00++",
  "checksum": "unchecked",
- "runtime_s": 1.636458417167887,
+ "runtime_s": 1.4588778889999503,
  "rectify_info": {
   "fallback": false,
   "quad": [

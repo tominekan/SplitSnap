@@ -1,0 +1,49 @@
+{
+ "items": [
+  {
+   "name": "TWAC8CHZ SMKLL",
+   "qty": 1,
+   "price": 1.19
+  },
+  {
+   "name": "COLL GRN SMALL",
+   "qty": 1,
+   "price": 1.19
+  },
+  {
+   "name": "WINGS",
+   "qty": 5,
+   "price": 5.79
+  }
+ ],
+ "subtotal": null,
+ "tax": null,
+ "tip": null,
+ "total": 9.5,
+ "raw_text": "WINGS & THINGS\n1717 DUTCH BRDY ELMONT, NY 11003\nTHANKS CALL AGAIN 516-341-7075\n\\ #168 OUT\nTWAC8CHZ - SMKLL 1.19\nSMALL\n1 COLL GRN - 1,19\n——=™1 CORN BREAD 62\n5 WINGS 5.79\nSPCY FRY\nTATL Fie)\nTOTL 9.50\nCASH 3.50\nCHNG\nTHANK YOU COME AGAIN\nPM #1\nQ168 20:14 #04 MAR.19'17 REGOOOT",
+ "discount": null,
+ "checksum": "fail",
+ "runtime_s": 3.068483514999798,
+ "rectify_info": {
+  "fallback": false,
+  "quad": [
+   [
+    -22.46246337890625,
+    -28.0687255859375
+   ],
+   [
+    771.2124633789062,
+    -28.0687255859375
+   ],
+   [
+    771.2124633789062,
+    957.731201171875
+   ],
+   [
+    -22.46246337890625,
+    969.65625
+   ]
+  ],
+  "method": "paper"
+ }
+}

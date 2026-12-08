@@ -1,33 +1,18 @@
 {
  "items": [
   {
-   "name": "SPRITE",
-   "qty": 1,
-   "price": 32000.0
-  },
-  {
-   "name": "kk BEVERAGE",
-   "qty": 1,
-   "price": 64000.0
-  },
-  {
-   "name": "DINE FOR 2",
-   "qty": 1,
-   "price": 129000.0
-  },
-  {
-   "name": "ek FDOD",
+   "name": "FOOD",
    "qty": 1,
    "price": 214000.0
   }
  ],
- "subtotal": 278000.0,
- "tax": 30024.0,
- "tip": 22240.0,
- "total": null,
- "raw_text": "|\nLO AE eR,\nAin Talal )\nqt a 0 ae\nhai\n1 BLACKCURRANT 32 ,000\n1 SPRITE 32,000\nkk BEVERAGE 64,000\n] GRILLED CALAMARI 85 , 000\n1 DINE FOR 2 129,000\n* DANISH FISH & CHIPS DF ---\n* NEW YORK FISH & CHIPS ---\nek FDOD 214,000\nSUBTTL 278,000\nservice Charge 22,240\nTAX 30,024\nTOTAL 330 ,264\n‘ine AUK\nHe Hi) H AY Nit Nh\n: Me alt !\ni | 7 Ly | | |\n: hay\nan yg h ey\ni | s | |\nne ete\nlift ae\n: ve |\n[1 ae ny\nx\nI",
- "checksum": "unchecked",
- "runtime_s": 12.277985833119601,
+ "subtotal": null,
+ "tax": null,
+ "tip": null,
+ "total": 330264.0,
+ "raw_text": "* DANISH FISH & CHIPS DF --- i fe teh\n* NEW YORK FISH & CHIPS --- an pe ty 4,\n« FOOD 214,000 i\nie uct aii it\n1 Epi ee\n| il\nm py VA) i } : eo\n| BLACKCURRANT 32,000 Wyle Sf ke\n| SPRITE 32,000 arratl\n+ BEVERAGE 64,000 angi\n| GRILLED CALAMARI 85 , 000 Hp ‘\n| DINE FOR 2 129,000 ;\nSUBTTL 278,000 full AbIA)\nService Charge 22,240 | ah Vey\nTAX 30,024 Wh) wh\nTOTAL 330,264 HN\n| 1,\nra i) Ay 1} i i i) Wh\nnt hi ‘ii Wh it) i } | |\n‘4 Jy at\ni all it i Ria |",
+ "checksum": "fail",
+ "runtime_s": 13.236553297,
  "rectify_info": {
   "fallback": false,
   "quad": [

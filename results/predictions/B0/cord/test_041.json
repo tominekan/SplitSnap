@@ -4,9 +4,9 @@
  "tax": null,
  "tip": null,
  "total": null,
- "raw_text": "Chicken Maryland\nCappucino (Hot/I\nNaga Lychee Ju\nt atte\nHot Chocolate Marshmallo\nCh Cesar Salad\nMineral Water\nMineral Water\nLychee/Peach/Lemon/Mango\nChicken Maryland\n43290 .00\n12987 .0\nSubtotal\nService Charge 5% +\n366000.00",
+ "raw_text": "Chicken Maryland\nCappucino (Hot/I\nNaga Lychee Ju\nit atte\nHot Chocolate Marshmallo\nCh Cesar Salad\nMineral Water\nMineral Water\nLychee/Peach/Lemon/Mango\nChicken Maryland\n43290 .00\n12987 .0\nSubtotal\nService Charge 5% +\nTAL\n366000.00",
  "checksum": "unchecked",
- "runtime_s": 0.3909539170563221,
+ "runtime_s": 0.4903088429999798,
  "rectify_info": {
   "fallback": null,
   "quad": null

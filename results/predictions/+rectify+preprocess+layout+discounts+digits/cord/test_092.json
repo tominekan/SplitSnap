@@ -1,0 +1,39 @@
+{
+ "items": [
+  {
+   "name": "TICREL EP",
+   "qty": 4,
+   "price": 80000240000.0
+  }
+ ],
+ "subtotal": null,
+ "tax": null,
+ "tip": null,
+ "total": null,
+ "raw_text": "01016 -TICREL EP >\n4 80.000, 240,000\n7\nTOTAL catf=4.00)240.000\nfe\n- CASH eo 250.000\nCHANGE , 10.000\nwa we wn e ee enneees Sd ee en rer\nee OO KK",
+ "discount": null,
+ "checksum": "unchecked",
+ "runtime_s": 2.201169317999984,
+ "rectify_info": {
+  "fallback": false,
+  "quad": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    575.0,
+    0.0
+   ],
+   [
+    575.0,
+    738.3636474609375
+   ],
+   [
+    0.0,
+    738.3636474609375
+   ]
+  ],
+  "method": "paper+crop"
+ }
+}

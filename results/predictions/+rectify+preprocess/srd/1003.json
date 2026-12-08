@@ -1,18 +1,23 @@
 {
  "items": [
   {
-   "name": "Miller te. SEIT",
+   "name": "Miller Lite SETTLE",
+   "qty": 1,
+   "price": 5.0
+  },
+  {
+   "name": "TAL",
    "qty": 1,
    "price": 5.0
   }
  ],
- "subtotal": 5.0,
+ "subtotal": null,
  "tax": null,
  "tip": null,
  "total": null,
- "raw_text": "E] Gr\ncat at de Pata\nMiami, FL 33176\n(305) 386-6638\nServer: Kayra Station: 10\nOrder #: 822° Dine In\nweneeeeeeees Bar Tab: Bar Tab.\n«\n1 Miller te. SEIT 5.00\nSUB TOTAL: 5.00\nSales Tax; __ 0%\nTOTAL: $5.3\nCash Tendered: 5.38\nlance: se $1) (I)\n>> Ticket #: 35 «\nCreated: 4/20/2017 10:13:17 PM\nSETTLED: 4/20/2017 10:13:25 PM\nTHANK YOU!\nin\novk AY ue,\nal LNs of wrth ty",
+ "raw_text": "EI Gran Har de Plata\n10325 Hammocks Blvd\nMiami, FL 33176\n(305) 386-6638\nServer: Kaya Station: 10\nOrder #; 6262 Dine In\nBar Tab: Bar Tab ae\n>> SETTLED «\n1 Miller Lite SETTLE 5.00\nTAL: 5.00\nTOTAL: 5.3)\nCash Tendered: wee\nha lance: Sieeeees (1) ())\n>» Ticket #: 35 «\n213:17 PH\nted: 4/20/2017 10:13:17\nSETTLED: 4/20/2017 10:13:25 PM\nTHANK YOU!\ngm\novk AY ue,\nal LNs oA wrth lt,",
  "checksum": "unchecked",
- "runtime_s": 3.575651875929907,
+ "runtime_s": 1.6809061870001187,
  "rectify_info": {
   "fallback": false,
   "quad": [

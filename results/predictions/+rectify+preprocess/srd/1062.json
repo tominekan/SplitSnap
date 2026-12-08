@@ -6,48 +6,33 @@
    "price": 16.75
   },
   {
-   "name": "PREN RED",
-   "qty": 1,
-   "price": 16.75
-  },
-  {
    "name": "7? UP",
    "qty": 1,
-   "price": 3.26
+   "price": 3.28
   },
   {
-   "name": "VONG RIPTENE",
+   "name": "VONG RIPYENE",
    "qty": 1,
    "price": 9.75
   },
   {
-   "name": "LING VONO",
+   "name": "1/2 PASTA SP",
    "qty": 1,
-   "price": 22.75
+   "price": 16.78
   },
   {
-   "name": "OITET SOA",
+   "name": "OTET sOA",
    "qty": 1,
    "price": 3.78
-  },
-  {
-   "name": "uIP",
-   "qty": 7,
-   "price": 3.25
-  },
-  {
-   "name": "uBTOo",
-   "qty": 1,
-   "price": 132.26
   }
  ],
  "subtotal": null,
  "tax": 9.76,
  "tip": null,
  "total": null,
- "raw_text": "areRrrANAccT ¢\nREtTAURANT\n+RALE 403 CHECK 39\nugee Gest 6 S98 (a1 | BALIN\nPREM WHITE 16.75\nPREN RED 16.75\nOIYTET soA 3e Tb\n7? UP 3.26\nVONG RIPTENE 9.75\nChtcken Para2i.75\nSCAMPI MILAN2S. 75\nLING VONO 22.75\n1/2 PASTA SP16.7S\nOITET SOA 3.78\n7 uIP 3.25\n“uBTOo 132.26\nTax 9.76\n'Otear 24? 63\nconan (Oly\n‘° [a wae > mete",
+ "raw_text": "MRRTANACCT &\nREtTAURANT\n*RALE 403 CHECK 39\nReger Qasr 6 SER MBt | GLO\nPREM WHITE 16.75\nPREN RED 16.7S\nOIYTET SoA 3e 7b\n7? UP 3.28\nVONG RIPYENE 9.75\nChtcken Para2i.78\nSCAMPI MILAN2S. 75\nLING VONGO 22.785\n1/2 PASTA SP16.78\nOTET sOA 3.78\n7 1p 3.25\n“wetTor 132.286\nTax 9.76\n‘OTAL 247? ©3\noon 6\n.- -_ =, + ames",
  "checksum": "unchecked",
- "runtime_s": 2.812285917112604,
+ "runtime_s": 1.0522626080000919,
  "rectify_info": {
   "fallback": false,
   "quad": [

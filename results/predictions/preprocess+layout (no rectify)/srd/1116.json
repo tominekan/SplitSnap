@@ -21,7 +21,7 @@
    "price": 7.0
   },
   {
-   "name": "qi",
+   "name": "ya",
    "qty": 1,
    "price": 7.0
   }
@@ -30,9 +30,9 @@
  "tax": 3.11,
  "tip": null,
  "total": 34.12,
- "raw_text": "en ae es ee ee ee ee ee\nVillaggio Grille\n4780 Wharf Parkway\nOrange Beach, AL 36561\nPHONE: 251-224-6510\nA)\nfs ier S05, 06/08/18 115 a\nPailin» Gl ESP\n- ¢\n1 P-VILLAGIO BREEZE 0.01\n| ADD SALAD 3.00\n] LUNCH SEAFOOD PASTA 14.00\n1! KID PEPERONI PIZZA 7.00\n] qi ALFREDO 7.00\n$e\n\\ Sub-total : 31.01\nb Tax: 3.11\nTotal Due: 34.12",
+ "raw_text": "en he ee es ee ee ee ee ee er\nVillaggio Grille\n4780 Wharf Parkway\nOrange Beach, AL 36561\nPHONE: 251-224-6510\nA)\nfs ier S86, 06/08/18 115 a\nPailin: GE ESR\noT,\n- f\n1 P-VILLAGIO BREEZE 0.01\n| ADD SALAD 3.00\n] LUNCH SEAFOOD PASTA 14.00\n1! KID PEPERONI PIZZA 7.00\n] ya ALFREDO 7.00\n$\n\\ Sub-total: 31.01\nb Tax: 3.11\nTotal Due: 34.12",
  "checksum": "pass",
- "runtime_s": 3.41540245921351,
+ "runtime_s": 1.6017870270000003,
  "rectify_info": {
   "fallback": null,
   "quad": null

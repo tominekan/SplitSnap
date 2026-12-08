@@ -15,9 +15,9 @@
  "tax": null,
  "tip": null,
  "total": null,
- "raw_text": "AIR MINERAL. -8, 181\nSUBTOTAL -8,181\nTAX -818\nTL -8,. 999\nCASH -10, 000\nCG *1,001",
+ "raw_text": "AIR MINERAL. -8, 181\nSUBTOTAL -8,181\nTAX ‘818\nTL -8.9g999\nCASH -10, 000\nCG *1,001",
  "checksum": "unchecked",
- "runtime_s": 3.3742639168631285,
+ "runtime_s": 1.5017866419998427,
  "rectify_info": {
   "fallback": false,
   "quad": [

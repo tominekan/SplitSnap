@@ -6,7 +6,7 @@
  "total": null,
  "raw_text": "310.81",
  "checksum": "unchecked",
- "runtime_s": 0.20657629100605845,
+ "runtime_s": 0.161597345000132,
  "rectify_info": {
   "fallback": null,
   "quad": null

@@ -6,7 +6,7 @@
  "total": null,
  "raw_text": "1 Viet Milk Coffee\n+Ice\n+H\nSubtotal",
  "checksum": "unchecked",
- "runtime_s": 3.570515208179131,
+ "runtime_s": 1.6580682969999998,
  "rectify_info": {
   "fallback": null,
   "quad": null

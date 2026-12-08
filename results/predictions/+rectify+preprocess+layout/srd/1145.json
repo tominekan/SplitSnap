@@ -11,7 +11,7 @@
    "price": 13.25
   },
   {
-   "name": "SHRIMP. VERACRUZ",
+   "name": "SHRIMP VERACRUZ",
    "qty": 1,
    "price": 14.95
   },
@@ -26,12 +26,12 @@
    "price": 13.95
   },
   {
-   "name": "4TAKE QUT",
+   "name": "TAKE QUT",
    "qty": 1,
    "price": 0.25
   },
   {
-   "name": "HH KIGUELS MARGARIT",
+   "name": "HH MIGUELS MARGARIT",
    "qty": 4,
    "price": 13.52
   }
@@ -40,9 +40,9 @@
  "tax": null,
  "tip": null,
  "total": 65.14,
- "raw_text": "iad 3035 a MEALLAN te\n3035 W. AENNEDY BLVD\nTAMPA\n(813) 878 | - \"p81\n127 MISSY\n7182S BSSS*S*S«wASC\nDec26’12 04:41PM Sst 3\n3 WATER 9.00\n1 CRAB SUIZA 13.25\n1 SHRIMP. VERACRUZ 14.95\n1 ENCHILADA 4.95\n1 FAJITA BF 13.95\n1 ¥4TAKE QUT## 0.25\n4 HH KIGUELS MARGARIT @ 3.38 13.52\nSubtotal 60.87\nTax 4.21\n05:19PM Total 65.14\nDI CACE DAY yniD CLEAVER",
+ "raw_text": "iad 3038 a MEALLAN a\n3035 W. AENNEDY BLVD\nTAMPA\n(813) 878 | - \"p81\n127 MISSY\nDec26’12 04:41PN Sst 3\n3 WATER 9.00\n1 CRAB SUIZA 13.25\n1 SHRIMP VERACRUZ 14.95\n1 ENCHILADA 4.95\n1 FAJITA BF 13.95\n1 TAKE QUT## 0.25\n4 HH MIGUELS MARGARIT @ 3.38 13.52\nSubtotal 60.87\nTax 4.21\n05:19PM Total 65.14\nOI CACE DAY ynIID CLEAVER",
  "checksum": "fail",
- "runtime_s": 1.4302576251793653,
+ "runtime_s": 0.8431863280000016,
  "rectify_info": {
   "fallback": false,
   "quad": [

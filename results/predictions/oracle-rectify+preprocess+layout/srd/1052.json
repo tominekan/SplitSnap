@@ -1,8 +1,8 @@
 {
  "items": [
   {
-   "name": "Q) Imp White",
-   "qty": 1,
+   "name": "Qo) Imp White",
+   "qty": 4,
    "price": 7.75
   },
   {
@@ -35,9 +35,9 @@
  "tax": 7.68,
  "tip": null,
  "total": null,
- "raw_text": "INGA wy\n255-41 Jericho Turnotke\nFloral Park, NY 11001\nTel: 718.343-4816\nwew .nancysrestaurant .net\n106 Tom\nCheck: 1075 Guests: 2\nTable: 34-1\n09/24/2016 08:22PM\nDINE IN\n1 Q) Imp White 7.75\n1 Blue Moon Tap 6.00\n1 Mozzarella&Tomato 8.95\n1 Pork Quesadilla 9.95\n1 Fren Onion Soup 5.95\n1 Pork Chop 21.95\n1 Hanger Sizzle 24.95\nSUBTOTAL 88.50\nTax 7.68\nea) rei PaA it",
+ "raw_text": "INaTy\n255-41 Jericho Turnotke\nFloral Park, NY 11001\nTel: 718.343-4816\nwew .nancysrestaurant .net\n106 Tom\nCheck: 1075 Guests: 2\nTable: 34-1\n09/24/2016 08:22PM\nDINE IN\n4 Qo) Imp White 7.75\n1 Blue Moon Tap 6.00\n1 Mozzarella&Tomato 8.95\n1 Pork Quesadilla 9.95\n1 Fren Onion Soup 5.95\n1 Pork Chop 21.95\n1 Hanger Sizzle 24.95\nSUBTOTAL 88.50\nTax 7.68\noe mei PaA it",
  "checksum": "unchecked",
- "runtime_s": 2.0490742090623826,
+ "runtime_s": 1.0100355590000163,
  "rectify_info": {
   "fallback": false,
   "quad": [

@@ -6,13 +6,13 @@
    "price": 45455.0
   }
  ],
- "subtotal": null,
- "tax": null,
+ "subtotal": 45455.0,
+ "tax": 4545.0,
  "tip": null,
  "total": 50000.0,
- "raw_text": "e DP ums * 2\n. >» € &\n* r) ry ca * he\n45 »\n>\n1 [REG] BLACK SAKURA 45,455\n1 COOKIE DOH SAUCES 0\n1 NATA DE COCO 0\nSub Total 45 455\nPBt (10%) 4,545\nRounding )\nTotal 50,000\na\n‘ 73\nCard Payment 50,000\n: - kick\n“ee # » ter tus *.",
- "checksum": "fail",
- "runtime_s": 2.9500951669178903,
+ "raw_text": "e | ey * @\n* > é &\n% 494 roc *\nan ,\n>e\n1 [REG] BLACK SAKURA 45,455\n1 COOKIE DOH SAUCES 0\n1 NATA DE COCO 0\nSub Total 45,455\nPB1 (10%) 4545\nRounding )\nTotal 50,000\n»\n‘ 73\nCard Payment 50,000",
+ "checksum": "pass",
+ "runtime_s": 1.790432495999994,
  "rectify_info": {
   "fallback": false,
   "quad": [

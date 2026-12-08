@@ -1,0 +1,33 @@
+{
+ "items": [],
+ "subtotal": null,
+ "tax": null,
+ "tip": null,
+ "total": null,
+ "raw_text": ". a - ,\n, . ;\nj } A\n_ ~\nOe,\n- =< ie '_-\n: ;\n| ren? eee\n~ ~ .« @ . > ~ an)\ni. Ane\nue}\n#7 NN.",
+ "discount": null,
+ "checksum": "unchecked",
+ "runtime_s": 2.9810259739999765,
+ "rectify_info": {
+  "fallback": false,
+  "quad": [
+   [
+    67.03561401367188,
+    0.0
+   ],
+   [
+    943.952392578125,
+    0.0
+   ],
+   [
+    943.952392578125,
+    1506.513671875
+   ],
+   [
+    67.03561401367188,
+    1506.513671875
+   ]
+  ],
+  "method": "paper+crop"
+ }
+}

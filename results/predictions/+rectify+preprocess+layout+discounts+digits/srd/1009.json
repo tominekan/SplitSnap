@@ -1,0 +1,33 @@
+{
+ "items": [],
+ "subtotal": null,
+ "tax": null,
+ "tip": null,
+ "total": null,
+ "raw_text": "Pautucke\nuuu mle Star s jorante con\ngoogle Fagebook/velpyteap\ndvisor\nsels\nServer: PH BAR P\n08/09/19 4:\nCheck 84 103 94598 iy\nteak Typ Skevecs $12.\niattg Gorgonzola $12.\nfae a4 =\notal 33 “4 L\na a —\nestaurant Hours\n@r.mdause 2Qefifinn .",
+ "discount": null,
+ "checksum": "unchecked",
+ "runtime_s": 1.934522565999714,
+ "rectify_info": {
+  "fallback": false,
+  "quad": [
+   [
+    45.751129150390625,
+    0.0
+   ],
+   [
+    347.0,
+    0.0
+   ],
+   [
+    347.0,
+    347.0
+   ],
+   [
+    45.751129150390625,
+    347.0
+   ]
+  ],
+  "method": "paper+crop"
+ }
+}

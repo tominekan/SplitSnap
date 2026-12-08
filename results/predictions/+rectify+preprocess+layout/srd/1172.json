@@ -11,7 +11,7 @@
    "price": 2.15
   },
   {
-   "name": "LUNCH FASLTAS",
+   "name": "LUNCH FASI[AS",
    "qty": 1,
    "price": 7.75
   },
@@ -26,13 +26,13 @@
    "price": 1.25
   }
  ],
- "subtotal": null,
- "tax": null,
+ "subtotal": 16.39,
+ "tax": 1.36,
  "tip": null,
- "total": 16.39,
- "raw_text": "Hexican Restaurant\nSt.\n305 Wl\nMatthews 105)\nme) 7 4 \\\nServer: ccovthurt Station: 10\n2 ae : —_\nOrder ¥. 403593 ~ Dine In\nTable: 9 Qests: 1\n1 GUACAMOLE DIP 3.99\n1 OLET COKE 2,15\n«1 LUNCH FASLTAS , 7.75\n- 1 TORTILCAS (3) 1.25\n\"1 SOUR GREAM 1.25\nSus TOTAL. 16.39\nJax tf: 1.36\n12/2/2017 11:48:\nTHAIX YOY!\nA yp\nTOL: $11.15\n)) tet ((",
- "checksum": "pass",
- "runtime_s": 1.8363987090997398,
+ "total": 1.15,
+ "raw_text": "Mexican Restaurant\nSt\n305 WA .\nHatthews, 1054\nme) 7 \\\nServer: ccovthunt Station: 10\no A a ‘ —_—\nOrder #. 403593 « Dine In\nTable: 9 Qests: 1\n1 GUACAMOLE DIP 3.99\n1 OLET COKE 2,15\n«\\ LUNCH FASI[AS ; 7.75\n1 TORTILCAS (3) 1.25\n* 1 SOUR GREAM 1.25\nSUB TOTAL. 16.39\nTax t: 1.36\n12/2/2017 11:48:\nTHANX YOU!\na /\nTOTAL: $1.15\n| ») itt ((",
+ "checksum": "fail",
+ "runtime_s": 1.2069065449998106,
  "rectify_info": {
   "fallback": false,
   "quad": [

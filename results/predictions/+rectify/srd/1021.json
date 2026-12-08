@@ -4,9 +4,9 @@
  "tax": null,
  "tip": null,
  "total": null,
- "raw_text": "HAWW/I ETHIOPIAN RESTAU\n1125 QUEEN ST\nALEXANDRIA, VA 22314 ‘\n7037179740\nORDER: Table 2\nDine In\nCashier: Mosa ane\n13-Jul-2018 8:53:47P.\nTransaction 000016\nGuest 1\n1 26.Fish Goulash\n7 30.Dullet\n1 34, Vegetarian Dish %\nSubtotal",
+ "raw_text": "HAWW/I ETHIOPIAN RESTAU\n1125 QUEEN ST\nALEXANDRIA, VA 22314 ‘\n7037179740\nORDER: Table 2\nDine In\nCashier: Mosa ae\n13-Jul-2018 8:53:47P.\nTransaction 000016\nGuest 1\n71 26.Fish Goulash\n7 30.Dullet\n1 34, Vegetarian Dish ¥\nSubtotal",
  "checksum": "unchecked",
- "runtime_s": 0.5868190829642117,
+ "runtime_s": 0.667790721000074,
  "rectify_info": {
   "fallback": false,
   "quad": [

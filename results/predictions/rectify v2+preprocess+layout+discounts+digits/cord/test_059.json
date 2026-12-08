@@ -1,0 +1,59 @@
+{
+ "items": [
+  {
+   "name": "oT oy",
+   "qty": 1,
+   "price": 76000.0
+  },
+  {
+   "name": "i Kepiting 7-8.dons Uniily",
+   "qty": 1,
+   "price": 277870.0
+  },
+  {
+   "name": "i dang Telur Asin. Regular",
+   "qty": 1,
+   "price": 47500.0
+  },
+  {
+   "name": "ikailan Rssg",
+   "qty": 1,
+   "price": 45000.0
+  },
+  {
+   "name": "i irs Of",
+   "qty": 1,
+   "price": 37600.0
+  }
+ ],
+ "subtotal": null,
+ "tax": 64849.0,
+ "tip": null,
+ "total": null,
+ "raw_text": "ome 8\ni. a\nae ahi aD a od\nSE BES wey\njhe ter\nTEE PGS.\nSTL\nVat x Ay 4 & ‘\naa ae\n+ See es % Na ny _ : woe ee a ——\n.\noe)\nSe ey)\nease com ubtD GnGD Ones muse 420) eer O60) G=™ A2EP oes quem comm pamm Man CoUt oEEE dent Onno Sete Cts Sent cain eoEs que erEe ape ctan coue Dae Orem asap aman shen cvey enfs Sone cone mmm\nmee ete en mmr\n2 Tahu. “Tei oT oy 76,000\n5 Te 3G 8\ns.2 ro Sa op wie | . . fT ae aon\ni Kepiting 7-8.dons ~ Uniily 0.7 277,870\nsm eel.\ni yet)\n, 7H f\nry\ni dang Telur Asin. - Regular” 47-500 |\nikailan 2? Rssg 0 00 45,000 ©\nbManteu’- 2 pes 7 8 OD\n2 Sueet Tea 46 OO\n7 Nasi Putin ae nan\né - “tT _ co, . “04\ni Hantau.- \"3 irs Of 37,600\nTotal Ther; 2 Total ty ai\nSubtotal: LB 498\nTax an | _ 64,849\n“= ce F aE ner ae ae es\na oe oe . Seeid = CELE\now eee ee ee ee ee es ee ee ee ee ee eee ee Oe oe ee Om oe oe ew ee Oe et Oe ae em ee ae oe oe oe ee we he Ot ee Oe ow\n°",
+ "discount": null,
+ "checksum": "unchecked",
+ "runtime_s": 19.883876701999952,
+ "rectify_info": {
+  "fallback": false,
+  "quad": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    2619.892578125,
+    0.0
+   ],
+   [
+    2619.892578125,
+    4031.0
+   ],
+   [
+    0.0,
+    4031.0
+   ]
+  ],
+  "method": "paper+crop"
+ }
+}

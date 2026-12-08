@@ -3,16 +3,16 @@
   {
    "name": "SFT TACO BF",
    "qty": 1,
-   "price": 6.99
+   "price": 9.98
   }
  ],
  "subtotal": 5.98,
  "tax": 0.6,
  "tip": null,
  "total": null,
- "raw_text": "(425) 486-4472\n6733 RE 181TH ST\nKENMORE WA 98028\nDT >248\nest 04/24/2018\nCashier\n07248 rte\n30126\nOrder Type Orie Thru\nSFT TACO BF 6.99\nSubtotal 5.98\nTax 0.60\nDrive Thru Total 6.5S\nCASH $10.00\nChange $3.41\nThank you,\nPlease cose acain!",
+ "raw_text": "(425) 486-4472\n6733 NE 181TH ST\nKENMORE WA 98028\nDT >248\nest 04/24/2018\nCashier\nCashie 7:08 PH\n30126\nOrder Type’ Orive Thru\nSFT TACO BF 9.98\nSubtotal 5.98\nTax 0.60\nDrive Thru Total 6.5S\nCASH $10.00\nChange $3.41\nThank you.\nPlease cose acain!",
  "checksum": "unchecked",
- "runtime_s": 2.379020249005407,
+ "runtime_s": 1.941805259000148,
  "rectify_info": {
   "fallback": null,
   "quad": null

@@ -1,12 +1,12 @@
 {
  "items": [
   {
-   "name": "Chitken Fingers 8.00",
+   "name": "Chicken Fingers 8.00",
    "qty": 1,
-   "price": 8.0
+   "price": 8.06
   },
   {
-   "name": "1! Spley Shrimp 20.00",
+   "name": "Spicy Shrimp 20.00",
    "qty": 1,
    "price": 20.0
   },
@@ -21,13 +21,13 @@
    "price": 4.0
   }
  ],
- "subtotal": 7.0,
+ "subtotal": 87.0,
  "tax": null,
- "tip": 8.7,
+ "tip": 3.7,
  "total": 62.7,
- "raw_text": "KALOOKI'S\nbe2 03/14/2015 8:12 PM\nQ cta $300\nDine in Denise\n# «Item Unit Price\n1 Chitken Fingers 8.00 8.00\n1! Spley Shrimp 20.00 20.00\n$ = Steamed Fish tg 28.00 25.00\n2 = Bottled Water 2.00 4.00\nSubtotal $7.00\nService Charge 10% 8.70\nTotal $ 62.70\nThank You\nKalooki's\nBay Rood, Blue Hills\n01649 Providenciales\n©493323388",
+ "raw_text": "KALOOKI'S\nb-2 03/14/2015 8:12 PM\nO cts 5300\nDine in Denise\n# Tem Unit Price\n1 Chicken Fingers 8.00 8.06\n1 Spicy Shrimp 20.00 20.00\n$ = Steamed Fish tg 28.00 25.00\n2 Bottled Water 2.00 4.00\nSubtotal 87.00\nService Charge 10% 3.70\nTotal $ 62.70\nThank You\nKalooki's\nBay Road, Blue Hills\n01649 Providenciales\n©493323388",
  "checksum": "fail",
- "runtime_s": 1.0182717917487025,
+ "runtime_s": 0.8140574860001379,
  "rectify_info": {
   "fallback": false,
   "quad": [

@@ -6,17 +6,12 @@
    "price": 16.75
   },
   {
-   "name": "OYrET sDA",
-   "qty": 1,
-   "price": 3.75
-  },
-  {
    "name": "VONG RIPTENE",
    "qty": 1,
    "price": 9.75
   },
   {
-   "name": "OrET SDA",
+   "name": "OTET SDA",
    "qty": 1,
    "price": 3.78
   },
@@ -35,9 +30,9 @@
  "tax": null,
  "tip": null,
  "total": null,
- "raw_text": "MARTANACCT S$\nRESTAURANT\n‘RBLE 6083 CHECK 39\nRoger @ESTS 6 FER MRI BS19FH\nPREM WHITE 16.75\nPREM RED 10.7S\nOYrET sDA 3.75\n7 UP 3.285\nVONG RIPTENE 9.75\nCnhteken Parm21.75\nSCAMPI MILAN2S. 75\nLING YVONG 2227S\nt/2 PASTA SP16.7S\nOrET SDA 3.78\n7 uIP 3.25\n“WUBTON 132.25\nTax 9276\n*OIAL 207 @31\n-venen Ohe\n> «( Cnet. sees\nnd",
+ "raw_text": "MARTANACCI S\nREFTAURANT\n‘RBLE 6083 CHECK 39\nRoger @ESTS 6 FER MRI BS 19FH\nPREM WHITE 16.75\nPREM RED 10.7S\nOYET SDA 3. 7S\n7 UP 3.285\nVONG RIPTENE 9.75\nCnteken Parm21.75\nSCAMPI MILAN2S. 75\nLING YVONG 22.2785\nt/2 PASTA SP16.7S\nOTET SDA 3.78\n7 uIP 3.25\n“WUBTON 132.25\nTax 9276\nONAL 2407 ©:\nvane Oe\n1- (me Chen. seats\na",
  "checksum": "unchecked",
- "runtime_s": 2.7414428752381355,
+ "runtime_s": 1.1150220209999588,
  "rectify_info": {
   "fallback": null,
   "quad": null

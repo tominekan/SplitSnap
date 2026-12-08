@@ -1,7 +1,7 @@
 {
  "items": [
   {
-   "name": "1001-Chorco Bun",
+   "name": "1001-Choro Bun",
    "qty": 1,
    "price": 22000.0
   }
@@ -10,9 +10,9 @@
  "tax": null,
  "tip": null,
  "total": 22000.0,
- "raw_text": "Le SY OL SE OA ee Se A a te NS AY SOA AO SENS YN eS COR SD He\n1001-Chorco Bun\n22.000 “1 22.000\n6001-Plastic Bag Saall\n0 x1 }\nTotal Itea: 2\notal. 22.000\nash\n=ndered:s r 22,000",
+ "raw_text": "Le SY AT SY SE OA OY ee Sa ee A a te NG eS SOA AO SENS OY eS OO SD He\n1001-Choro Bun\n22.000 “1 22.000\n6001-Plastic Bag Saall\n0 x1 }\nTotal Itea: Z\notal. 22.000\nash\n=ndered:s r 22,000",
  "checksum": "pass",
- "runtime_s": 2.5615189592354,
+ "runtime_s": 2.2566811749998124,
  "rectify_info": {
   "fallback": null,
   "quad": null

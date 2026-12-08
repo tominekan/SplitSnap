@@ -4,9 +4,9 @@
  "tax": null,
  "tip": null,
  "total": null,
- "raw_text": "a yo\nTal 310-270-485\nCoed\nSarah\n12\nTotal Due:",
+ "raw_text": "Sion\nTal 510-270-485\nCad\nSarah\n12\nTotal Due:",
  "checksum": "unchecked",
- "runtime_s": 0.18566124979406595,
+ "runtime_s": 0.17529273500008458,
  "rectify_info": {
   "fallback": false,
   "quad": [

@@ -15,9 +15,9 @@
  "tax": 4.68,
  "tip": null,
  "total": null,
- "raw_text": "GREEN FIELD\n5305 E PACIFIC COAST HWY\nLong Beach, CA 90804\n(562) 597-0906\nServer: Francis Station: 3\nOrder #° 69923 Dine In\nTable: Btl Guests: eC\n1 Coffee 3.00\n2 Lunch yS .90\n1 Coke 3.00\nSUB TOTAL: 51 90\nTax 1: 4.68\n5/e6/2016 12.53:10 PM\nTHANK YOU!",
+ "raw_text": "GREEN FIELD\n5305 E PACIFIC COAST HWY\nLong Beach, CA 90804\n(562) 597-0906\nServer: Francis Station: 3\nOrder #° 69923 Dine In\nTable: Bl Guests: eC\n1 Coffee 3.00\n2 Lunch yS .90\n1 Coke 3.00\nSUB TOTAL: 51 90\nTax 1: 4.68\n5/e6/2016 12.53:10 PM\nTHANK YOU!",
  "checksum": "unchecked",
- "runtime_s": 2.1089829998090863,
+ "runtime_s": 1.1385136839999177,
  "rectify_info": {
   "fallback": false,
   "quad": [

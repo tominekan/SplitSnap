@@ -3,10 +3,10 @@
  "subtotal": 60000.0,
  "tax": null,
  "tip": null,
- "total": 0.0,
- "raw_text": "errr rr rr LL eer.\n901016 -TICKET CP\n2 60.000 £0.000\nTOTAL BISS $ “0,000\nTAX 5 455\nSubtotal 60.000\nTOTAL Ca@ty 2.00 60,000\nm™ 4,0 a\n- EDC CINB NIAGA No: xx7730 60.000\nCIMT UT",
- "checksum": "fail",
- "runtime_s": 2.484674876090139,
+ "total": 60000.0,
+ "raw_text": "errr rr rr ener.\n901016 -TICKET cP\n9 60.000 £0.000\nTOTAL DISS $ ~f0 000\nTAX ‘5 455\nSubtotal 60.000\nToTAL caty 2.00 60,000\nme ae 8\n- EDC CINB NIAGA No: xx7730 60.000\nCIMA UT",
+ "checksum": "pass",
+ "runtime_s": 2.184104586000103,
  "rectify_info": {
   "fallback": false,
   "quad": [

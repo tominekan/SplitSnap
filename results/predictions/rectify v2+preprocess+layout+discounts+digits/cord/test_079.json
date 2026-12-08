@@ -1,0 +1,39 @@
+{
+ "items": [
+  {
+   "name": "1001-Choro Bun",
+   "qty": 1,
+   "price": 22000.0
+  }
+ ],
+ "subtotal": null,
+ "tax": null,
+ "tip": null,
+ "total": 22000.0,
+ "raw_text": "_,\nLe LS Ae LS Se ES ee EE A SS SS a SD OE SNS SD SS SS So cane\n1001-Choro Bun\n22.000 #1 22.000\n6001-Plastic Bag Small\n0 yal 0\naotal Item: 2\notal. ‘22.000\n33h\noe a oe AN ANN",
+ "discount": null,
+ "checksum": "pass",
+ "runtime_s": 2.573018116999947,
+ "rectify_info": {
+  "fallback": false,
+  "quad": [
+   [
+    25.6500244140625,
+    -20.6387939453125
+   ],
+   [
+    591.18115234375,
+    -20.6387939453125
+   ],
+   [
+    591.18115234375,
+    716.6124267578125
+   ],
+   [
+    -17.852386474609375,
+    700.585205078125
+   ]
+  ],
+  "method": "otsu"
+ }
+}

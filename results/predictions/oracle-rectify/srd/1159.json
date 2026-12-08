@@ -11,7 +11,7 @@
    "price": 10.0
   },
   {
-   "name": "HE",
+   "name": "BEd",
    "qty": 1,
    "price": 3.41
   }
@@ -20,9 +20,9 @@
  "tax": null,
  "tip": null,
  "total": 6.59,
- "raw_text": "= Kensore\nes) 480-4472\nfas Ne 181TH ST\nKENWORE WA 98028\nDT>248\n04/24/2018\n7:08 PH\n30126\nOrder Type: Orive Thru\nSFT TACO BF 5.99\nSubtotal 5.99\nTex 360\nDrive Thru Total 6.59\noe. $10.00\nChange\nHE $3.41\nThank you,\nPlesei ania accenn",
+ "raw_text": "= Kensore\nes) H86 4472\nfas Ne 181TH ST\nKENWORE WA 98028\nDT>248\n04/24/2018\n7:08 PH\n30126\nOrder Type: Orive Thru\nSFT TACO BF 5.99\nSubtotal 5.99\nTx 360\nDrive Thru Total 6.59\noe $10.00\nChange\nBEd $3.41\nThank you,\nPlesei ania acceen",
  "checksum": "fail",
- "runtime_s": 0.3475842080079019,
+ "runtime_s": 0.3421450549999463,
  "rectify_info": {
   "fallback": false,
   "quad": [

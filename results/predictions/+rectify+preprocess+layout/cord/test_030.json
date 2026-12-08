@@ -1,12 +1,18 @@
 {
- "items": [],
+ "items": [
+  {
+   "name": "FO1",
+   "qty": 1,
+   "price": 2063.0
+  }
+ ],
  "subtotal": 3636.0,
  "tax": null,
  "tip": null,
  "total": null,
- "raw_text": "| upon 3 LB ,od6\n-ubtotal «3,636\nFO1 (10/) 2, B64\nDine In Total 31,50\nbach Su, Ulu\nChange . 18,50",
+ "raw_text": "lupon 3 LByod6\nsubtotal «3,636\nFO1 (10/) 2,063\nDine In Total 31,50\nGach Su, udu\nChange . 18, 5u0",
  "checksum": "unchecked",
- "runtime_s": 3.6163620008155704,
+ "runtime_s": 2.77608255500013,
  "rectify_info": {
   "fallback": false,
   "quad": [

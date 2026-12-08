@@ -20,9 +20,9 @@
  "tax": 5.1,
  "tip": null,
  "total": 61.8,
- "raw_text": "VIA EMILIA 9\n1120 18TH ST\nMIAMI BEACH, FL 33139\n7862167150\nORDER: Table 11\nCashier: V.\n27-Apr-2017 6:21:59P\n1 Tagliatella al Ragu’ $14.90\n1 Cappellacci Di Zucca $18.90\n1 Stufato Al Latte Di Ravenna $22.90\n‘Subtotal $56.70\n‘Tax $5.10\nTotal $61.80\nOrder QGVRTH3NM28YC\n‘your review on TripAdvisor or Yelp",
+ "raw_text": "VIA EMILIA 9\n1120 18TH ST\nMIAMI BEACH, FL 33139\n7862167150\nORDER: Table 11\nCashier: V.\n27-Apr-2017 6:21:59P\n1 Tagliatella al Ragu’ $14.90\n1 Cappellacci Di Zucca $18.90\n1 Stufato Al Latte Di Ravenna $22.90\n‘Subtotal $56.70\n‘Tax $5.10\nTotal $61.80\nSRC GVETHSNM26¥C\njus your review on TripAdvisor or Yelp\nd you'll get a free glass of wine!",
  "checksum": "pass",
- "runtime_s": 0.401702833827585,
+ "runtime_s": 0.4107946400001765,
  "rectify_info": {
   "fallback": false,
   "quad": [

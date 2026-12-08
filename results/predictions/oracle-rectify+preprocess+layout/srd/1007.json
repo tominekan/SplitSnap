@@ -6,7 +6,7 @@
    "price": 12.0
   },
   {
-   "name": "Mega Poke Bowl",
+   "name": "Mega Poke Baul",
    "qty": 1,
    "price": 17.0
   },
@@ -21,7 +21,7 @@
    "price": 11.0
   },
   {
-   "name": "Salmon Sashimi",
+   "name": "Salman Sashimi",
    "qty": 1,
    "price": 10.0
   },
@@ -50,9 +50,9 @@
  "tax": 12.71,
  "tip": null,
  "total": 143.71,
- "raw_text": "“pene\nKatana Sushi\n2818 Hewitt Ave\nEverett, WA 938201\n425-512-9361\n2 Oe oe AC ie fe 2\nServer: Michael C\n05/11/18 8:47 PM\nCheck #933 Table B2\nHamachi Collar $12.00\nMega Poke Bowl $17.00\nHamachi - Sashimi $12.00\nHaguro - Sashimi $11.00\nSalmon - Sashimi $10.00\n3 Sockeye Salmon - Sashimi\n$36.00\nHamachi Japapeno $12.00\nSalmon Collar $10.00\nEscolar - Sashimi $11.00\nSubtotal $131.00\nTax $12.71\nTotal $143.71\n2 IC ak 24 2 a 2 3K I5%, +H\nThank You for your visit.",
+ "raw_text": "EE\nKatana Sushi\n2818 Hewitt Ave\nEverett, WA 938201\n425-512-9361\n2 he he HC KC\nServer: Michael C\n05/11/18 8:47 PH\nCheck #933 Table B2\nHamachi Collar $12.00\nMega Poke Baul $17.00\nHamachi - Sashimi $12.00\nHaguro - Sashimi $11.00\nSalman - Sashimi $10.00\n3 Sockeye Salmon - Sashimi\n$36.00\nHamachi Japapeno $12.00\nSalmon Collar $10.00\nEscolar - Sashimi $11.00\nSubtotal $131.00\nTax $12.71\nTotal $143.71\n2 IC ak 2H 2k ak 2 3K I5%, +H\nThank You for your visit.",
  "checksum": "pass",
- "runtime_s": 8.587224167073146,
+ "runtime_s": 1.7836452910000844,
  "rectify_info": {
   "fallback": false,
   "quad": [

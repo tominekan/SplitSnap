@@ -24,15 +24,20 @@
    "name": "Mineral Water",
    "qty": 1,
    "price": 12987.0
+  },
+  {
+   "name": "Mineral Water",
+   "qty": 1,
+   "price": 12987.0
   }
  ],
  "subtotal": 316017.0,
  "tax": null,
  "tip": 45982.0,
  "total": null,
- "raw_text": "Tet eee e @- cece we wecosssrrererre\nChicken Maryland 47619.00\nCappucino (Hot/Iced) 36303 09\nNaga Lychee Juice 3432.\nCafe .atte 30303 .UU\nHot Chocolate Marsnmallo 30303 .Gt\nChicken Cesar Salad 43290 .00\nMineral Water 12987 .0F\nMineral Water 12987...\nLychee/Peach/Lemon/Mango 2° .74.09\nChicken Maryland 47619.00\nSubtotal] 316017 60\nService Charge 5% + 45982 .68\nTgTHl 365000.00",
+ "raw_text": "Chicken Maryland 47619.00\nCappucino (Hot/Iced) 36303 09\nNaga Lychee Juice 34E€32.\nCafe .atte 30303 .UU\nHot Chocolate Marsnmallo 30303 .Gt\nChicken Cesar Salad 43290 .00\nMineral Water 12987 .0F\nMineral Water 12987 .t.\nLychee/Peach/Lemon/Mango 2° .74.09\nChicken Maryland 47619.00\nSubtotal] 316017 60\nService Charge 5% + 45982 .68\nToT 365000.00",
  "checksum": "unchecked",
- "runtime_s": 4.24866524990648,
+ "runtime_s": 1.9872225639999215,
  "rectify_info": {
   "fallback": false,
   "quad": [

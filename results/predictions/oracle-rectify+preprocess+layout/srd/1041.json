@@ -1,14 +1,9 @@
 {
  "items": [
   {
-   "name": "Pewee",
-   "qty": 1,
-   "price": 4.0
-  },
-  {
    "name": "C&a-Caa",
    "qty": 1,
-   "price": 205.6
+   "price": 25.6
   },
   {
    "name": "a2 QS ORANGE",
@@ -20,9 +15,9 @@
  "tax": null,
  "tip": null,
  "total": 17.0,
- "raw_text": "lac Source\nF Be Acain Ure\nPath §7ORle\ntw OF) .2ieae ¢ le Of “255\nNOTE\n1 Pewee >.80 4.00\n1 C&a-Caa 5.00 205.60\na2 QS ORANGE 5@ 5.40\nTOTAL EURO *17 .00\nH.T TVA 10% os, 4s\nCONT TVA 10% 01.55\nTOTAL TTC 10% 017.00\nTen. 01,48.26.44.8)\nMERC] DE VOTRE VISITE",
+ "raw_text": "lac Source\nBe Aan gente\nPath G7 ARIS\nPAL 21000 7 Qs Of AUIS\nNOTE\nL PewsieR >.80 % 00\n1 C&a-Caa 5.00 25.60\na2 QS ORANGE 50 5.40\nTOTAL ELRO *17 .00\nH.T TVA 10% o15. 4S\nCONT TvA 10% 1.55\nTOTAL TTC 10% 017.00\nTen. 01,48.26.44.8)\nMERC] DE VOTRE VISITE",
  "checksum": "fail",
- "runtime_s": 1.5088080409914255,
+ "runtime_s": 0.8728774930000327,
  "rectify_info": {
   "fallback": false,
   "quad": [

@@ -1,12 +1,63 @@
 {
- "items": [],
+ "items": [
+  {
+   "name": "1 t Sicite Babi",
+   "qty": 1,
+   "price": 65000.0
+  },
+  {
+   "name": "4 2 Hetplate Tahu",
+   "qty": 1,
+   "price": 58000.0
+  },
+  {
+   "name": "77 42 OF Fish Fillet Garic",
+   "qty": 1,
+   "price": 108000.0
+  },
+  {
+   "name": "vd 1 LM Pork Belly",
+   "qty": 1,
+   "price": 8000.0
+  },
+  {
+   "name": "24 1 Siew Mat",
+   "qty": 1,
+   "price": 38800.0
+  },
+  {
+   "name": "sf 2 Kwan Yin Cup",
+   "qty": 1,
+   "price": 50006.0
+  },
+  {
+   "name": "L Herbal Jelly",
+   "qty": 1,
+   "price": 38000.0
+  },
+  {
+   "name": "iy 1) Onde- Onde",
+   "qty": 1,
+   "price": 3005.0
+  },
+  {
+   "name": "Ss TEMS 13",
+   "qty": 1,
+   "price": 561300.0
+  },
+  {
+   "name": "af S@rvice charge",
+   "qty": 1,
+   "price": 42135.0
+  }
+ ],
  "subtotal": null,
  "tax": null,
  "tip": null,
  "total": null,
- "raw_text": "s\nm\nvor\nwos\n(oP 4\n\" ™\ne\nPo\n= J\nan ,\n> ao:\na ¢ 4\nsa\n. ae .\ntee\n‘\n. -\nPy\n’\n~# ne ene eee ee cere ee ee ee\nss I TE M $:13\n—s\n“a Service charge\ncal PPA\nR wo mot\noad 0d Nate ety. £eAiseseoog\n7 -— ( ™ i fe... 7a —_— i\nSa Pavan * Gan ” ‘es, Sy * ae Se a Pe ME it Tee\n- me Street ser usstt2 -\n- -_- «2 Se BSS S — sae\n1 XLB Org Park: 1%\n1 = Sieito Babi\ni tfatplate Tahu\n1 =6OF Fish Fillet Garle\n1 LM Pork Belly\n1 Siew Mat\n* Kwan Yin Cup\nL Herbal Jelly\nt Onde-Ande\n- =e\nPee!\nay\n78,000\n65,000\n58,000\n108,000\n3,000\n38,800\n50,000\n38,000\n3,005\nee ed\n561,80 0\n42,135\n60,394\noeny $20\n-—= ~-, << +o ow",
+ "raw_text": "o a . a Pad » ake an “<\nSy mM a . 9K; . 3 Ra 2\nRee bak Pe Sania\n‘\n- ome tt Tet esse crest - c,d\n_ 2 oe “ete wc aeen —-— 2am oe er\n“S) Ll XL Org Park 10x ‘78, 000\n* 1 t Sicite Babi 65,000\n4 2 Hetplate Tahu 58,000\n“77 42 OF Fish Fillet Garic 108,000\nvd 1 LM Pork Belly $8,000\n24 1 Siew Mat 38,800\nsf 2 Kwan Yin Cup 50,006\n~{ L Herbal Jelly 38,000\niy 1) Onde- Onde 3,005\nSs TEMS 13 561,300\n“af S@rvice charge 42,135\ncA PEA 60, 394\na iT © 2Aleorar ote wy’ fy\n= iN - { ~~ .t e.,.- = a _ —_— , a es “oe -—m™ om ~e@ -oe\noT. -.. Pb n - too tes, res cae y-s— . ~\neo “Say 0 ies » x ale ye a at oe moo, Wig Tes, oot ren: ee Tia ee ;\n“ = ‘ aaa ‘ : a ‘ “_ . * i. ° Pat :\n<4, eT rr wo aye oe be eae Ra ss to fekos, Peay ; i\nwe ge yl 74, - a i Oe cr - Pr iid 200 2 tn “a” rr open?",
  "checksum": "unchecked",
- "runtime_s": 11.016919959103689,
+ "runtime_s": 9.443944879000128,
  "rectify_info": {
   "fallback": false,
   "quad": [

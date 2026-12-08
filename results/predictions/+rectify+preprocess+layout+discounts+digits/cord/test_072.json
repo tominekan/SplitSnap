@@ -1,0 +1,33 @@
+{
+ "items": [],
+ "subtotal": null,
+ "tax": null,
+ "tip": null,
+ "total": null,
+ "raw_text": "(\n4\n{ Choco Devil 15,905. y\nahaa tet _™",
+ "discount": null,
+ "checksum": "unchecked",
+ "runtime_s": 1.8339165469999443,
+ "rectify_info": {
+  "fallback": false,
+  "quad": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    863.0,
+    0.0
+   ],
+   [
+    863.0,
+    849.41455078125
+   ],
+   [
+    0.0,
+    849.41455078125
+   ]
+  ],
+  "method": "paper+crop"
+ }
+}

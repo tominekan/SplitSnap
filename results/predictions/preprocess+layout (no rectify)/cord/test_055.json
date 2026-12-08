@@ -4,9 +4,9 @@
  "tax": null,
  "tip": null,
  "total": 2000.0,
- "raw_text": "FO reese ART $2,000\nTOTAL 2 ,000\nCARD dé ,000\n:\nve\nwe",
+ "raw_text": "FAO ree AT $2,000\nTOTAL 2 ,000\nCARD 4 ,000\n:\nee\n-\nrs",
  "checksum": "unchecked",
- "runtime_s": 3.175920542096719,
+ "runtime_s": 1.9518671299999824,
  "rectify_info": {
   "fallback": null,
   "quad": null

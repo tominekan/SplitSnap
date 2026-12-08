@@ -26,7 +26,7 @@
    "price": 2.15
   },
   {
-   "name": "CHZ_ BURGERSSPEC",
+   "name": "CHZ_ BURGER®SSPEC",
    "qty": 1,
    "price": 7.57
   },
@@ -45,9 +45,9 @@
  "tax": 2.46,
  "tip": null,
  "total": null,
- "raw_text": "CHRIS\nHAMBURGERS\n3950 © SLAUSON MAYWOOD, CA 90270\nPHONE 323-588-1607\nMC #01\nREG CASHIER 11-24-2017 12:13 PM 000072\nMISC $0.01\nB CHZ B SPC $8.80\nho pickles\nF FRIES - LRG $3.66\nCRISPY\nCRISPY\nF FRIES - LRG $3.66\nCRISPY\nPREM MED DRINK $2.15\nhorchata ~_ oe\nCHZ_ BURGERSSPEC $7.57\nnid onions\nEAT—-IN\nTAXABLE SALES $25.85,\nTAX $2.46\nTL $28.31\nCASH $40.00\nCG $11.69\nORDER # oo000000052\nPLEASE HELP US SERVE YOU BETTER\nSERVICE WAS VERY GOOD [J\nGood Cal\nPOOR (eal",
+ "raw_text": "CHRIS\nHAMBURGERS\n3950 © SLAUSON MAYWOOD, CA 90270\nPHONE 323-588-1607\nMC #01\nREG CASHIER 11-24-2017 12:13 PM 000072\nMISC $0.01\nB CHZ B SPC $8.80\nho pickles\nF FRIES - LRG $3.66\nCRISPY\nCRISPY\nF FRIES - LRG $3.66\nCRISPY\nPREM MED DRINK $2.15\nhorchata ea\nCHZ_ BURGER®SSPEC $7.57\nnid onions\nEAT-IN\nTAXABLE SALES $25.85,\nTAX $2.46\nTL $28.31\nCASH $40.00\nCG $11.69\nORDER # oo000000052\nPLEASE HELP US SERVE YOU BETTER\nSERVICE WAS VERY GOOD ta\nGood Cal\nPOOR (eal",
  "checksum": "unchecked",
- "runtime_s": 0.6727864581625909,
+ "runtime_s": 0.6873880969999391,
  "rectify_info": {
   "fallback": false,
   "quad": [

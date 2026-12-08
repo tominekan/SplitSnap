@@ -11,7 +11,7 @@
    "price": 20.0
   },
   {
-   "name": "Hotlled Water",
+   "name": "Gotlled Water",
    "qty": 2,
    "price": 2.0
   }
@@ -20,9 +20,9 @@
  "tax": null,
  "tip": null,
  "total": null,
- "raw_text": "KALOOKI'S\nba 03/14/2015 8:12 PM\noct 3200\nDine In Denise\ntem Unit Priew\n1\" chitkan Fingers 00 8.00\n1 Spicy shrimp 20.00 20.00\n1 Steamed Fish Ug 25,00 25.097\n2 Hotlled Water 2.00\nSubtotal\nService cherge 10%\nTotal\nb Thank You\nKelooks vV—\n“Bey Red, Blue Hille",
+ "raw_text": "KALOOKI'S\nbe 03/14/2015 8:12 PM\noct 3200\nDine In Denise\n# tem Unit Priew\n1\" chitkan Fingers 00 8.00\n1 Spicy shrimp 20.00 20.00\n1 Steamed Fish tg 25.00 25.097\n2 Gotlled Water 2.00\nSubtotal\nService cherge 10%\nTotal\nbs Thank You\nKelooks —\n“Bay Read, Blue Hille",
  "checksum": "unchecked",
- "runtime_s": 0.3345656259916723,
+ "runtime_s": 0.32882400599987704,
  "rectify_info": {
   "fallback": false,
   "quad": [

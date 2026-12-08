@@ -1,12 +1,12 @@
 {
  "items": [],
- "subtotal": 793.17,
+ "subtotal": 73.17,
  "tax": null,
  "tip": null,
  "total": null,
- "raw_text": "Ros ebud on Rush\n720 North Rush Street\nChicago, IL\n312-266-6444\nDate: Juli5’17 04:07PM\nCard tyof Visa\nAcct ¢#: XXXXXXXXXXXX9426\nCard Entry: SWIPED\nTrans Type: PURCHASE\nTrans Key: G1G005625257729\nAuth Code: 190275\nCheck: 1738\nTable: 81/1\nServer: 226 Chelsea\nSubtotal: 793.17\nTIP_ | LLL Le ee\nTOTAL\nThank You!",
+ "raw_text": "Rosebud on Rush\n720 North Rush Street\nChicago, IL\n312-266-6444\nDate: Jul15’17 04:07PM\nCard tyef, Visa\nAcct ¢#: XXXXXXXXXXXX9426\nCard Entry: SWIPED\nTrans Type: PURCHASE\nTrans Key: G1G005625257729\nAuth Code: 190275\nCheck: 1738\nTable: 81/1\nServer: 226 Chelsea\nSubtotal: 73.17\nTIP_ | Loe Le ee\nTOTAL\nThank You!",
  "checksum": "unchecked",
- "runtime_s": 2.7964303749613464,
+ "runtime_s": 1.6391781980000815,
  "rectify_info": {
   "fallback": false,
   "quad": [

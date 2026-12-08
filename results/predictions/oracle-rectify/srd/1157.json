@@ -1,12 +1,18 @@
 {
- "items": [],
+ "items": [
+  {
+   "name": "SALMON",
+   "qty": 1,
+   "price": 7.98
+  }
+ ],
  "subtotal": null,
  "tax": null,
  "tip": null,
  "total": null,
- "raw_text": "COLLEGE OF SOUTHERN NEVADA\nRUSSELL'S RESTAURANT\n108 SERV 7\nso=-\nTb) 55/1 chk 44a\nj Gctos'14 12:10PK\n1 LATTE\n#N0_ FLAVOR —\n1 SALMON\nNE OF SOUTHERN NEVADA\nE HOSPITALITY EDUCATION\nTAKES LIFE",
+ "raw_text": "COLLEGE OF SOUTHERN NEVADA\nRUSSELL'S RESTAURANT\n108 SERV 7\n‘Tel 88/1 chi sage\nj Gctos'14 12: 10PK\n1 LATTE i\n#N0_ FLAVOR —\n1 SALMON 7.98\niE OF SOUTHERN NEVADA\nRE HOSPITALITY EOUCATION\nTAKES LIFE",
  "checksum": "unchecked",
- "runtime_s": 0.2904739580117166,
+ "runtime_s": 0.2830359409999801,
  "rectify_info": {
   "fallback": false,
   "quad": [

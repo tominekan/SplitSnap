@@ -1,0 +1,49 @@
+{
+ "items": [
+  {
+   "name": "DRT",
+   "qty": 1,
+   "price": 9.99
+  },
+  {
+   "name": "net",
+   "qty": 1,
+   "price": 9.99
+  },
+  {
+   "name": "Tol",
+   "qty": 1,
+   "price": 10.94
+  }
+ ],
+ "subtotal": null,
+ "tax": null,
+ "tip": null,
+ "total": null,
+ "raw_text": "CHURCH'S CHICKEN 84717\n7635 WINNETKA\nCANOGA PARK CA 818\n-- #2753 6 3-- DRT]\n190 U 9.99\nnet 9.99\nTXTL S$\nTol 10.94\nAS 11.€0\nwy Fs]\nMII TITTITIII rr risritrirtit)\nTHAW OX TOME AGAIN ft\na,\n‘an Fea\nW203. 25” sig WAY.21°19 REGLOO2",
+ "discount": null,
+ "checksum": "unchecked",
+ "runtime_s": 2.493755184000065,
+ "rectify_info": {
+  "fallback": false,
+  "quad": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    249.0,
+    0.0
+   ],
+   [
+    249.0,
+    249.0
+   ],
+   [
+    0.0,
+    249.0
+   ]
+  ],
+  "method": "paper+crop"
+ }
+}

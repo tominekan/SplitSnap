@@ -1,12 +1,17 @@
 {
  "items": [
   {
-   "name": "Friendlin",
+   "name": "Taste/R BLACK PEPPER MEATBALL PAS",
    "qty": 1,
-   "price": 2300.0
+   "price": 79000.0
   },
   {
-   "name": "of Attentiv ee ween ee cee",
+   "name": "p Prompt",
+   "qty": 1,
+   "price": 2190.0
+  },
+  {
+   "name": "Attentiv ee eee eee cere",
    "qty": 1,
    "price": 250690.0
   }
@@ -15,9 +20,9 @@
  "tax": null,
  "tip": null,
  "total": null,
- "raw_text": "FOOD\nHe Us i (Ppa Ver MM 4\nmrt\nPresenta{/ | “did u Me li a i ae | ul 7 i 7. mae >\n. BEVERA\n~, | Quality/\n” | Presenta\n| - Taste/Ra weer PEED SE ESET SES SSE SESS\na 1 BLACK PEPPER MEATBALL PAS 7Q ,000\n1 TRUFFLE CREAM q {800\nSERVIC 1 EARL GREY MILK TEA 59 ,O00\nFriendlin SUBTTL 215 , DOU\nServies Charge 6% \\2,300\nof Prompt TAX 10% 22,190\n| Attentiv ee ween ee cee\nTime/W TOTAL 250, 690\nie, OTHERS \"\n| Cleanline\n. Ambiance\nValue for!\nee",
+ "raw_text": "FOOD\nQuality/K} i i Trad I AR, rn a ui Wl Hi a ne 7] ii rT a r ih\nTaste/Rat ltl ENE — es\nro et ape cee ts ee as aot aoe tee tw Sos webs pm Oa OT OO Sd Leet OOD OMI) Ber OER AEE RED Sone moet\n. BEVERA\n~, | Quality/\n2.4 Presenta\noa Taste/R weet HE ESS SEES NST SSS SES SESE\n* 3 1 BLACK PEPPER MEATBALL PAS 79 ,000\n7 1 TRUFFLE CREAM i ,900\nSERVIC 1 FARL GREY MILK TEA B8 , 000\nFriendlin SUBTTL 2\\0 NON\np Service Charge 6% \\2 300\nvf Prompt TAX 10% 2,190\n“| Attentiv ee eee eee cere\n| Time/W TOTAL 250, 690\nie, OTHERS \"\n| Cleanline\n\"| Ambiance\nValue for!\n__",
  "checksum": "unchecked",
- "runtime_s": 12.757847292115912,
+ "runtime_s": 8.023492457999964,
  "rectify_info": {
   "fallback": null,
   "quad": null

@@ -10,9 +10,9 @@
  "tax": 3600.0,
  "tip": null,
  "total": 39600.0,
- "raw_text": "Kroket ~\n1x @12.000 42.000\nArem Arem\n2x &12.000 24.000\nSubtotal Rp 36.000\nTax (10.0%) Rp 3.600\nTotal Rp 39.600\n{ Other Rp 39.600\no _ __\n©",
+ "raw_text": "Kroket ~\n1x @12.000 42.000\nArem Arem\n2x &12.000 24.000\nSubtotal Rp 36.000\nTax (10.0%) Rp 3.600\nTotal Rp 39.600\n{ Other Rp 39.600\no _ _\n©",
  "checksum": "fail",
- "runtime_s": 3.8049832910764962,
+ "runtime_s": 1.0638648389999616,
  "rectify_info": {
   "fallback": false,
   "quad": [

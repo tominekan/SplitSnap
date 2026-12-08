@@ -1,17 +1,17 @@
 {
  "items": [
   {
-   "name": "PLARIER Sa",
-   "qty": 1,
-   "price": 65.8
+   "name": "PERRIER >a",
+   "qty": 2,
+   "price": 95.0
   },
   {
-   "name": "a COCA-COAA",
-   "qty": 1,
-   "price": 5.0
+   "name": "COCA-CQA",
+   "qty": 2,
+   "price": 5.69
   },
   {
-   "name": "a ORANGE",
+   "name": "a Ws ORANGE",
    "qty": 1,
    "price": 4.4
   }
@@ -20,9 +20,9 @@
  "tax": null,
  "tip": null,
  "total": 17.0,
- "raw_text": "lacSfou rce\n@e Acain ver’ ~\nPath qr anis\nons seen 7 iy Oa At\nNOTE\n1 PLARIER Sa 65.80\na COCA-COAA 5.00 9-05.89\na 65 ORANGE 5 4 4.40\nTOTAL EURO *17 .00\n4.7 TvA 10% os. 4s\nDONT TvA 10% 01.55\nTota, VIC 10% 037.00\nfer 0148.28.44.)\nMERC] DE VOTRE VISITE",
+ "raw_text": "lacSource\n% @e Arcein rer? ~\nhath qr anis\nonus aeee 7 ty Os L015\nNOTE\n2 PERRIER >a 95.00\n2 COCA-CQA 5.60 05.69\na Ws ORANGE 5 4 4.40\nTOTAL EURO *17 .00\n4.7 TvA 10% os. 4s\nDONT TvA 10% 01.55\nTotar VIC 10% 037.00\nfer 0148.28.44.)\nMERC] DE VOTRE VISITE",
  "checksum": "fail",
- "runtime_s": 1.2950863339938223,
+ "runtime_s": 1.074574536,
  "rectify_info": {
   "fallback": false,
   "quad": [

@@ -1,0 +1,49 @@
+{
+ "items": [
+  {
+   "name": "STUFFED ARTICHOKE",
+   "qty": 1,
+   "price": 18.0
+  },
+  {
+   "name": "BK FETT AL PORCINI",
+   "qty": 1,
+   "price": 36.0
+  },
+  {
+   "name": "BROC BROCE RAGE Gh",
+   "qty": 1,
+   "price": 10.5
+  }
+ ],
+ "subtotal": null,
+ "tax": null,
+ "tip": null,
+ "total": null,
+ "raw_text": "Trattoria ce\n328 ashinaton treet\n201 i teah 180\nTABLE # 4\nCHECK# 27273\nRATE(TIME 7/1/2018 5:53:48 PM\nSERVER: Gastone\nSTATION: 04\nItem Count: 4\n1 STUFFED ARTICHOKE* $18.00\n1 BK FETT AL PORCINI * $36 .00\n1 BROCE RAGE Gh 35-00\n1 BROC 10.50\n1 ESPRES 8G\n{BBLD. ESPRESSO® a, i\nTax\nGRAND TOTAL si i\nOpened: 7/1/2018 5:53:48 PM",
+ "discount": null,
+ "checksum": "unchecked",
+ "runtime_s": 3.3559638080000695,
+ "rectify_info": {
+  "fallback": false,
+  "quad": [
+   [
+    29.081268310546875,
+    -29.96246337890625
+   ],
+   [
+    752.53125,
+    -29.96246337890625
+   ],
+   [
+    722.0562744140625,
+    1028.71240234375
+   ],
+   [
+    2.581268310546875,
+    1028.71240234375
+   ]
+  ],
+  "method": "paper"
+ }
+}

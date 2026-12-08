@@ -6,12 +6,17 @@
    "price": 33000.0
   },
   {
+   "name": "Chicken Baked Rice vv",
+   "qty": 1,
+   "price": 5000.0
+  },
+  {
    "name": "Fish n Chips",
    "qty": 1,
    "price": 63000.0
   },
   {
-   "name": "fushroon Soup",
+   "name": "fushreon Soup",
    "qty": 1,
    "price": 32000.0
   },
@@ -31,13 +36,13 @@
    "price": 200000.0
   }
  ],
- "subtotal": 248000.0,
+ "subtotal": 238000.0,
  "tax": null,
  "tip": null,
  "total": null,
- "raw_text": "on\nCn en Ret te Oe LE eee! ~ ee en ee eae eae\n1 RedVelvet Cheese Sle 33,000\n1 Chicken Baked Rice vv, 000\n1 Fish n Chips 63,000\n1 fushroon Soup 32,000\n1 Chamomile eu 000\n| 1 Iced Tea 20, O00\nSUBTOTAL 248 , 000\nBervice 17,890\nPBI : 20 g Won\nTOTAL ao1l,435\nCoupon 100,000\nCAS 200,000\nChange 18,545\nfn Cem sOun SD nee ERENT SON) Me Sa Oo es Oe eaae ot Oe OH FE OE om",
+ "raw_text": "on\nCo en Ret te Oe LER Ames ~ eee ee eee eae\n1 RedVelvet Cheese Sle 33,000\n1 Chicken Baked Rice vv 5000\n1 Fish n Chips 63,000\n1 fushreon Soup 32,000\n1 Chamomile eu 000\n| 1 Iced Tea 20, O00\nSUBTOTAL 238 ,000\nBervice 17,890\nPBI : 20 won\nTOTAL ao1,435\nCoupon 100,000\nCAS 200,000\nChange 18,565\nft CR sOuD SD nee SUPERS SON) Mn aD Om ee es Oe eaae Ses oe OD FE Om",
  "checksum": "unchecked",
- "runtime_s": 11.766088125994429,
+ "runtime_s": 8.301865803000055,
  "rectify_info": {
   "fallback": null,
   "quad": null

@@ -1,7 +1,7 @@
 {
  "items": [
   {
-   "name": "Pisa's Cup",
+   "name": "Pina's Cup",
    "qty": 1,
    "price": 14.0
   },
@@ -21,7 +21,7 @@
    "price": 63.0
   },
   {
-   "name": "Amer Kobe Filet",
+   "name": "Aner Kobe Filet",
    "qty": 1,
    "price": 79.0
   },
@@ -60,9 +60,9 @@
  "tax": null,
  "tip": null,
  "total": null,
- "raw_text": "Gordon Ramsay Steak\nParis Las Vegas\n10/21/2014 19:41\nSSSSSsSsssesssssasarisesscsss2re=2\nGordon Raasay Steak\nCheck: 2042367 Table: T-35\nServer: Lomberto Guests: 2\nTerwinal: 42\newwen se seer eessen=--=\nRegular\n1 Pisa's Cup 14.00\n2 The Orifter 28.00\n6 14.00\n1 Kobe Beef Slider 18.00\n1 New York 63.00\n1 Amer Kobe Filet 79.00\n1 Lobster Taf] 38.00\n1 Potato Puree 12.00\n1 Grid Asparagus 13.00\n1 Peppercorn 6.00\n1 Pepsi 6.00\n1 Choc Pot Be Crea 13.09\nSubtota ] 290, 00\nTax 23.\nTotal 313-43",
+ "raw_text": "Gordon Ramsay Steak\nParts Las Vegas\n10/21/2014 19:41\nGordon Raasay Steak\nCheck: 2042367 Table: T-35\nServer: Lomberto Guests: 2\nTerwinal: 42\newwe nse see eeessen---=\nRegular\n1 Pina's Cup 14.00\n2 The Orifter 28.00\n6 14.00\n1 Kobe Beef Slider 18.00\n1 New York 63.00\n1 Aner Kobe Filet 79.00\n1 Lobster Taf] 38.00\n1 Potato Puree 12.00\n1 Grid Asparagus 13.00\n1 Peppercorn 6.00\n1 Pepsi 6.00\n1 Choc Pot Be Crea 13.09\nSubtota ] 290, 00\nTax 23,\nTotal 313-43",
  "checksum": "unchecked",
- "runtime_s": 2.896516209002584,
+ "runtime_s": 2.1125164420000146,
  "rectify_info": {
   "fallback": false,
   "quad": [

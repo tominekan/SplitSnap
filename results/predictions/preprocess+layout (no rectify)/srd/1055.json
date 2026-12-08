@@ -1,7 +1,7 @@
 {
  "items": [
   {
-   "name": "2PC R&B MEAL",
+   "name": "2PC R&B NEAL",
    "qty": 1,
    "price": 5.99
   },
@@ -30,9 +30,9 @@
  "tax": null,
  "tip": null,
  "total": null,
- "raw_text": "ba\nWINGS & THING\n519 FULTON AVE. HEMPSTEAD M8\nTHANKS CALL AGAIN 516-483-093\n#195 IN\n1 #7 2PC R&B MEAL 5.99\nICED TEA\nSUB CORNBREAD\n1 #3 SWING MEAL 6.99\nSIERRA\n1 SUB FIXN\nMAC&CHZ °\n1 #3 SWING MEAL 6.99\nICED TEA\n1 SUB FIXN\nSP RICE\n1 #3 SWING MEAL 6.99\nICED TEA\n1 SUB FIXN\nMACRCHZ\n1 COLL GRN - SMALL 1.19\nNe ee Oe eo ee\nTe ee a ey",
+ "raw_text": "ba\nWINGS & THING\n519 FULTON AVE. HEMPSTEAD M8\nTHANKS CALL AGAIN 516-483-093\n#195 IN\n1 #7 2PC R&B NEAL 5.99\nICED TEA =\nSUB CORNBREAD\n1 #3 SWING MEAL 6.99\nSIERRA\n1 SUB FIXN ;\nMAC&CHZ ,\n1 #3 SWING MEAL 6.99\nICED TEA\n1 SUB FIXN\nSP RICE\n1 #3 SWING MEAL 6.99\nICED TEA\n1 SUB FIXN\nMAC&CHZ\n1 COLL GRN - SMALL 1.19\nTXTL 2\nTOTL 30. ce",
  "checksum": "unchecked",
- "runtime_s": 2.722680708160624,
+ "runtime_s": 1.3489525089999006,
  "rectify_info": {
   "fallback": null,
   "quad": null

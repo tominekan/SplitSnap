@@ -1,23 +1,18 @@
 {
  "items": [
   {
-   "name": "TAK",
+   "name": "EDC CIMB NIAGA No: xx?730",
    "qty": 1,
-   "price": 5455.0
-  },
-  {
-   "name": "EDC CIMB NIAGA No: xx7730",
-   "qty": 1,
-   "price": 60000.0
+   "price": 160000.0
   }
  ],
  "subtotal": 60000.0,
- "tax": null,
+ "tax": 5455.0,
  "tip": null,
  "total": 0.0,
- "raw_text": "901016 -TICKET CP\n2 60.000 £0,000\nTOTAL BIS? $ -K0,000\nTAK 5,455\nSubtotal 60,000\nTOTAL caty 2.00 60,000\nome\n~ EDC CIMB NIAGA No: xx7730 60.000\nper ee rman esas ee seamen eeoesstEeene. es\neneroucoe THen",
+ "raw_text": "901016 -TICKET CP\n2 60.000 £0,000\nTOTAL BIS? $ -h0,000\nTAX ‘5,455\nSubtotal 60,000\nTOTAL cQaty 2.00 60,000\nome fs\n- EDC CIMB NIAGA No: xx?730 160.000\npete e eta eu es ae Eee wen ements tE Bese, ees\nenerTouco THEN",
  "checksum": "fail",
- "runtime_s": 2.3548444588668644,
+ "runtime_s": 2.0831887039998946,
  "rectify_info": {
   "fallback": false,
   "quad": [

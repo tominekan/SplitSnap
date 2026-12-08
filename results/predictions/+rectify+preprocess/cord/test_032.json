@@ -4,9 +4,9 @@
  "tax": null,
  "tip": null,
  "total": null,
- "raw_text": "",
+ "raw_text": "CHANGED",
  "checksum": "unchecked",
- "runtime_s": 9.364535499829799,
+ "runtime_s": 7.192067121000036,
  "rectify_info": {
   "fallback": false,
   "quad": [

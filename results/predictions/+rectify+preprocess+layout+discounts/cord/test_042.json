@@ -1,0 +1,39 @@
+{
+ "items": [
+  {
+   "name": "Chicken HEC. IPcs",
+   "qty": 1,
+   "price": 15000.0
+  }
+ ],
+ "subtotal": 15000.0,
+ "tax": null,
+ "tip": null,
+ "total": null,
+ "raw_text": "/\\ st\nasnaeoewe wae - -~ me cad\n~-— cad\nod een ene a\n. -s2-=\n| Chicken HEC. IPcs\n15.000\ncub Total 15,000\nenone =\nP.Pect IO % 1.590\noist =a\nCaz 0, O(10\nKembal $3, S00",
+ "discount": null,
+ "checksum": "unchecked",
+ "runtime_s": 6.685503715000323,
+ "rectify_info": {
+  "fallback": false,
+  "quad": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    1522.71728515625,
+    0.0
+   ],
+   [
+    1522.71728515625,
+    2871.19775390625
+   ],
+   [
+    0.0,
+    2871.19775390625
+   ]
+  ],
+  "method": "paper+crop"
+ }
+}

@@ -15,9 +15,9 @@
  "tax": null,
  "tip": null,
  "total": null,
- "raw_text": "ABLE 403 CHECK | 37\nRoe wes «rea ten? 10H\nPREM WHITE 10.75\nPREN RED © 1027S\nbier SDA 3:75\naur 3las\nYONG RIPIENE 9.75\n(Chicken Parm2i-75\nSEQuPE naLANaS. 75",
+ "raw_text": "ABLE 403 CHECK | 37\nNelame rat ma)\nPREM WHITE 10.75\nPREN RED 1027S\nbret SDA 3:75\naur 3las\nYONG RIPIENE 9.75\n(Chicken Parm2i-75\nSEQuPE naLAnaS. 75",
  "checksum": "unchecked",
- "runtime_s": 0.3564497090410441,
+ "runtime_s": 0.3011662010001146,
  "rectify_info": {
   "fallback": false,
   "quad": [

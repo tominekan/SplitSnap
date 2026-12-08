@@ -4,9 +4,9 @@
  "tax": null,
  "tip": null,
  "total": null,
- "raw_text": "we ——7e\n33,000\n23,000\n2.00H1 TENS\nTOTAL 66 ,000\n6 600\n61,600\n61,600\n== — — — — — — — — — — —\n====[ SSL SSS = Se -",
+ "raw_text": "33,000\n23,000\n2. 00NITEMS\nTOTAL 56 ,000\n5 600\n61,600\n61,600",
  "checksum": "unchecked",
- "runtime_s": 0.6547054159455001,
+ "runtime_s": 0.6030951239999922,
  "rectify_info": {
   "fallback": false,
   "quad": [

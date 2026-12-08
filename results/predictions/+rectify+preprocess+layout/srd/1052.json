@@ -11,7 +11,7 @@
    "price": 6.0
   },
   {
-   "name": "Mozzarel la&Tomato",
+   "name": "Mozzarel la&Tosaato",
    "qty": 1,
    "price": 9.95
   },
@@ -19,11 +19,6 @@
    "name": "Pork Quesadilla",
    "qty": 1,
    "price": 9.95
-  },
-  {
-   "name": "Fren Onion Soup",
-   "qty": 1,
-   "price": 5.95
   },
   {
    "name": "Pork Chop",
@@ -36,13 +31,13 @@
    "price": 94.18
   }
  ],
- "subtotal": 86.5,
+ "subtotal": 68.5,
  "tax": 7.68,
  "tip": null,
  "total": null,
- "raw_text": "Nancy Ss\n255-41 Jericho Turnpike\nFloral Park, NY 11001\nTel: 718.343-4616\nwow .nancysrestaurant .net\n106 Tos\nCheck: 1075 Guests: 2\nTable: 34-1\n03/24/2018 08:22PH\nDINE IN\n1 g] Imp white 7.75\n1 Blue Moon Tap 6.00\n1 Mozzarel la&Tomato 9.95\n1 Pork Quesadilla 9.95\n1 Fren Onion Soup 5.95\n1 Pork Chop 21,95\n1 Hanger Sizzle 24.95\nSUBTOTAL 86.50\nTax 7.68\nTNTAL DUE $94.18",
+ "raw_text": "Nancy Ss\n255-41 Jericho Turnpike\nFloral Park, NY 11001\nTel: 718.343-4616\nww .nancysrestaurant .net\n106 Tom\nCheck: 1075 Guests: 2\nTable: 34-1\n03/24/2016 08:22Pu\nDINE IN\n1 g] Imp white 7,75\n1 Blue Moon Tap 6.00\n1 Mozzarel la&Tosaato 9.95\n1 Pork Quesadilla 9.95\n1 Fren Onion Soup §.95\n1 Pork Chop 21,95\n1 Hanger Sizzle 24.95\nSUBTOTAL 868.50\nTax 7.68\nTNTAL DUE $94.18",
  "checksum": "unchecked",
- "runtime_s": 1.1780799170956016,
+ "runtime_s": 1.2227617949999967,
  "rectify_info": {
   "fallback": false,
   "quad": [

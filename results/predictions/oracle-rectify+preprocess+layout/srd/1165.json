@@ -10,9 +10,9 @@
  "tax": null,
  "tip": null,
  "total": 64.0,
- "raw_text": "EL CHICO KEXICAN RESTAURANT\nJBR\nTEL : 04-7059680\n1050 Hone Del\nTb] 1014/1 Chk 1958 — Gst 0\nNovi2°16 05:41PM\nHome Delivry\n1 Ts Guac 48.00\n1 Grande Chicken 64.00\nBuritto\n1 Delivery Charge 5.00\nAmount Due 117.00\n###Thank You For Coming***\nHome Delivery No:600561112",
+ "raw_text": "EL CHICO KEXICAN RESTAURANT\nJBR\nTEL : 04-7059680\n1050 Hone Del\nTb] 1014/1 Chk 1958 — Gst 9\nNovi2°16 05:41PM\nHome Delivry\n1 Ts Guac 48.00\n1 Grande Chicken 64.00\nBuritto\n1 Delivery Charge 5.00\nAmount Due 117.00\n###Thank You For Coming+**\nHome Delivery No:600561112",
  "checksum": "fail",
- "runtime_s": 1.331478332867846,
+ "runtime_s": 0.9762824330000512,
  "rectify_info": {
   "fallback": false,
   "quad": [

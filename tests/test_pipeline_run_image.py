@@ -6,11 +6,14 @@ import numpy as np
 import pytest
 
 import pipeline
-from common import ROOT, RESULTS
+from common import ROOT
 from data import load_image
 
 SRD_IMG = ROOT / "data" / "srd" / "1100-receipt.jpg"
-SRD_SAVED = RESULTS / "predictions" / "+rectify+preprocess+layout" / "srd" / "1100.json"
+# The batch pipeline's prediction for this receipt, frozen from a macOS run (Tesseract 5.5.3, conda-forge osx-arm64).
+# Other builds of the same version read a few words differently (results/ is now from a Linux run), so this test
+# needs a reference from the build it runs on.
+SRD_SAVED = ROOT / "tests" / "fixtures" / "srd_1100_rectify_preprocess_layout_macos.json"
 B0 = dict(rectify="none", pre=None, psm=3, parser="regex")
 STAGE_KEYS = {"original", "rectified", "preprocessed", "words", "text", "times"}
 

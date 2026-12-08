@@ -1,11 +1,6 @@
 {
  "items": [
   {
-   "name": "Little Henburger",
-   "qty": 1,
-   "price": 5.19
-  },
-  {
    "name": "Lettuce",
    "qty": 1,
    "price": 0.0
@@ -26,7 +21,7 @@
    "price": 0.0
   },
   {
-   "name": "Grilled Mushroons",
+   "name": "Grilled Hushroons",
    "qty": 1,
    "price": 0.0
   },
@@ -41,7 +36,7 @@
    "price": 0.0
   },
   {
-   "name": "JJalepeno Peppers",
+   "name": "Jalapeno Peppers",
    "qty": 1,
    "price": 0.0
   },
@@ -55,9 +50,9 @@
  "tax": null,
  "tip": null,
  "total": null,
- "raw_text": "1 Little Henburger $5.19\nLettuce $0.00\nPickles $0.00\nTonatoes $0.00\nGrilled Onions $0.00\nGrilled Mushroons $0.00\nMustard $0.00\nf Ketchup $0.00\n, JJalepeno Peppers $0.00\nLarge Fry (€5.78) sin.se\nLarge Soda $2.98\nCheeseburger $7.6\nayo\nLettuc\ny Pickles\nif B80 Sauce\ni 1 Regular Soda)\nSub Total\nSeles Tax\nOrder Total\nMasterCard\nCardd: sexsesexe4e42031\n‘Authorization: 728762\n> Order Closed <-—\nsereasrenaeeesessieeseeseeseies\nDon't throw away your receipt!!!\nuys and you could win!\ninertlemerveeie one rey\n© and F111 out @ brief survey!\n10 lucky people will win a\nFive Guys Gift Card each month\nnecessary\n12/31/2017.",
+ "raw_text": "1 Little Hanburger $5.19.\nLettuce $0.00\nPickles $0.00\nTonatoes $0.00\nGrilled Onions: $0.00\nGrilled Hushroons $0.00\nMustard $0.00\nf Ketchup $0.00\n, Jalapeno Peppers: $0.00\nLarge Fry (@5.73) $11.5e\nLarge Soda $2.98\nCheeseburger $7.6\nKayo\nLettuce\ny Pickles\nHh 880 Sauce\nf 1 Regular Soda\nSub Total\nSeles Tax\nOrder Total\nMasterCard\nCardd: sexsesexe4e42031\n‘Authorization: 728762\n> Order Closed <-—\nsereasrenaeeesessieeseeseeseies\nDon't throw away your receipt!!!\nuys and you could win!\ninertlemerveeie one rey\n© and F111 out @ brief survey!\n10 lucky people will win a\nFive Guys Gift Card each month\nnecessary\n12/31/2017.",
  "checksum": "unchecked",
- "runtime_s": 0.7173143750987947,
+ "runtime_s": 0.8269344349999983,
  "rectify_info": {
   "fallback": null,
   "quad": null

@@ -8,13 +8,16 @@ Item F1 CI: 95% bootstrap over receipts. Checksum (D23): *pass* = items add up t
 
 | config | item P | item R | item F1 (95% CI) | subtotal acc | tax acc | total acc | checksum pass | pass precision | rect fallback | s/img |
 |---|---|---|---|---|---|---|---|---|---|---|
-| B0 | 0.514 | 0.134 | **0.213** (0.12–0.30) | 0.092 | 0.098 | 0.126 | 0.07 | 0.86 | - | 0.70 |
-| +rectify | 0.526 | 0.149 | **0.233** (0.15–0.32) | 0.123 | 0.073 | 0.116 | 0.07 | 1.00 | 0.04 | 0.74 |
-| +rectify+preprocess | 0.496 | 0.257 | **0.339** (0.25–0.42) | 0.246 | 0.146 | 0.274 | 0.15 | 0.93 | 0.04 | 5.32 |
-| +rectify+preprocess+layout | 0.585 | 0.384 | **0.464** (0.38–0.54) | 0.292 | 0.171 | 0.305 | 0.14 | 1.00 | 0.04 | 5.32 |
-| oracle-rectify | 0.526 | 0.153 | **0.237** (0.15–0.33) | 0.092 | 0.122 | 0.168 | 0.05 | 1.00 | 0.63 | 0.75 |
-| oracle-rectify+preprocess+layout | 0.578 | 0.399 | **0.472** (0.38–0.57) | 0.400 | 0.171 | 0.295 | 0.16 | 0.81 | 0.63 | 6.08 |
-| preprocess+layout (no rectify) | 0.564 | 0.377 | **0.452** (0.36–0.54) | 0.338 | 0.195 | 0.316 | 0.14 | 0.93 | - | 6.85 |
+| B0 | 0.500 | 0.131 | **0.207** (0.12–0.30) | 0.092 | 0.098 | 0.126 | 0.07 | 0.86 | - | 1.06 |
+| +rectify | 0.507 | 0.142 | **0.222** (0.13–0.31) | 0.108 | 0.073 | 0.116 | 0.06 | 1.00 | 0.04 | 0.96 |
+| +rectify+preprocess | 0.474 | 0.239 | **0.318** (0.22–0.40) | 0.262 | 0.171 | 0.284 | 0.15 | 1.00 | 0.04 | 3.14 |
+| +rectify+preprocess+layout | 0.583 | 0.381 | **0.460** (0.37–0.54) | 0.338 | 0.195 | 0.326 | 0.17 | 0.94 | 0.04 | 3.14 |
+| oracle-rectify | 0.519 | 0.153 | **0.236** (0.15–0.33) | 0.092 | 0.122 | 0.179 | 0.05 | 1.00 | 0.63 | 0.94 |
+| oracle-rectify+preprocess+layout | 0.551 | 0.384 | **0.453** (0.35–0.55) | 0.415 | 0.195 | 0.326 | 0.19 | 0.84 | 0.63 | 3.57 |
+| preprocess+layout (no rectify) | 0.560 | 0.381 | **0.453** (0.36–0.54) | 0.354 | 0.220 | 0.337 | 0.15 | 0.87 | - | 4.08 |
+| +rectify+preprocess+layout+discounts | 0.586 | 0.381 | **0.462** (0.38–0.54) | 0.338 | 0.195 | 0.326 | 0.17 | 0.94 | 0.04 | 3.14 |
+| +rectify+preprocess+layout+discounts+digits | 0.575 | 0.384 | **0.461** (0.38–0.54) | 0.338 | 0.195 | 0.316 | 0.17 | 0.94 | 0.04 | 4.01 |
+| rectify v2+preprocess+layout+discounts+digits | 0.545 | 0.358 | **0.432** (0.35–0.51) | 0.354 | 0.195 | 0.295 | 0.16 | 0.94 | 0.00 | 4.07 |
 | EasyOCR: +rectify+preprocess+layout | 0.638 | 0.388 | **0.483** (0.40–0.56) | 0.400 | 0.268 | 0.432 | 0.26 | 1.00 | 0.04 | 5.33 |
 | EasyOCR: +rectify+layout (no preprocess, no payment filter) | 0.611 | 0.440 | **0.512** (0.42–0.60) | 0.477 | 0.244 | 0.474 | 0.21 | 1.00 | 0.04 | 4.51 |
 | EasyOCR: +rectify+layout (no preprocess) | 0.654 | 0.437 | **0.523** (0.43–0.61) | 0.477 | 0.244 | 0.474 | 0.26 | 0.96 | 0.04 | 4.51 |
@@ -25,18 +28,31 @@ Field accuracy denominators: subtotal n=65, tax n=41, total n=95 (receipts where
 
 | config | item P | item R | item F1 (95% CI) | subtotal acc | tax acc | total acc | checksum pass | pass precision | CER (mean) | CER (median) | s/img |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| B0 | 0.786 | 0.348 | **0.483** (0.40–0.56) | 0.240 | 0.263 | 0.232 | 0.07 | 0.91 | 0.393 | 0.313 | 0.52 |
-| +rectify | 0.805 | 0.368 | **0.505** (0.43–0.57) | 0.263 | 0.303 | 0.304 | 0.08 | 1.00 | 0.379 | 0.300 | 0.57 |
-| +rectify+preprocess | 0.724 | 0.535 | **0.615** (0.55–0.67) | 0.377 | 0.520 | 0.452 | 0.14 | 0.96 | 0.245 | 0.198 | 2.08 |
-| +rectify+preprocess+layout | 0.689 | 0.552 | **0.613** (0.56–0.66) | 0.449 | 0.566 | 0.554 | 0.20 | 0.97 | 0.245 | 0.198 | 2.08 |
-| oracle-rectify | 0.811 | 0.445 | **0.575** (0.50–0.64) | 0.341 | 0.388 | 0.327 | 0.13 | 1.00 | 0.320 | 0.251 | 0.59 |
-| oracle-rectify+preprocess+layout | 0.751 | 0.658 | **0.702** (0.65–0.75) | 0.485 | 0.612 | 0.548 | 0.20 | 1.00 | 0.178 | 0.132 | 2.12 |
-| preprocess+layout (no rectify) | 0.688 | 0.560 | **0.617** (0.56–0.67) | 0.521 | 0.520 | 0.518 | 0.17 | 0.96 | 0.265 | 0.192 | 3.16 |
+| B0 | 0.786 | 0.347 | **0.481** (0.40–0.55) | 0.240 | 0.263 | 0.232 | 0.07 | 0.91 | 0.393 | 0.313 | 0.60 |
+| +rectify | 0.807 | 0.375 | **0.512** (0.44–0.58) | 0.263 | 0.322 | 0.304 | 0.08 | 1.00 | 0.373 | 0.278 | 0.60 |
+| +rectify+preprocess | 0.731 | 0.555 | **0.631** (0.57–0.69) | 0.383 | 0.526 | 0.435 | 0.13 | 0.95 | 0.247 | 0.186 | 1.50 |
+| +rectify+preprocess+layout | 0.694 | 0.558 | **0.619** (0.56–0.67) | 0.437 | 0.559 | 0.536 | 0.18 | 0.97 | 0.247 | 0.186 | 1.50 |
+| oracle-rectify | 0.810 | 0.448 | **0.577** (0.51–0.64) | 0.347 | 0.388 | 0.321 | 0.12 | 1.00 | 0.321 | 0.258 | 0.59 |
+| oracle-rectify+preprocess+layout | 0.758 | 0.666 | **0.709** (0.66–0.76) | 0.491 | 0.605 | 0.565 | 0.21 | 0.97 | 0.178 | 0.137 | 1.39 |
+| preprocess+layout (no rectify) | 0.701 | 0.574 | **0.632** (0.57–0.68) | 0.533 | 0.533 | 0.506 | 0.17 | 0.97 | 0.269 | 0.191 | 1.77 |
+| +rectify+preprocess+layout+discounts | 0.694 | 0.560 | **0.620** (0.56–0.67) | 0.437 | 0.559 | 0.536 | 0.20 | 0.97 | 0.247 | 0.186 | 1.50 |
+| +rectify+preprocess+layout+discounts+digits | 0.687 | 0.573 | **0.625** (0.57–0.68) | 0.437 | 0.559 | 0.536 | 0.19 | 0.97 | 0.247 | 0.186 | 3.79 |
+| rectify v2+preprocess+layout+discounts+digits | 0.703 | 0.578 | **0.634** (0.58–0.69) | 0.443 | 0.566 | 0.560 | 0.20 | 0.97 | 0.253 | 0.189 | 3.83 |
 | EasyOCR: +rectify+preprocess+layout | 0.556 | 0.411 | **0.473** (0.41–0.54) | 0.437 | 0.612 | 0.589 | 0.18 | 1.00 | 0.248 | 0.183 | 5.13 |
 | EasyOCR: +rectify+layout (no preprocess, no payment filter) | 0.482 | 0.403 | **0.439** (0.38–0.50) | 0.455 | 0.612 | 0.571 | 0.14 | 0.96 | 0.250 | 0.188 | 1.96 |
 | EasyOCR: +rectify+layout (no preprocess) | 0.495 | 0.398 | **0.441** (0.38–0.50) | 0.449 | 0.612 | 0.571 | 0.15 | 0.92 | 0.250 | 0.188 | 1.96 |
 
 Field accuracy denominators: subtotal n=167, tax n=152, total n=168. Hand labels pass the checksum on 97% of SRD test receipts. CER uses the 163 transcribed images, on lowercased text with whitespace collapsed and empty lines dropped (D17).
+
+## SRD order-level discounts (n=6 labeled receipts)
+
+Accuracy of the `discount` field; only the configurations with discount parsing (iteration 9, D25) fill it.
+
+| config | discount acc |
+|---|---|
+| +rectify+preprocess+layout+discounts | 0.333 |
+| +rectify+preprocess+layout+discounts+digits | 0.333 |
+| rectify v2+preprocess+layout+discounts+digits | 0.333 |
 
 ## SRD rectification
 
@@ -47,8 +63,13 @@ Field accuracy denominators: subtotal n=167, tax n=152, total n=168. Hand labels
 | +rectify+preprocess+layout | 0.929 | 0.786 | 0.059 |
 | oracle-rectify | 1.000 | 1.000 | 0.000 |
 | oracle-rectify+preprocess+layout | 1.000 | 1.000 | 0.000 |
+| +rectify+preprocess+layout+discounts | 0.929 | 0.786 | 0.059 |
+| +rectify+preprocess+layout+discounts+digits | 0.929 | 0.786 | 0.059 |
+| rectify v2+preprocess+layout+discounts+digits | 1.000 | 0.775 | 0.062 |
 | EasyOCR: +rectify+preprocess+layout | 0.929 | 0.786 | 0.059 |
 | EasyOCR: +rectify+layout (no preprocess, no payment filter) | 0.929 | 0.786 | 0.059 |
 | EasyOCR: +rectify+layout (no preprocess) | 0.929 | 0.786 | 0.059 |
 
-Corner error is normalized by the image diagonal. Runtimes are wall-clock per image with 8 images processed in parallel on an 8-core laptop.
+Corner error is normalized by the image diagonal. Runtimes are per image, measured while several images are processed in parallel (one per worker process), so they depend on the machine and the worker count (`results/logs/evaluate.txt`).
+
+**Provenance.** All Tesseract rows are from one run on Linux (GitHub Actions, ubuntu-24.04, 4 workers, Tesseract 5.5.3 from conda-forge; `results/logs/run_iterations.txt`, `results/logs/evaluate.txt`). The earlier Tesseract rows were re-run there, and moved by up to ±0.02 item F1 against the earlier macOS run (same Tesseract version, different build), so the iteration 9-11 rows are compared with baselines from the same run. The EasyOCR rows are from the earlier macOS run (`results/logs/evaluate_easyocr_stdout.txt`), unchanged.

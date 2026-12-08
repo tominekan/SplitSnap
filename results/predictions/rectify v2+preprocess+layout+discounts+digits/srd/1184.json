@@ -1,0 +1,64 @@
+{
+ "items": [
+  {
+   "name": "BEEFEATER-MARTINI",
+   "qty": 1,
+   "price": 11.5
+  },
+  {
+   "name": "ROSEMARY CAIPIRINHA",
+   "qty": 1,
+   "price": 13.0
+  },
+  {
+   "name": "CRABCAKES",
+   "qty": 1,
+   "price": 17.0
+  },
+  {
+   "name": "BLACK PEPPER BACON",
+   "qty": 1,
+   "price": 12.0
+  },
+  {
+   "name": "Millenium",
+   "qty": 1,
+   "price": 52.0
+  },
+  {
+   "name": "ESPRESSO",
+   "qty": 1,
+   "price": 4.5
+  }
+ ],
+ "subtotal": 176.0,
+ "tax": 15.35,
+ "tip": null,
+ "total": 193.35,
+ "raw_text": "HKEEREREKEREEEREEESERES $A EEAEEEEEEERERR\nO193 Table 54 #Party 2\nWILLIAM L = SvrCk: 10 8:07p 03/22/13\nDINING ROOM\nT5 MAIN DINING\n1 BEEFEATER-MARTINI 11.50\n1 ROSEMARY CAIPIRINHA 13,00\n1 CRABCAKES 17.00\n1 BLACK PEPPER BACON 12.00\n1 Millenium 2# 52.00\n1 NY SIRLOIN 46 00\n1 BRUSSEL SPROUTS 13.0C\n1 ESPRESSO 4,50\n1 LAUREN’S HAZELNUT TORTE g .0C\nSub Total: 176.0(\nTax : 15.35\nSub Total: 193.35\n03/22 9:53>TOTAL: 193.35",
+ "discount": null,
+ "checksum": "fail",
+ "runtime_s": 5.864815709999675,
+ "rectify_info": {
+  "fallback": false,
+  "quad": [
+   [
+    -48.24041748046875,
+    -18.4842529296875
+   ],
+   [
+    1107.449462890625,
+    0.64959716796875
+   ],
+   [
+    1107.449462890625,
+    1331.8299560546875
+   ],
+   [
+    6.2562255859375,
+    1343.930908203125
+   ]
+  ],
+  "method": "hough"
+ }
+}

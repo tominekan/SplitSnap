@@ -11,7 +11,7 @@
    "price": 9.95
   },
   {
-   "name": "Beef w Bak Choy (L) m",
+   "name": "Beef w Bak Choy (L",
    "qty": 1,
    "price": 8.75
   },
@@ -25,9 +25,9 @@
  "tax": 2.82,
  "tip": null,
  "total": null,
- "raw_text": "Chef Wang\n1902 Jericho Turnpike\nNew Hyde Park NY 11040\nTel : 516.354.2858 Fax : 516.776.0587\n[ A5 ]\nDine In # 1022\nServer: lily 02/02/19\n2 Person 02:14 PM - 03:03 PM\nScallion Pancake $5.25\nLittle Juicy Pork Buns $9.95\nBeef w Bak Choy (L) m © $8.75\nHunan Beef (1) $8.75\nSubTotal $32.70\nSales Tax $2.82\nTotal $35.52)\nThank You\nHave A Nice Day",
+ "raw_text": "Chef Wang\n1902 Jericho Turnpike\nNew Hyde Park NY 11040\nTel : 516.354.2858 Fax : 516.776.0587\n[ A5 ]\nDine In # 1022\nServer: lily 02/02/19\n2 Person 02:14 PM - 03:03 PM\nScallion Pancake $5.25\nLittle Juicy Pork Buns $9.95\nBeef w Bak Choy (L) \\ $8.75\nHunan Beef (1) $8.75\nSubTotal $32.70\nSales Tax $2.82\nTotal $35.52\\\nThank You\nHave A Nice Day",
  "checksum": "unchecked",
- "runtime_s": 0.6314935011323541,
+ "runtime_s": 0.6117397049999909,
  "rectify_info": {
   "fallback": false,
   "quad": [

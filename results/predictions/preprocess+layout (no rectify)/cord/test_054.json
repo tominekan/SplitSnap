@@ -1,7 +1,7 @@
 {
  "items": [
   {
-   "name": "KACANG MERAH",
+   "name": "KACANG HERAH",
    "qty": 1,
    "price": 10000.0
   }
@@ -10,9 +10,9 @@
  "tax": null,
  "tip": null,
  "total": 10000.0,
- "raw_text": ".\nPe\nAu he\nG :\n« e ‘\né e ne\n; =\nKACANG MERAH 10,000\nSUBTOTAL 10,000\nTOTAL 10,000\nCASH 10,000\na\n* Mm @: 6\nuo?\nwe\n,",
+ "raw_text": ".\nPD\n‘ Bia\nP= an >.\n« e .\né ” ~\n’ = |\nKACANG HERAH 10,000\nSUBTOTAL 10,000\nTOTAL 10,000\nCASH 10,000\na\n+ Mm #: 6\nuy\nee ee\n*&)\nob,",
  "checksum": "pass",
- "runtime_s": 2.1644179162103683,
+ "runtime_s": 2.7242375579999134,
  "rectify_info": {
   "fallback": null,
   "quad": null

@@ -1,0 +1,39 @@
+{
+ "items": [
+  {
+   "name": "PALAK {se I",
+   "qty": 1,
+   "price": 18.0
+  }
+ ],
+ "subtotal": null,
+ "tax": null,
+ "tip": null,
+ "total": null,
+ "raw_text": "eee Dees\nRANE; CHARES\nECK8 71128.1\nite to Credit Card\nDATE/TIME: 1 206:\npared Es 2/3t/2018 6:06:02 PH\nSTATION: 01\nSo happy about your visit!\nItem Count: 8 epee eee\n1TIKKA MASALA st=<C~*é‘«~*«S RCD\nTOK TOKEN HURGH)\n1. PALAK {se I $18.0\nPANEER (CHEESE)\n1 VEGAN BENGIN BHARTA® $17.0\nSubtotal $35.0\nTotal before tip: 30\nTip azount: _—_—_—_—",
+ "discount": null,
+ "checksum": "unchecked",
+ "runtime_s": 2.028648997000346,
+ "rectify_info": {
+  "fallback": false,
+  "quad": [
+   [
+    -8.717391967773438,
+    3.664886474609375
+   ],
+   [
+    298.37518310546875,
+    -10.62921142578125
+   ],
+   [
+    300.2196044921875,
+    357.7896728515625
+   ],
+   [
+    -8.717391967773438,
+    357.7896728515625
+   ]
+  ],
+  "method": "paper"
+ }
+}

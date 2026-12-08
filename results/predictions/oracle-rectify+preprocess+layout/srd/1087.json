@@ -1,9 +1,14 @@
 {
  "items": [
   {
-   "name": "Ghicharron",
+   "name": "Chicharron",
    "qty": 1,
    "price": 6.0
+  },
+  {
+   "name": "Hadurcs",
+   "qty": 1,
+   "price": 3.95
   },
   {
    "name": "hat Que",
@@ -15,9 +20,9 @@
  "tax": null,
  "tip": null,
  "total": null,
- "raw_text": "204 ete Coloabia\nTURNPIKE\n“™— KINECUA, NY 11501\n(516)747-9664+——\nCheck 500552 Guests: 0\nOate:07/039/19 Tiee:09:22e8\nTable: Server :Esely\nOO egwwd\n1 Ghicharron $6.00\n1 Raduros $3.9\nROtotal: $9.9\nTax: - $0.6\nSt? w/Tax: $10.8)\nhat Que: $10.81",
+ "raw_text": "204 ee, Coloabia\nTURNPIKE\n“— KINECLA, WY 11501\n(516 )747-9664——\nCheck 500552 Guests: 0\nOate:07/039/19 Tiee:09:22e8\nTable: Server :Exely\nead\n1 Chicharron $6.00\n1 Hadurcs $3.95\nSdtotal: $9.5\nTax: $0.6\nStl w/Tax: $10.8)\nhat Que: $10.81",
  "checksum": "unchecked",
- "runtime_s": 0.8311312911100686,
+ "runtime_s": 0.6272403089999443,
  "rectify_info": {
   "fallback": false,
   "quad": [

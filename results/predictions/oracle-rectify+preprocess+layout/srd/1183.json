@@ -1,7 +1,7 @@
 {
  "items": [
   {
-   "name": "water",
+   "name": "Water",
    "qty": 1,
    "price": 0.0
   }
@@ -10,9 +10,9 @@
  "tax": 0.74,
  "tip": null,
  "total": 10.0,
- "raw_text": "a uP W.\n512-205 4019 HF Fees. -3950\nCheck 94 fable e 6\n) 5\nMG\nwater 0.00\nCaldo de Camaro, ==\" GaP Se\nSales Tax 0.74\nProcessing Fee aan\nTOTAL 10.00\nBALANCE DUE 10.00\n~~ Processing fee will be removed\nif the check is paid in cash.\nee TULA VAlI FAR ALANS",
+ "raw_text": "a uP W.\n512-205-4818 of F3455-a950\nCheck 94 fable. e 6\ntuests 1 HSB A\nWater 0.00\nCaldo de Caron\" G2 Se\nSales Tax 0.74\nProcessing Fee et\nTOTAL 10.00\nBALANCE DUE 10.00\n~ Processing fee will be removed\nif the check is paid in cash.\nee TLAMlY VAlI Fan ALANS",
  "checksum": "fail",
- "runtime_s": 1.0877205422148108,
+ "runtime_s": 0.8005958339999779,
  "rectify_info": {
   "fallback": false,
   "quad": [

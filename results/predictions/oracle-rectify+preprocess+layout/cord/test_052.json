@@ -15,9 +15,9 @@
  "tax": null,
  "tip": null,
  "total": null,
- "raw_text": "TEA\n._ 1 @20,000\nTHAI ICED TEA\n1 620,000\nCASH 100.000\nCHANGED 60.000",
+ "raw_text": "TEA\n. 1 @20,000\nTHAI ICED TEA\n1 620,000\nCASH 100.000\nCHANGED 60.000",
  "checksum": "unchecked",
- "runtime_s": 4.857771875103936,
+ "runtime_s": 2.013447432000021,
  "rectify_info": {
   "fallback": true,
   "quad": null,

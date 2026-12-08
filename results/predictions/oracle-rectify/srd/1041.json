@@ -1,18 +1,12 @@
 {
- "items": [
-  {
-   "name": "et: 9 49,29",
-   "qty": 1,
-   "price": 44.01
-  }
- ],
+ "items": [],
  "subtotal": null,
  "tax": null,
  "tip": null,
- "total": 17.0,
- "raw_text": "enee ts 28\nTOTAL *17.00\nCa be\net: 9 49,29.44.01\neect RRS vinta:",
- "checksum": "fail",
- "runtime_s": 0.22764554200693965,
+ "total": null,
+ "raw_text": "3 E\nSte\nBNO BEB",
+ "checksum": "unchecked",
+ "runtime_s": 0.1789007129998481,
  "rectify_info": {
   "fallback": false,
   "quad": [

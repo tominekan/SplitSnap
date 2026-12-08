@@ -20,9 +20,9 @@
  "tax": null,
  "tip": null,
  "total": 91000.0,
- "raw_text": "- ae 2\nt a\ng\n€\nJ.STB PROKO 17500\nY.B.BAT 46000\nY.BASO PRO 27500\nTOTAL 91000\nCASH 91000",
+ "raw_text": "~ &@3 2\nt a\n£\n€\nJ.STB PROKO 17500\nY.B.BAT 46000\nY.BASO PRO 27500\nTOTAL 91000\nCASH 91000",
  "checksum": "pass",
- "runtime_s": 1.3258687078487128,
+ "runtime_s": 1.425205716000164,
  "rectify_info": {
   "fallback": false,
   "quad": [

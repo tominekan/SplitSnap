@@ -1,0 +1,39 @@
+{
+ "items": [
+  {
+   "name": "SIT TACO 6F",
+   "qty": 1,
+   "price": 5.89
+  }
+ ],
+ "subtotal": 5.99,
+ "tax": 0.6,
+ "tip": null,
+ "total": 6.59,
+ "raw_text": "taco Time Keneore\n(425) 486-4472\n6733 KE 81TH ST\nKENMORE WA 98028\nDT >248\nHust 04/24/2018\nCashter\nr 7:08 PH\n07248 3126\nOrder Type Orie Thru\nSIT TACO 6F §.99\nSubtotal 5.99\nTax 0.60\nDrive Thru Total 6.59\nCASH $10.00\nChange $3.41\nThank you.\nPlease cone acaint",
+ "discount": null,
+ "checksum": "fail",
+ "runtime_s": 2.994012704999932,
+ "rectify_info": {
+  "fallback": false,
+  "quad": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    275.5625,
+    0.0
+   ],
+   [
+    275.5625,
+    399.0
+   ],
+   [
+    0.0,
+    399.0
+   ]
+  ],
+  "method": "paper+crop"
+ }
+}

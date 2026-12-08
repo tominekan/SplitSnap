@@ -11,13 +11,13 @@
    "price": 28000.0
   }
  ],
- "subtotal": 47000.0,
+ "subtotal": null,
  "tax": null,
  "tip": null,
  "total": 47000.0,
- "raw_text": "_—\n2 ar\nSuntcNnises\nae fgg\nSTIX ECLAIRS\n1 x 19,000 19,000\nALMOND CREAM CHEESE\n1 X 28,000 28,000\nSUBTOTAL 0 ee 47,000\nGRAND TOTAL 47,000\nVISA 8945 47,000\nCHANGE DUE 0",
+ "raw_text": "—_\n2 4 ~~ !\nVuntc Anges\nreese “<<: 9 oC\nSTIX ECLAIRS\n1 x 19,000 19,000\nALMOND CREAM CHEESE\n1 X 28,000 28,000\n‘SUBTOTAL \"47 000\nGRAND TOTAL 47,000\nVISA 8945 47,000\nCHANGE DUE 0",
  "checksum": "pass",
- "runtime_s": 1.4324856658931822,
+ "runtime_s": 1.75411895000002,
  "rectify_info": {
   "fallback": false,
   "quad": [

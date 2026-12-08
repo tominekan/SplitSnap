@@ -1,18 +1,18 @@
 {
  "items": [
   {
-   "name": "FAY widv",
+   "name": "FAY Wi0v",
    "qty": 1,
    "price": 10091.0
   }
  ],
- "subtotal": 16709.0,
+ "subtotal": 160709.0,
  "tax": null,
  "tip": null,
  "total": 111006.0,
- "raw_text": "kupor 15\nGDG CHICKEN BO)\nsubtetal\nFAY widv,\nTotal\nGach\nLtr, O00\neithy\n16, 709\n10,091\n111,006\nRp. 111,008",
+ "raw_text": "kupor 15\nGD CHICKEN BO)\nsubtotal\nFAY Wi0v,\nTotal\nCaz\nLitt, O00\nPIS\n160, 709\n10,091\n111,006\nRp. 111,008",
  "checksum": "fail",
- "runtime_s": 2.5989982921164483,
+ "runtime_s": 1.2584642510000776,
  "rectify_info": {
   "fallback": true,
   "quad": null,

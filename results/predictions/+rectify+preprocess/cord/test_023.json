@@ -4,9 +4,9 @@
  "tax": null,
  "tip": null,
  "total": 63008.0,
- "raw_text": "6 TWIST DONUT\n1 REDBEAN BREAD\nTOTAL 63,008\nCHANGE ij, 000",
+ "raw_text": "TWIST DONUT =\n© REDBEAN BREAD\nTOTAL 63,008\nCHANGE j, 000",
  "checksum": "unchecked",
- "runtime_s": 1.7088189581409097,
+ "runtime_s": 1.5645395100000314,
  "rectify_info": {
   "fallback": false,
   "quad": [

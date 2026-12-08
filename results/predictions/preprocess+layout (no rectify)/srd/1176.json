@@ -10,9 +10,9 @@
  "tax": null,
  "tip": null,
  "total": null,
- "raw_text": "HEDLEYS\n64@ N ROBERTSON BLVD\nWEST HOLLYWOOD CA 90069\n310-659-2029\nTerminal ID: @1528251 3430\n6/5/17 2:52 PM\n\\\n\\\nCREDIT SALE\nUID: 715615506682 REF #: 9395 |\nBATCH #: 554 AUTH #: @65231\nAMOUNT $41.45\nTIP $__ee |\nTOTAL $e\nAPPROVED\nTC - C0347EEBBF2C362B\nCUSTOMER COPY\neast",
+ "raw_text": "HEDLEYS\n64@ N ROBERTSON BLVD\nWEST HOLLYWOOD CA 90069\n310-659-2009\nTerminal ID: @1528251 3430\n6/5/17 2:52 PM\n\\\n\\\nCREDIT SALE\nUID- 715615506682 REF #: 9395 |\nBATCH #- 554 AUTH #: @65231\nAMOUNT $41.45\nTIP $__ |\nTOTAL $e\nAPPROVED\nTC - C0347EEBBF2C362B\nCUSTOMER COPY\neesti",
  "checksum": "unchecked",
- "runtime_s": 2.6899134579580277,
+ "runtime_s": 1.7014087549998749,
  "rectify_info": {
   "fallback": null,
   "quad": null

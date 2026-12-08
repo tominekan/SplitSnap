@@ -1,0 +1,44 @@
+{
+ "items": [
+  {
+   "name": "BASO TAY L",
+   "qty": 1,
+   "price": 45181.0
+  },
+  {
+   "name": "CS a",
+   "qty": 1,
+   "price": 13000.0
+  }
+ ],
+ "subtotal": null,
+ "tax": 5419.0,
+ "tip": null,
+ "total": null,
+ "raw_text": "BASO TAY L 43.181 AS.1B1\nCS a. 115.099 «13.000\nTOTAL .1BL >\nor\nTAX 10.00 '. 5.419 ©\nAYO ToT man &\nTUNAI Of)\nWace L Jot",
+ "discount": null,
+ "checksum": "unchecked",
+ "runtime_s": 4.169625274000055,
+ "rectify_info": {
+  "fallback": false,
+  "quad": [
+   [
+    -25.02899169921875,
+    -34.991943359375
+   ],
+   [
+    830.1365966796875,
+    -34.991943359375
+   ],
+   [
+    888.5213623046875,
+    1175.6339111328125
+   ],
+   [
+    -25.02899169921875,
+    1227.1500244140625
+   ]
+  ],
+  "method": "paper"
+ }
+}

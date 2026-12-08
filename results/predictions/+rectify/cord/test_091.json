@@ -1,7 +1,7 @@
 {
  "items": [
   {
-   "name": "TL",
+   "name": "IL",
    "qty": 1,
    "price": 21006.0
   }
@@ -10,9 +10,9 @@
  "tax": null,
  "tip": null,
  "total": null,
- "raw_text": "tenan\n1 BAKSO BNGKS - 18. 600\n8 GORENGAN 6, 000\nTL *21,006\nCASH -30,.000\ncs »@,000",
+ "raw_text": "isan\n1 BAKSO BNGKS - 18. 600\n8 GORENGAN 6, 000\nIL *21,006\nCASH 30,000\ncs »@,000",
  "checksum": "unchecked",
- "runtime_s": 0.19502408406697214,
+ "runtime_s": 0.22060959899977206,
  "rectify_info": {
   "fallback": false,
   "quad": [

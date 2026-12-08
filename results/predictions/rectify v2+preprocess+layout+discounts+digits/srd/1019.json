@@ -1,0 +1,33 @@
+{
+ "items": [],
+ "subtotal": null,
+ "tax": null,
+ "tip": null,
+ "total": null,
+ "raw_text": "m\nbit Pi b lave\nVan Horm\nTrenton, mI 48183\n(734) 692-4300\nVer; Tinity\nder 9.\nfable: j 72007\nUltra\nSALAD Our Fipct\nned Carnivore (6)\nF Rings (s)\n9 Margherita (s)\nTOTAL:\nI:\n{:\n>» Ticket 2: 128 «\n5/12/2017 7:48:12 PH\nTHANK YOU!\nStation: 2",
+ "discount": null,
+ "checksum": "unchecked",
+ "runtime_s": 1.941101731000117,
+ "rectify_info": {
+  "fallback": false,
+  "quad": [
+   [
+    84.10508728027344,
+    -10.42694091796875
+   ],
+   [
+    292.0611877441406,
+    -10.42694091796875
+   ],
+   [
+    311.8884582519531,
+    357.991943359375
+   ],
+   [
+    98.86028289794922,
+    357.991943359375
+   ]
+  ],
+  "method": "paper"
+ }
+}

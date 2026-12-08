@@ -4,9 +4,9 @@
  "tax": null,
  "tip": null,
  "total": null,
- "raw_text": "ET, eson Hexican Restaurant\nServer: 1G0R Station: 33\nOrder #: 18533 Dine 1\nTable: Al Guest\n1 SOPA OE TORTILA BOWL §\n1 TACO SALAD 5\nON\n1 HOUSE MARGARITA JUMBO\n1 Or Pepper\n1 SIDE CHEESE\n1 HOUSE MARGARITA JUMBO\n8 TOTAL: 4\nTax 1\nTOM:",
+ "raw_text": "ET, eson Hexican Restaurant\nServer: 1G0R Station: 33\nOrder #: 18533 Dine 1\nTable: Al Guest\n1 SOPA OE TORTILA BOWL §\n1 TACO SALAD 5\nCKN\n1 HOUSE MARGARITA JUMBO\n1 Or Pepper\n1 SIDE CHEESE\n1 HOUSE MARGARITA JUMBO\n8 TOTAL: 4\nTax 1\nTOM:",
  "checksum": "unchecked",
- "runtime_s": 0.28565374994650483,
+ "runtime_s": 0.3144535059998361,
  "rectify_info": {
   "fallback": false,
   "quad": [

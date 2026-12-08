@@ -1,7 +1,7 @@
 {
  "items": [
   {
-   "name": "gl Imp White",
+   "name": "gl Ip White",
    "qty": 1,
    "price": 1.75
   },
@@ -11,7 +11,7 @@
    "price": 6.0
   },
   {
-   "name": "MozzarellaaTonato",
+   "name": "Mozzarella&Tonato",
    "qty": 1,
    "price": 9.95
   },
@@ -40,9 +40,9 @@
  "tax": 7.68,
  "tip": null,
  "total": null,
- "raw_text": "he heen ee\n285-41 Jericho Turnpike\nFloral Park, NY 11001\nTel: 718.343-4616\nwww nancysrestaurant .net\n09/24/2016 08\nDINE IN\n1 gl Imp White 1.75\n1 Blue Moon Tap 6.00\n1 MozzarellaaTonato 9.95\n1 Pork Quesadilla 9.95\n1 Fren Onion Soup 5.95\n1 Pork Chop 21.95\n1 Hanger Sizzle 24.95\n‘SUBTOTAL 86.50\nTax 7.68\nSR Pee ae",
+ "raw_text": "pote aes,\n285-41 Jericho Turnpike\nFloral Park, NY 11001\nTel: 718.343-4616\nwww nancysrestaurant .net\n09/24/2016 08\nDINE IN\n1 gl Ip White 1.75\n1 Blue Moon Tap 6.00\n1 Mozzarella&Tonato 9.95\n1 Pork Quesadilla 9.95\n1 Fren Onion Soup 5.95\n1 Pork Chop 21.95\n1 Hanger Sizzle 24.95\n‘SUBTOTAL 86.50\nTax 7.68\na SO, @ona",
  "checksum": "unchecked",
- "runtime_s": 0.44777920795604587,
+ "runtime_s": 0.4574374829999215,
  "rectify_info": {
   "fallback": false,
   "quad": [

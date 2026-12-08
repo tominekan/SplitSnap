@@ -1,0 +1,39 @@
+{
+ "items": [
+  {
+   "name": "KURA",
+   "qty": 1,
+   "price": 1050.0
+  }
+ ],
+ "subtotal": null,
+ "tax": null,
+ "tip": null,
+ "total": null,
+ "raw_text": "ee\n(OD JOURNEY Fu\nBABD KURA iGss o.cne\niin 10.00 4 1,050\nTHAI be, 52. 000\n: Yay\nwe Bayo 3\n—_\n90 coc\n>»\nRd vars . <a coe . 3",
+ "discount": null,
+ "checksum": "unchecked",
+ "runtime_s": 4.235363083000038,
+ "rectify_info": {
+  "fallback": false,
+  "quad": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    863.0,
+    0.0
+   ],
+   [
+    863.0,
+    1295.0
+   ],
+   [
+    0.0,
+    1295.0
+   ]
+  ],
+  "method": "paper+crop"
+ }
+}

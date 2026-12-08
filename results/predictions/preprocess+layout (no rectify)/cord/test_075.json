@@ -4,9 +4,9 @@
  "tax": null,
  "tip": null,
  "total": null,
- "raw_text": "TOT,\nut\na\nWw",
+ "raw_text": "Ww",
  "checksum": "unchecked",
- "runtime_s": 1.1711549167521298,
+ "runtime_s": 1.5159143069997754,
  "rectify_info": {
   "fallback": null,
   "quad": null

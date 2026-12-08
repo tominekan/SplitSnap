@@ -4,9 +4,9 @@
  "tax": null,
  "tip": null,
  "total": null,
- "raw_text": "54,009\nBa, yoko, Mar\ni.",
+ "raw_text": "54,008\nzea, yoko, far\n1d",
  "checksum": "unchecked",
- "runtime_s": 0.26652124989777803,
+ "runtime_s": 0.2546191550000003,
  "rectify_info": {
   "fallback": false,
   "quad": [

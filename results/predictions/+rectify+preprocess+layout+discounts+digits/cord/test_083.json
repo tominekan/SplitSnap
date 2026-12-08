@@ -1,0 +1,33 @@
+{
+ "items": [],
+ "subtotal": null,
+ "tax": null,
+ "tip": null,
+ "total": null,
+ "raw_text": "_ 7 oF , ‘\n(or rr ure\nl . i a) /\na oa | a\n| -_ oe\n, )\n4 =\n~ - ’ «4 4 ip [\\+\nv7 . / ‘T\n° are\n4 Ossba\nwn te laa",
+ "discount": null,
+ "checksum": "unchecked",
+ "runtime_s": 3.6298252420001518,
+ "rectify_info": {
+  "fallback": false,
+  "quad": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    863.0,
+    0.0
+   ],
+   [
+    863.0,
+    1295.0
+   ],
+   [
+    0.0,
+    1295.0
+   ]
+  ],
+  "method": "paper+crop"
+ }
+}

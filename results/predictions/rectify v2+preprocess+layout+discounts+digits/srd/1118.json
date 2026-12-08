@@ -1,0 +1,33 @@
+{
+ "items": [],
+ "subtotal": null,
+ "tax": null,
+ "tip": null,
+ "total": null,
+ "raw_text": "wendy's Restaurant 00003675\n401 Bergan St\nHarrison, MJ 07023\n(973) 483-8704\n#3264\nx\n#3264 8:48<2H\nay3\nOrder Type: PUM <\nveggie Sandwich 033\nnO American Cheese\nKO Mayo\nSsall Fries\nPlain Potato\nADO Chives\nTotal Itess 3\nTax\nPuw Total\nBalance Que\nHow was your visit?\nCall us at 868-624-8140",
+ "discount": null,
+ "checksum": "unchecked",
+ "runtime_s": 2.3467366380000385,
+ "rectify_info": {
+  "fallback": false,
+  "quad": [
+   [
+    42.44000244140625,
+    -11.339996337890625
+   ],
+   [
+    250.72999572753906,
+    -11.339996337890625
+   ],
+   [
+    269.2799987792969,
+    389.8699951171875
+   ],
+   [
+    35.55000305175781,
+    388.80999755859375
+   ]
+  ],
+  "method": "otsu"
+ }
+}

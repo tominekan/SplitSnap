@@ -1,7 +1,7 @@
 {
  "items": [
   {
-   "name": "NET",
+   "name": "net",
    "qty": 1,
    "price": 9.99
   },
@@ -15,9 +15,9 @@
  "tax": null,
  "tip": null,
  "total": null,
- "raw_text": "CHURCH'S OHACKEN 84717\n7635 WINNETKA\nCANOGA PARK CA 818\nf- #753 -£ 3-- DRT]\n190 U 9.99\nNET 9.99\nTXTL S$\nTol 10.94\nAS 11.€0\nwe 6\nPETTITT III risrtrirtit)\nTHAMP VOX. TOME AGAIN O88\n_——\nW203. 25\" sie MAY .21°19 REGCOO2",
+ "raw_text": "CHURCH'S CHICKEN 84717\n7635 WINNETKA\nCANOGA PARK CA 818\n-- #2753 6 3-- DRT]\n190 U 9.99\nnet 9.99\nTXTL S$\nTol 10.94\nAS 11.€0\nwy Fs]\nMII TITTITIII rr risritrirtit)\nTHAW OX TOME AGAIN ft\na,\n‘an Fea\nW203. 25” sig WAY.21°19 REGLOO2",
  "checksum": "unchecked",
- "runtime_s": 1.1554589590523392,
+ "runtime_s": 0.9333248349998939,
  "rectify_info": {
   "fallback": false,
   "quad": [

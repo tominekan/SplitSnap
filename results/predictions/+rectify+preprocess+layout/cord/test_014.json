@@ -8,7 +8,7 @@
   {
    "name": "Fish nm Chips",
    "qty": 1,
-   "price": 43000.0
+   "price": 63000.0
   },
   {
    "name": "fushroom Soup",
@@ -33,11 +33,11 @@
  ],
  "subtotal": 238000.0,
  "tax": null,
- "tip": 17820.0,
+ "tip": 17830.0,
  "total": null,
- "raw_text": "a g\n1 RedVelvet Cheese Slo 3,000\n1 Chicken Baked Rice vd 000\n1 Fish nm Chips 43,000\n1 fushroom Soup 33,000\n1 Chanamile ou 000\n1 Iced Tea £9,000\nSUBTOTAL 238 , 000\nService 17,820\nPRI 2 guad\nTOTAL sod, 445\nCoupon 100,000\nCAS 200 , 000\nChange 18,065\nRe Gee CE Ome EET ey EET OD CED EE OE CEES Oe oD SnD SER Cake SOND SUNY GEES GEE GERD HEED SEES ANG ORD DE COGh SUDO GET OES STEN Gut Fu GED eee CUED GEER OtED\ney Ohm SUE Oty hase NE OED OUD Utne Camp bom ote te Ww coe pen Ge OOP 9D OE Om OTe",
+ "raw_text": "_-\n1 RedVelvet Cheese Slo 3,000\n1 Chicken Baked Rice vd 000\n1 Fish nm Chips 63,000\n1 fushroom Soup 33,000\n1 Chamomile ou, 000\n1 Iced Tea £9,000\nSUBTOTAL 238 , 000\nService 17,830\nPHI 20 yuad\nTOTAL mith, 445\nCoupon 100,000\nCAS 200 , 000\nChange 18,065\nUD GD CE OME ERED Gey TENT Oe CED GEE) ODE CUES ee cD SnD GR Shke SEND SONY GEERT CERT GERD HEED DEES ANG POD OHS COGh CUTE GET OE SrEN Giut Guth GED OeR SUED OEED OtEY\ney Ohm SEE Oty kasd aE OED Beeb Oies tam bam ote ee Ow coe fan Ge OOF se OR Oe OT",
  "checksum": "unchecked",
- "runtime_s": 7.422962748911232,
+ "runtime_s": 4.614358655999922,
  "rectify_info": {
   "fallback": false,
   "quad": [

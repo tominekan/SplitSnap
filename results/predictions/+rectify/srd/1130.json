@@ -4,9 +4,9 @@
  "tax": null,
  "tip": null,
  "total": null,
- "raw_text": "BOA\n(310) 278-2050\nONS ila TABLE 308 #Party 1\nBAR L SyrCk: 13 13:22 12/20\nSeparate checks: 1-of-3\n1 CRAB CAKE\n1 SKIRT STK LUNCH\nSub Total:\nTax:\nSub Total:\n12/20 14:29 TOTAL:\nSUGGESTED GRATUITY\n18% 8.48",
+ "raw_text": "BOA\n(310) 278-2050\nO05 ila TABLE 308 #Party 1\nBAR L SyrCk: 13 13:22 12/20\nSeparate checks: 1-of-3\n1 CRAB CAKE\n1 SKIRT STK LUNCH\nSub Total:\nTax:\nSub Total:\n12/20 14:29 TOTAL:\nSUGGESTED GRATUITY\n18% 8.48",
  "checksum": "unchecked",
- "runtime_s": 0.647274165879935,
+ "runtime_s": 0.6143329820001782,
  "rectify_info": {
   "fallback": false,
   "quad": [

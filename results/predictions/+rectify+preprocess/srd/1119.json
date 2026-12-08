@@ -6,23 +6,28 @@
    "price": 9.2
   },
   {
-   "name": "nee Ave",
+   "name": "1 Plat",
+   "qty": 1,
+   "price": 9.2
+  },
+  {
+   "name": "iUNG hacen l",
    "qty": 1,
    "price": 1.5
   },
   {
-   "name": "PEPSI 6. 02",
+   "name": "PEPSI 20 02 a",
    "qty": 1,
-   "price": 2.0
+   "price": 2.08
   }
  ],
  "subtotal": null,
  "tax": null,
  "tip": null,
  "total": null,
- "raw_text": ". —* PURCHASE xx\nPanda Express #614\n| ——— F18) 546. \"3898\n12/22/2017 4:58:01 PM\n:58: -T0 G0-\nOrder: 196812 Server: Cheryfic m\n1 Plate | 9.20\nA CHOW MEIN-1/2\n5 CHOW MEIN-1/2\nBROCCOLI BEEF\n@ BETJING BEEF\n: SCHOW MEIN-1/2\nnee Ave 1.50\n4 XTRAE ERI CKN i\n1 TRADE BRIVAKE Of 280\ni Bee: a\n1 PEPSI 6. 02 , 2.00\n7 uiptotal 5. 20\nTAX\nTotal ake\nVisa Th\nAcort : XXKXXXXK0103\nAuthcode:\nKEEEIERRR EKER EEE\nKxXK\nveer\noe rer evTRee EK!",
+ "raw_text": "tt PURCHASE ae\n\"Panda Express 64\na ee ( 718): 246 \"3898\n12/22/2017 4:58:01 PM TO\n: : -T0 Go-\nOrder: 196812 Server: Chervfia M\n1 Plate | 9.20\n; CHOW MEIN-1/2\ns CHOW MEIN-1/2\nme BROCCOLT BEEF\nv BEIJING BEEF\n’ 1 Plat 9.20\ne CHOW MEIN-1/2\n<iUNG hacen l 1.50\n1 TR Arepvact ON\n1 arma EN h YAKI cH 80\n1 seers x a\n1 PEPSI 20 02 a 2.08\n; ‘Subtotal %. Ee\nTotal aK\nVisa Th\nAcet :XXXXXXXX0103\nAuthcode:\nKKRKAKERK KKKKERERE KKK KEE\nRKRIKK\na reer evTRee EK!",
  "checksum": "unchecked",
- "runtime_s": 2.555189917096868,
+ "runtime_s": 1.8776674370001274,
  "rectify_info": {
   "fallback": false,
   "quad": [

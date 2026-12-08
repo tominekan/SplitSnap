@@ -4,9 +4,9 @@
  "tax": null,
  "tip": null,
  "total": 240000.0,
- "raw_text": "01016 -TICREL EP >\n4 40.000, 240,000\n7 <A\nTOTAL catf=4.00)240.000\nreo bg\n~ CASH © 250.000\nCHANGE F 10.000\nwe we wn weer eenneee Te FP eee mw em enw enn een",
+ "raw_text": "01016 -TICREL EP >\n4 80.000, 240,000\n7\nTOTAL catf=4.00)240.000\nfe\n- CASH eo 250.000\nCHANGE , 10.000\nwa we wn e ee enneees Sd ee en rer\nee OO KK",
  "checksum": "unchecked",
- "runtime_s": 4.226588875055313,
+ "runtime_s": 1.0742672179999317,
  "rectify_info": {
   "fallback": false,
   "quad": [

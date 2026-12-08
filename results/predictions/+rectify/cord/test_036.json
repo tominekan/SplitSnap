@@ -1,7 +1,7 @@
 {
  "items": [
   {
-   "name": "TEMS",
+   "name": "TEMS1",
    "qty": 1,
    "price": 40000.0
   }
@@ -10,9 +10,9 @@
  "tax": null,
  "tip": null,
  "total": null,
- "raw_text": "Rav ae\nIM HI pamme\nbee\no~ =\n1 XXL Cnrspy Chicken 40 006\n1 -Sedang 0\n090 008 Ont 090 a40 ORY OP OFF OTE SRY FAD SEN ORS Son Hed BRO OND Hee Hee oad oe ane Oem\nTEMS 40000\nITEMS :1 40°008\nLatal--+°400,000 change ‘60,000\nsecemnen meena exes meee oTOES SISO aaa gy\naa **\n: s oe",
+ "raw_text": "av ae\nJt pee\nee o+.\nbee\no =\n1 XXL Crispy Chicken 40 006\n1 -Sedang 0\n090 008 Ont 490 a80 ORY OP OFF HUE SRY BED EN ORS Son Hod ERO OND Hee Hee oad one Oem\nTEMS1 40000\nITEMS :1 40°008\nLatal--+°400,000 Change '60'000\nsecpemnen menses encase meee TOES SS ISIS aaaa gy\na **\nx AeA",
  "checksum": "unchecked",
- "runtime_s": 5.261592916911468,
+ "runtime_s": 4.953568988999905,
  "rectify_info": {
   "fallback": false,
   "quad": [

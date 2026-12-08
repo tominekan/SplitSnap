@@ -17,7 +17,7 @@
  "total": null,
  "raw_text": "2 [MD] SOFT STEAMED CHEESEC 20,000\n2 [MD] SOFT STEAMED CHOCCCA 20,000\nTOTAL 40 ,000\nCASH\n100,009\nCHANGE 60 ,000",
  "checksum": "unchecked",
- "runtime_s": 0.5507034580223262,
+ "runtime_s": 0.7576070439999967,
  "rectify_info": {
   "fallback": true,
   "quad": null,

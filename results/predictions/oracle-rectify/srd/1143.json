@@ -4,9 +4,9 @@
  "tax": null,
  "tip": null,
  "total": 84.78,
- "raw_text": "1 1 Pint Boston La\n2 Pint Yeungling\nKona Longboard\n1 Quesadilla\nfood\nliquor\nTax ae\n02:29PM Total Due 84.78\n20% added to parties 8 or more\nThank You for Dining with Us!\nPrivate Rooms\nAvailable for\nYour Next Party!",
+ "raw_text": "Pint Boston ta\n2 Pint Yeungling\nKona Longboard\n1 Quesadilla\nfood\nliquor\nTax 4\n02:29PM Total Due 84.78\n20% added to parties 8 or more\nThank You for Dining with Us!\nPrivate Rooms\nAvailable for\nYour Next Party!",
  "checksum": "unchecked",
- "runtime_s": 0.5234169180039316,
+ "runtime_s": 0.5352758399999402,
  "rectify_info": {
   "fallback": false,
   "quad": [

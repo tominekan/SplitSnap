@@ -1,0 +1,33 @@
+{
+ "items": [],
+ "subtotal": null,
+ "tax": null,
+ "tip": null,
+ "total": null,
+ "raw_text": "| rm. Tr‘?\nt we be ot bow ww\nCARY\nWit al\nOok Tatil:\nwm nae! -we &\nrT. 4\nboo e\nT-I~ FV 9\nbe ‘we aw b\nPincns\niif\nome Pr\nMyaig? Eves\n-'3° -\ncoors\nCen ARS\n4An nnn\n-— ww m_ 2 +\né\ndo ala)\n~ we 2\ne",
+ "discount": null,
+ "checksum": "unchecked",
+ "runtime_s": 4.918590634000111,
+ "rectify_info": {
+  "fallback": false,
+  "quad": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    1835.0,
+    0.0
+   ],
+   [
+    1835.0,
+    2522.990234375
+   ],
+   [
+    0.0,
+    2522.990234375
+   ]
+  ],
+  "method": "paper+crop"
+ }
+}

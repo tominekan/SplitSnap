@@ -1,11 +1,6 @@
 {
  "items": [
   {
-   "name": "ShackBurger",
-   "qty": 1,
-   "price": 5.13
-  },
-  {
    "name": "Smoke Shack",
    "qty": 1,
    "price": 6.43
@@ -17,12 +12,12 @@
   }
  ],
  "subtotal": null,
- "tax": 1.23,
+ "tax": 1.53,
  "tip": null,
  "total": 25.47,
- "raw_text": "4\n-; »\nSHAKE © ee\n1450 $. Dixie Hime, ae\nHost: Nelson A A ae G\n12 eck vs\nPar)\nShackBurger 5.13\nSmoke Shack 6.43\ncheese fries 3.\nREG Soda (2 @2.75) 5.5)\n(2)REG Rootbeer\nREG Iced Tea 2.0\nSubtotal Z3 53\nTax 1.23\nTo Stay Total 25.47\nVisa #XXXXXXXXXXXX9197 B.A\nAuth: 130960\nWe Tweet.\nYou Tweet.\nWe All Tweet.\n\\ éShakeShack\n--- Check Closed ---",
+ "raw_text": "SHAKE CHALK\n1 -\nHost: Nelson S. Otxle Hi gury yates’\n12 ek ve\nBRS\nShackBurger $13\nSmoke Shack 6.43\ncheese fries 3.\nREG Soda (2 €2.75) 5.5)\n(2)REG Rootbeer\nREG Iced Tea 2.0\nSubtotal Z3 53\nTax 1.53\nTo Stay Total 25.47\nVisa #XXXXXXXXXXXX9197 B.A\nAuth: 130960\nWe Tweet.\nYou Tweet.\nWe All Tweet.\n\\ aShakeShack\n--- Check Closed ---",
  "checksum": "fail",
- "runtime_s": 2.746195332845673,
+ "runtime_s": 2.0762499670001944,
  "rectify_info": {
   "fallback": null,
   "quad": null

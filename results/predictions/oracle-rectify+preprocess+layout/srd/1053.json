@@ -1,33 +1,23 @@
 {
  "items": [
   {
-   "name": "3PrenGless",
-   "qty": 1,
-   "price": 972.5
+   "name": "Pren Glass",
+   "qty": 3,
+   "price": 22.5
   },
   {
    "name": "WED Vegate",
    "qty": 1,
-   "price": 27.0
-  },
-  {
-   "name": "ra",
-   "qty": 1,
-   "price": 62.47
-  },
-  {
-   "name": "lant De",
-   "qty": 1,
-   "price": 9.0
+   "price": 627.0
   }
  ],
- "subtotal": 46.5,
+ "subtotal": null,
  "tax": null,
  "tip": null,
- "total": null,
- "raw_text": "\\\nPrime\nFamil y Restaurant\n13/19 B:14 7\nCAMINO. Table: 10 Check:3\n3PrenGless 07.50 972.50\n* WED Vegate €27.00 _ 81.0\nSb-Total $46.50\nSales Tex _® 397\nLoe — en\nra #06170 $62.47\nlant De 9.00\nCrarge Receipt\nServer: DARKIN 0.\nTable No: 10\nDeck No 137",
- "checksum": "unchecked",
- "runtime_s": 1.4821326250676066,
+ "total": 49.5,
+ "raw_text": "\\\nPrima\nFamil y Restaurant\n13/19 B:14 \"\nCARIN O, Tedver10 Crecks137\n3 Pren Glass 67.50 $22.50\nWED Vegate 627.00 _ &e\nSo-Total $49.50\nSales Tex mand\nra 0006170 $52.47\nont De 9.0\nserver. ecg Rex\nTable No: 10\ntheck No 137\n\\",
+ "checksum": "fail",
+ "runtime_s": 0.6756486889998996,
  "rectify_info": {
   "fallback": false,
   "quad": [

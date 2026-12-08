@@ -1,0 +1,49 @@
+{
+ "items": [
+  {
+   "name": "AURA Svrtk: O3/A2ZIN3",
+   "qty": 1,
+   "price": 9.28
+  },
+  {
+   "name": "25/COSMO, uP",
+   "qty": 1,
+   "price": 0.0
+  },
+  {
+   "name": "SOUP DJ",
+   "qty": 1,
+   "price": 9.0
+  }
+ ],
+ "subtotal": null,
+ "tax": null,
+ "tip": null,
+ "total": 5.99,
+ "raw_text": "& ware Here ‘4\nCOMMANDBLKK '\nwis PpPALAG\ncee AVE. eM ORLEANS . ‘A\nAURA Table 522 #Party 2\n8) Svrtk: 1 113238 O3/A2ZIN3\n1 25/ CP, up 0.2\n1 25/COSMO, uP 9.2\n1 SOUP DJ 0.00\n1 TURTLE 9.00\n1 CATFISH a\n1 TOSTADA\n1 25/GIN, uP\n1 25/ RAY, UP\n1 SQUFFLE/ ALA\ngup Total\n55.99\n03/12 Ve:",
+ "discount": null,
+ "checksum": "fail",
+ "runtime_s": 3.800927240000192,
+ "rectify_info": {
+  "fallback": false,
+  "quad": [
+   [
+    19.456268310546875,
+    80.01251220703125
+   ],
+   [
+    749.0,
+    80.01251220703125
+   ],
+   [
+    749.0,
+    999.0
+   ],
+   [
+    19.456268310546875,
+    999.0
+   ]
+  ],
+  "method": "paper+crop"
+ }
+}

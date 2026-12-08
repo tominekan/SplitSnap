@@ -6,7 +6,7 @@
    "price": 8.0
   },
   {
-   "name": "Blood Orange Marg",
+   "name": "Blood Orange Narg",
    "qty": 1,
    "price": 9.0
   },
@@ -16,9 +16,19 @@
    "price": 2.95
   },
   {
-   "name": "Spaghetti Marinara",
+   "name": "Spaghetti Marinara r",
    "qty": 1,
    "price": 17.95
+  },
+  {
+   "name": "Fettuccine Alfredo",
+   "qty": 1,
+   "price": 23.95
+  },
+  {
+   "name": "Smal] Wedge Salad (Dinner",
+   "qty": 1,
+   "price": 4.95
   },
   {
    "name": "Creme Brulee",
@@ -35,9 +45,9 @@
  "tax": 5.84,
  "tip": null,
  "total": 83.64,
- "raw_text": "Firefly American Bistro\n5525 New Albany Road West\nNew Albany, OH 43054\nServer: Harry M 12/28/18 7:54 PM\nCheck #140 ; Table 24\nMalbec Trivento $8.00\nBlood Orange Marg $9.00\n“up Italian Wedding Soup $2.95\nSpaghetti Marinara $17.95\nAdd One Meatbal1\nAdd Two Meatbal]\nFettuccine Alfredo $23.95 —\nAdd Steak\nSmall Wedge Salad (Dinner) $4.95,\nCreme Brulee $4.00\nBaileys $7.00\nSubtotal $77.80\nTax $5.84\nTotal $83.64\nCome See Us Again!",
- "checksum": "fail",
- "runtime_s": 0.6864170001354069,
+ "raw_text": "Firefly American Bistro\n5525 New Albany Road West\nNew Albany, OH 43054\nServer: Harry M 12/28/18 7:54 PM\nCheck #140 ; Table 24\nMalbec Trivento $8.00\nBlood Orange Narg $9.00\nup Italian Wedding Soup $2.95\nSpaghetti Marinara r $17.95\nAdd One Meatbal1\nAdd Two Meatball ;\nFettuccine Alfredo $23.95\nAdd Steak\nSmal] Wedge Salad (Dinner) $4.95\nCreme Brulee $4.00\nBaileys $7.00\nSubtotal $77.80\nTax $5.84\nTotal $83.64\nCome See Us Again!",
+ "checksum": "pass",
+ "runtime_s": 0.8225766969999313,
  "rectify_info": {
   "fallback": false,
   "quad": [

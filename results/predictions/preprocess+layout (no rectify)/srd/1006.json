@@ -6,9 +6,9 @@
    "price": 20.75
   },
   {
-   "name": "Glenmont Rod",
+   "name": "Glenmont Roi",
    "qty": 1,
-   "price": 18.95
+   "price": 15.95
   },
   {
    "name": "PhilyR",
@@ -26,13 +26,13 @@
    "price": 5.5
   }
  ],
- "subtotal": null,
+ "subtotal": 86.65,
  "tax": null,
  "tip": null,
  "total": 93.58,
- "raw_text": "Akira\nER OW\nGlenmont , NY 12077\n618-434-8890\nna, Wewisaicenushigroup.comly@\n2016-11.16 16 66 44\n#37 PICKUP OF\nPM weece ences\nQTY __ ITEM il Am\n1 HiChk Steak(ik) -~ ~§22'65\nNoodle $200\n1 Sushi Deluxe $20.75\n1 Glenmont Rod $18.95\n1 PhilyR $6.80\n=—2 SpTunaR $13.00\n“1_ Salmon R $5.50\nSubltal $86 65\nTex $6 93\nTotal: $93.58\nUnpaid **",
+ "raw_text": "Akira\nsR OW\nGlenmont , NY 12077\n618-434-8880\nna, Wuwisaicenushigroup.comly@\n2016-11-16 16 66 44\n#37 PICKUP OF\nPM wwneneneee\nQTY ITEM i Am\n1 HiChk Steak(k) -~ ~§22'65\nNoodle $200\n1 Sushi Deluxe $20.75\n1 Glenmont Roi $15.95\n1 PhilyR $6.80\n—2 SpTunaR $13.00\n“1_ Salmon R $5.50\nSubtotal $86 65\nTex $693\nTotal: $93.58\n~ Unpaid **",
  "checksum": "fail",
- "runtime_s": 1.1896124170161784,
+ "runtime_s": 0.828919840999788,
  "rectify_info": {
   "fallback": null,
   "quad": null

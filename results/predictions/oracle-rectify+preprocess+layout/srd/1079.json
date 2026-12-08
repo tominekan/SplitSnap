@@ -26,7 +26,7 @@
    "price": 28.5
   },
   {
-   "name": "Sparkling Wine",
+   "name": "2..*Sparkling Wine",
    "qty": 1,
    "price": 22.0
   },
@@ -40,9 +40,9 @@
  "tax": null,
  "tip": null,
  "total": null,
- "raw_text": "Vite\nFALMOUTH RAW BAR\n56 Scranton Ave.\nFalmouth, MA 02540\n(508) 548-7729\nCheck 5738/1 07/02/18-A 6 -28pm\nGuests J Abby Table\n1..6 Oysters 19.00\n1..Fish and Chips 22.00\n3..MONSTAH roll 114.00\n1..Chicken Wings 12.00\n3. .*Patron 28.50\n2. .*Sparkling Wine 22.00\n1..¥0pen Liquor 6.00\n| patron double\n(#Item shown with tax included)\nItems 219.81\ntown/MA tax aml 9 -\nTOTAL -235.\na \\",
+ "raw_text": "Vivre\nFALMOUTH RAW BAR\n56 Scranton Ave.\nFalmouth, MA 02540\n(508) 548-7729\nCheck 5738/1 o7yo2/1e-4 6 -28pm\nGuests Abby Table\n1..6 Oysters 19.00\n1..Fish and Chips 22.00\n3..MONSTAH roll 114.00\n1..Chicken Wings 12.00\n3. .¥Patron 28.50\n2..*Sparkling Wine 22.00\n1..¥0pen Liquor 6.00\n| patron double\n(#Item shown with tax included)\nItems 219.81\ntown/MA tax aml 9 -\nTOTAL 235.\na \\. F",
  "checksum": "unchecked",
- "runtime_s": 1.7062505001667887,
+ "runtime_s": 1.6601869719997921,
  "rectify_info": {
   "fallback": false,
   "quad": [

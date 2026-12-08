@@ -1,7 +1,7 @@
 {
  "items": [
   {
-   "name": "SOPA DE TORTILA BOtit",
+   "name": "SOPA DE TORTILA BOst",
    "qty": 1,
    "price": 5.5
   },
@@ -11,7 +11,7 @@
    "price": 9.5
   },
   {
-   "name": "HOUSE MARGARITA JUHB0",
+   "name": "HOUSE MARGARITA JUHBO",
    "qty": 1,
    "price": 12.5
   },
@@ -29,15 +29,20 @@
    "name": "HOUSE MARGARITA JUMBO",
    "qty": 1,
    "price": 12.56
+  },
+  {
+   "name": "TOL",
+   "qty": 1,
+   "price": 47.1
   }
  ],
  "subtotal": 44.2,
  "tax": 3.5,
  "tip": null,
- "total": 47.7,
- "raw_text": "Meson Mexican Restaurant\nEli an, Hexican St Unit EF\nCASTLE ROCK, CO 80104\n(720) 733-9705\nerver: IGOR Station: 33\nder #: 18533 Dine In\nable: Al Guests: 2\n1 SOPA DE TORTILA BOtit 5.50\n1 TACO SALAD 9.50\nCHKN\n1 HOUSE MARGARITA JUHB0 12,50\n1 Dr Pepper 2.65\n1 SIOE CHEESE 1.56\n1 HOUSE MARGARITA JUMBO 12.56\nSuB TOTAL: 44.20\nTax 1; 3.50\nTOTAL: $47.70",
- "checksum": "pass",
- "runtime_s": 1.424195917090401,
+ "total": null,
+ "raw_text": "Meson Hexican Restaurant\nelt an, Hexican St Unit E—\nCASTLE ROCK, CO 80104\n(720) 733-9705\nerver: IGOR Station: 33\nder #: 18533 Dine In\nable: Al Guests: 2\n1 SOPA DE TORTILA BOst 5.50\n1 TACO SALAD 9.50\nCHKN\n1 HOUSE MARGARITA JUHBO 12,50\n1 Dr Pepper 2.65\n1 SIOE CHEESE 1.56\n1 HOUSE MARGARITA JUMBO 12.56\nSuB TOTAL: 44.20\nTax 1; 3.50\nTOL: $47.10",
+ "checksum": "unchecked",
+ "runtime_s": 0.6786629700000049,
  "rectify_info": {
   "fallback": false,
   "quad": [

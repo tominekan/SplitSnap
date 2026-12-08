@@ -15,9 +15,9 @@
  "tax": null,
  "tip": null,
  "total": 0.0,
- "raw_text": "1 Lemon Tea (L) 25. 000\n1 Extra Jally Lychee 5. 000\nTOTAL 0, 000\nCASH 30. 000\nCHANGED 0\nme",
+ "raw_text": "1 Lemon Tea (L) 25. 000\n1 Extra Jally Lychee 5. 000\nTOTAL 0, 000\nCASH 30. 000\nCHANGED 0\nEE ee",
  "checksum": "fail",
- "runtime_s": 13.866190792061388,
+ "runtime_s": 10.567578758000082,
  "rectify_info": {
   "fallback": null,
   "quad": null

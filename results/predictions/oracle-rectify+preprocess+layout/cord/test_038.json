@@ -1,7 +1,7 @@
 {
  "items": [
   {
-   "name": "LO Ore",
+   "name": "LO Ore Park",
    "qty": 1,
    "price": 78006.0
   },
@@ -11,24 +11,29 @@
    "price": 65000.0
   },
   {
-   "name": "i ttatplate Tahu",
+   "name": "i tfatplate Tahu",
    "qty": 1,
    "price": 58000.0
   },
   {
-   "name": "OF Fish Fillet Garle",
+   "name": "OF Fish Fillet Garlic",
    "qty": 1,
    "price": 108000.0
   },
   {
-   "name": "Siew Mai",
+   "name": "4y oL LM Pork Belly",
+   "qty": 1,
+   "price": 88000.0
+  },
+  {
+   "name": "Y Siew Mat",
    "qty": 1,
    "price": 38800.0
   },
   {
    "name": "Kwan Yin Cup",
    "qty": 1,
-   "price": 50005.0
+   "price": 50006.0
   },
   {
    "name": "L Herbal Jelly",
@@ -36,23 +41,28 @@
    "price": 38000.0
   },
   {
-   "name": "Onede",
+   "name": "Oneae",
    "qty": 1,
    "price": 34005.0
   },
   {
-   "name": "iT EMS",
+   "name": "TEMS",
    "qty": 1,
    "price": 561800.0
+  },
+  {
+   "name": "sorvice",
+   "qty": 1,
+   "price": 22135.0
   }
  ],
  "subtotal": null,
  "tax": null,
  "tip": null,
  "total": null,
- "raw_text": "-_ -\n- tT rete fftrmete - — ee. ee |\n. _- « + Te SS. _ eons Pr ae\n1 LO Ore Parle Ox 78,006\ntL Sicito Babi 65,000\ni ttatplate Tahu 58,000\n1 OF Fish Fillet Garle 108,000\n“4061 ULM Pork Belly $8,000\n“~ 1 Siew Mai 38,800\nq_ & Kwan Yin Cup 50,005\nL Herbal Jelly 38,000\n1 Onede- Onde 34,005\n“| iT EMS 13 561,800\n, Sarvice charge A2 135\nsl PRA 60, 3954,\noad Pa feeeces ed 32°\n_ ~ 1. eo a °° =_ or a ~ es 1 \"i* | om\n—_ a ™ _ pay\nath\nea\neg Tee wy: S Sy ari gst Sore TS} oe\nv4 4 “Of fe OT are an os Nos\na we ane A .- a 7 ft Se - a . en",
+ "raw_text": "ie\nWig ys oS\nool me . ?\nWe ON\n—— 22-7\" Smo ftme tt st — se: ee 2\n. _- « —. ve > ee am eee _ — . -_—_e. e + +e eee - woe we\n1 LO Ore Park Ox 78,006\ntL Sicito Babi 65,000\ni tfatplate Tahu 58,000\n1 OF Fish Fillet Garlic 108,000\n“4y oL LM Pork Belly 88,000\n“Y 1 Siew Mat 38,800\nqf & Kwan Yin Cup 50,006\nL Herbal Jelly 38,000\n1 Oneae- Onde 34,005\n| TEMS 13 561,800\nsorvice clare 22,135\nve ™, f rete eet\nt Wi ivey Ueabeeeboa Tener 13 (ae Ae’\n-_ So aed e°..-~ a ._ —— oF. ’ ~ es a annm- s ~@ 2 ~~\nwig hs\nue\nSea \" ———_e : rs ;\nae aceuie : fe. A ao ag, aS ¥ o\nv4. 5 - ? f wee fy “ 7 .",
  "checksum": "unchecked",
- "runtime_s": 13.316514250123873,
+ "runtime_s": 7.564190269999926,
  "rectify_info": {
   "fallback": false,
   "quad": [

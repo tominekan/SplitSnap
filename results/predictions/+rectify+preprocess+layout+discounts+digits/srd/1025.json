@@ -1,0 +1,39 @@
+{
+ "items": [
+  {
+   "name": "Dbl Qtr Chees",
+   "qty": 1,
+   "price": 5.99
+  }
+ ],
+ "subtotal": 5.64,
+ "tax": 0.63,
+ "tip": null,
+ "total": 7.27,
+ "raw_text": "McDonald’: 4e3 arract #3100\n1617 N ESSTEAN AVENE\nLOS ANGELES. 04 < 959-1953\nTELH 223) 34790:\n~~ K5# 2 2407/2013 03:08 PM\nSidel Order 97\n1 Dbl Qtr Chees: 5.99 |\na Special Requa: t\nADD Leaf Lettics\nADD Mac Sauce\nSubtota | 5.64\nTax 0.63\nTake-Out Total 7.27\nCash less 7.20\nChange 0.00\nMER# 439206 -\nCARD T5SUER Wt DANTE\nBOW DEBIT CARD & AE sk biseh\nTRANSACTION AMO IT 1.27\nCHIP READ\nANTHORIZATION COE: = ci 341\nSEQ# 039988\nAID: ADO0000004: 2.11\nMcDonald’s now aval al 3 ort JberEATS",
+ "discount": null,
+ "checksum": "fail",
+ "runtime_s": 4.611657802000082,
+ "rectify_info": {
+  "fallback": false,
+  "quad": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    741.0,
+    0.0
+   ],
+   [
+    741.0,
+    999.0
+   ],
+   [
+    0.0,
+    999.0
+   ]
+  ],
+  "method": "paper+crop"
+ }
+}

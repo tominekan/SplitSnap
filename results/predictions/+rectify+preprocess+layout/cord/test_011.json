@@ -3,10 +3,10 @@
  "subtotal": null,
  "tax": null,
  "tip": null,
- "total": 730000.0,
- "raw_text": "a“\n- “BANABERRY FR FRESH CREAN cK ES 00\nTOTAL 230 ,000\n730 .000\nCHANGE 0",
+ "total": 230000.0,
+ "raw_text": "~\n- “BANABERRY FR FRESH CREAN cA ES 0\n\"TOTAL 230 ,000\n*730 .000\nCHANGE 0",
  "checksum": "unchecked",
- "runtime_s": 1.336856709094718,
+ "runtime_s": 1.6776694099999077,
  "rectify_info": {
   "fallback": false,
   "quad": [

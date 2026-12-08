@@ -1,18 +1,12 @@
 {
- "items": [
-  {
-   "name": "ar remeton Meals",
-   "qty": 1,
-   "price": 14.95
-  }
- ],
+ "items": [],
  "subtotal": null,
  "tax": null,
  "tip": null,
  "total": null,
- "raw_text": "ANJaNDar UNCULINGU Al Leo td\n18128 Pioneer Blyd\nArtesia, Ca 90701\n(562) 991-1801\nwww. anjapparla.com\nAnjappar - Artesia\nOrder #004-864 Ticket #35\nDine In\nSeat: 1\nServer: Deepthi R Device #1\nSeat #1\n1 Ghee Dosa (9\n. Kid is waiting\nar remeton Meals 14.95\nSub Total: sage",
+ "raw_text": "ANJaNDar UNCLE ING Al too td\n18128 Pioneer Blyd\nArtesia, Ca 90701\n(562) 991-1801\nwww.anjapparla.com\nAnjappar - Artesia\nOrder #004-864 Ticket #35\nDine In\nSeat: 1\nServer: Deepthi R Device #1\nSeat #1\nEE\n1 Ghee Dosa\nKid is waiting\n14.95",
  "checksum": "unchecked",
- "runtime_s": 0.6840964159928262,
+ "runtime_s": 0.6276412370000344,
  "rectify_info": {
   "fallback": false,
   "quad": [

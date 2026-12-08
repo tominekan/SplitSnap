@@ -30,9 +30,9 @@
  "tax": 5.99,
  "tip": null,
  "total": 68.99,
- "raw_text": "KAIAVERAS\nMEXICAN CUISINE & BAR\nKALAVERAS - BELLFLOWER\n16530 BELLFLOWER BLVD\nBELLFLOWER, CA 90706\n5624610599\nhttp://www. kalaveras.com/\nORDER: Bar B11\nCashier: BAR PM\n30-Aug-2019 3.24:10P\n1 Classic Michelada $12.00\n1 Classic Michelada $12.00\n“& = 1 Don Julio Anejo $15.00\n“#1 Classic Michelada $12.00\n44> Balam Madurado $12.00\n4 Subtotal $63.00\nTax $5.99\nTotal $68.99\nThank you for your visit!\n1PPMT\nUL\n‘Order 83V4QQC31PPMT",
+ "raw_text": "KAAVERAS\nMEXICAN CUISINE & BAR\nKALAVERAS - BELLFLOWER\n16530 BELLFLOWER BLVD\nBELLFLOWER, CA 90706\n9624610599\nhttp://www. kalaveras.com/\nORDER: Bar B11\nCashier: BAR PM\n30-Aug-2019 3.24:10P\n1 Classic Michelada $12.00\n1 Classic Michelada $12.00\n1 Don Julio Anejo $15.00\n“#1 Classic Michelada $12.00\n“* 1 Balam Madurado $12.00\n4 Subtotal $63.00\ni Tax $5.99\nTotal $68.99\n‘A\n83V4QQC31P\n‘order 83V40QC31PPMI",
  "checksum": "pass",
- "runtime_s": 1.839005832793191,
+ "runtime_s": 1.3505572700000812,
  "rectify_info": {
   "fallback": false,
   "quad": [

@@ -21,7 +21,7 @@
    "price": 0.99
   },
   {
-   "name": "Subtetal",
+   "name": "Subtctal",
    "qty": 1,
    "price": 12.27
   },
@@ -35,9 +35,9 @@
  "tax": 1.35,
  "tip": null,
  "total": 20.62,
- "raw_text": "Server: Nicole\nTable 52/1 mne013\n5 102 Py\nGuests; 2 mont\nSeat 1 A\n+\noo + APE\n| Margherita Caizcne 223\nSide Caesar Na\nSubtctal 19.27\nTax 1.35\nTotal 20.62\nSeat 2\nZEEE SEERA AEE obo oboe:\nCoke 2.29\nDb] Stack Cheeseturger 8.99\nBacon 0.99\nSubtetal 12,27\nTax 0.86\nTctal 13.13\nSubtotal 31.54\nTax 2.21\nTotal 33,75\nBalance Due 33.75\nThank you for dining with us!\nSUGGESTED GRATUITY:",
+ "raw_text": "Server: Nicole\nTable 52/1 mea\n5 102 Py\nGuests; 2 mort\nSeat 1 A\nRR\noe + TAPE stra eee\n| Margherita Caizcne 323\nSide Caesar na\nSubtctal 19.27\nTax 1.35\nTotal 20.62\nSeat 2\nIEEE SERIA EERE obo oboe:\nCoke 2.29\nDb] Stack Cheeseturger 8.99\nBacon 0.99\nSubtctal 12.27\nTax 0.86\nTctal 13.13\nSubtotal 31.54\nTax 2.21\nTotal 33,75\nBalance Due 33.75\nThank you for dining with us!\nSUGGESTED GRATUITY:",
  "checksum": "fail",
- "runtime_s": 0.628877708921209,
+ "runtime_s": 0.7297869059998447,
  "rectify_info": {
   "fallback": false,
   "quad": [

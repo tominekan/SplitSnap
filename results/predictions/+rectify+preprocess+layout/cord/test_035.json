@@ -1,11 +1,6 @@
 {
  "items": [
   {
-   "name": "TWIST DONT",
-   "qty": 1,
-   "price": 18000.0
-  },
-  {
    "name": "BANANA DONUT",
    "qty": 1,
    "price": 11000.0
@@ -24,10 +19,10 @@
  "subtotal": null,
  "tax": null,
  "tip": null,
- "total": 5000.0,
- "raw_text": "- were ‘ »%\n« <\n“2 TWIST DONT 18,000\n1 BANANA DONUT 11,000\n1 CREAMCHEESE BREAD 13,000\n1 FRANKFRUT SAUSAGE ROLL 12,000\nTOTAL 5¢ ,000\nCASH 104 ,000\nCHANGE ot ,000\n>\nne ee\n—_",
- "checksum": "fail",
- "runtime_s": 3.100874167168513,
+ "total": null,
+ "raw_text": ". ~ ~\nts oe i ry r wo\n~ Seem. »\n« <\n“2 TWIsT OMT =—SCS:«*B, O00\n1 BANANA DONUT 11,000\n1 CREAMCHEESE BREAD 13,000\n1 FRANKFRUT SAUSAGE ROLL 12,000\nTOTAL of ,000\nCASH 104 ,000\nCHANGE of ,000\n->_\n>? Zz ‘ ——) a\nen\n—_",
+ "checksum": "unchecked",
+ "runtime_s": 3.11171298499994,
  "rectify_info": {
   "fallback": false,
   "quad": [

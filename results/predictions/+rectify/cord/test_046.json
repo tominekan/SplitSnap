@@ -6,7 +6,7 @@
    "price": 20000.0
   },
   {
-   "name": "j ql EPeirendl Milk Tea 620,000",
+   "name": "j q EPeirendl Milk Tea 620,000",
    "qty": 1,
    "price": 20000.0
   }
@@ -15,9 +15,9 @@
  "tax": null,
  "tip": null,
  "total": 40000.0,
- "raw_text": "i A apie Wilk Tea 620,000 20,000\nj ql EPeirendl Milk Tea 620,000 20,000\n100%\nTotal: 40,000\nCash: 40,000\nCHANGE 0",
+ "raw_text": "i A apie Wilk Tea 620,000 20,000\nj q EPeirendl Milk Tea 620,000 20,000\n100%\nTotal: 40,000\nCash: 40,000\nCHANGE 0",
  "checksum": "pass",
- "runtime_s": 0.5459803331177682,
+ "runtime_s": 0.9464796669999487,
  "rectify_info": {
   "fallback": false,
   "quad": [

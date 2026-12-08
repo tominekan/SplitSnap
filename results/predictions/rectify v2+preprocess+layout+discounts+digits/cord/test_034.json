@@ -1,0 +1,39 @@
+{
+ "items": [
+  {
+   "name": "sapur Goreng",
+   "qty": 1,
+   "price": 10000.0
+  }
+ ],
+ "subtotal": 65900.0,
+ "tax": null,
+ "tip": null,
+ "total": null,
+ "raw_text": "Ash Chick Sambal Mata> 5 75 .XC\nsapur Goreng 2 10.000\nSubtotal 65.900\nPajak (10%) 8 500\nTotal §3 509\nTuna’ i XK\ncenbal 6 500",
+ "discount": null,
+ "checksum": "unchecked",
+ "runtime_s": 2.5059784469999613,
+ "rectify_info": {
+  "fallback": false,
+  "quad": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    319.0,
+    0.0
+   ],
+   [
+    319.0,
+    623.0
+   ],
+   [
+    0.0,
+    623.0
+   ]
+  ],
+  "method": "paper+crop"
+ }
+}

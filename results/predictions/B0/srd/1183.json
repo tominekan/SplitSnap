@@ -15,9 +15,9 @@
  "tax": 0.74,
  "tip": null,
  "total": 10.0,
- "raw_text": "24 brah do W).\n12.\n512-285=4040 or 513-285-3950\nie 5/0848\n$1 11748. Al\nPrcie i 8.99\nSales Tax 0.74\nfee Oar\nTOTAL 10.00\nBALANCE. DUE 10.00\nProcessing fee will be removed\nif the check is paid in cash.\nTL Ura ernconAnaTiin (iis:",
+ "raw_text": "24 brah do W).\n12.\n512-285=4040 or 513-285-3950\nie 5/0848\n$1 11748. Al\nPrcie i 8.99\nSales Tax 0.74\nProcessing Fee 9 27 J\nTOTAL 10.00\nBALANCE. DUE 10.00\nProcessing fee will be removed\nif the check is paid in cash.\nTL Ura ernconAnaTiin (iis:",
  "checksum": "fail",
- "runtime_s": 0.4510004997719079,
+ "runtime_s": 0.39726832699989245,
  "rectify_info": {
   "fallback": null,
   "quad": null

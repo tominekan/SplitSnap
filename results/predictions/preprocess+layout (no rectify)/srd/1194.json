@@ -1,28 +1,28 @@
 {
  "items": [
   {
-   "name": "GS CARRIG LAGER",
+   "name": "GS CARRIG LAGER ea",
    "qty": 2,
-   "price": 6.8
+   "price": 8.8
   },
   {
-   "name": "MIHGS SHALL",
-   "qty": 1,
-   "price": 9.0
-  },
-  {
-   "name": "FRESH",
+   "name": "FRESH COO",
    "qty": 1,
    "price": 18.0
+  },
+  {
+   "name": "PORTION BREAD LARGE",
+   "qty": 1,
+   "price": 1.3
   }
  ],
  "subtotal": null,
  "tax": null,
  "tip": null,
  "total": 65.1,
- "raw_text": "~~ 2 OSA\nTS SlsY rN UR\nTe ; ~\n™~(,\n——\n~~\nB ~>\na =\n2 Clann Sree .\nable “5 = ~\nTrans: 241605 Sere ieee “SS\nvane | /B/2018 07:40:22 OH shat sa ee\nQuan bese KS\ntiptton Gxt >—_\nSSaSSSS Sata etessterssssscee sc —\n2 GS CARRIG LAGER 6.80 ~\n1 MIHGS SHALL 9.00 :\n1 FRESH (00 18.00 ™\n1 SHELLFISH POT 2M :\n1 FISH CAKES TH .\n1 PORTION BREAD LARGE +) .™-\nSassessssassessserssssecsscaszszssessezs —\nTOTAL: 65.10 ke.\nTwitter : @BARRUADUB\nREVIEW / TRIPADVISOR\n<-REPRINTED->\nFacebook : BAR RUA E",
+ "raw_text": "- ~ = , :\n> ~ ~ >>\nee . ~\n™~\n——\n~\nBa ~>\nTransg 2180S, *S20 = ~\na lnes018 OF:40:20% mM Sense eS\nQuan Desc SS\n. tiptton Gxt >—_\nSSSSSSSESSeteaseersrsceee ey ea —S\n2 GS CARRIG LAGER 8.80\n1 WIHOS SHALL os\n~ 1 FRESH COO 18.00 ~\n| 1 SHELLFISH POT 2H ——\n1 FISH CAKES A.) . .\n1 PORTION BREAD LARGE 1.30 .~\nSassessszassesssegsssracsszassszsseseess —\nTOTAL: 65.10 lk.\nTwitter : @BARRUADUB\nREVIEW / TRIPADVISOR\n<-REPRINTED->\nFacebook : BAR RUA E",
  "checksum": "fail",
- "runtime_s": 1.75961883389391,
+ "runtime_s": 1.020895741000004,
  "rectify_info": {
   "fallback": null,
   "quad": null

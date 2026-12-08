@@ -25,9 +25,9 @@
  "tax": 2.75,
  "tip": null,
  "total": 47.3,
- "raw_text": "E1 Charro Cafe Ventana\n6910 E SUNRISE oR\nServer: Ana 06/24/2018\nTable 24/1 8:00 PM\nts: 2\nSuests #30076\nCoors Light 5.00\nIce Tea 3.25\nShrimp Fajita 18.95\nStuffed Chicken 17.95\nSubtotal 45.15\nTax 2.75\nTotal 47.30\nBalance Due AZT .3C\nEAT FOR FREE!!!",
+ "raw_text": "€1 Charro Cafe Ventana\n6910 E SUNRISE or\nServer: Ana 06/24/2018\nTable 24/1 8:00 PM\nts: 2\nsuests #30076\nCoors Light 5.00\nIce Tea 3.25\nShrimp Fajita 18.95\nStuffed Chicken 17.95\nSubtotal 45.15\nTax 2.75\nTotal 47.30\nBalance Due AZT .3C\nEAT FOR FREE!!!",
  "checksum": "fail",
- "runtime_s": 1.1515416239853948,
+ "runtime_s": 0.931688018999921,
  "rectify_info": {
   "fallback": false,
   "quad": [

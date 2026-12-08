@@ -1,0 +1,33 @@
+{
+ "items": [],
+ "subtotal": null,
+ "tax": null,
+ "tip": null,
+ "total": null,
+ "raw_text": "~—- ee er -\n1 Ptge Eagtart WAAL\n1 Choco Melt is aa\n“HATOTAL Os)\nDUE 7? +! fit\nCASH AV CIES\nCHANGE 1.0)\nTOTAL QTY 2 ITEM 2% PCS",
+ "discount": null,
+ "checksum": "unchecked",
+ "runtime_s": 1.5376863649998995,
+ "rectify_info": {
+  "fallback": false,
+  "quad": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    575.0,
+    0.0
+   ],
+   [
+    575.0,
+    863.0
+   ],
+   [
+    0.0,
+    863.0
+   ]
+  ],
+  "method": "paper+crop"
+ }
+}

@@ -4,9 +4,9 @@
  "tax": null,
  "tip": null,
  "total": null,
- "raw_text": "Haul Teriyaki\n27000 Marine Ave #1\nRedondo Beach, CA 90278\n(310) 973-3500\nServer: Annie Station: 1\nOrder #: 168479 Phone Order\nCustomer Name: LEANNE\nGuests: 1\n>> SETTLED «\n1 Salmon Plate\n1 Extra Shri",
+ "raw_text": "Maui Teriyaki\n27000 Marine Ave #1\nRedondo Beach, CA 90278\n(310) 973-3500\nServer: Annie Station: 1\nOrder #: 168479 Phone Order\nCustomer Name: LEANNE\nGuests: 1\n> SETTLED ««\n1 Salmon Plate\n1 Extra Shri",
  "checksum": "unchecked",
- "runtime_s": 0.5229912088252604,
+ "runtime_s": 0.5509450479999032,
  "rectify_info": {
   "fallback": false,
   "quad": [

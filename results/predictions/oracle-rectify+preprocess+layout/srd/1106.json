@@ -13,7 +13,7 @@
   {
    "name": "Stir Beef Fillet w. Tofu",
    "qty": 1,
-   "price": 1.95
+   "price": 42.95
   },
   {
    "name": "Pork w. Spicy Capsicum",
@@ -30,9 +30,9 @@
  "tax": null,
  "tip": null,
  "total": null,
- "raw_text": "Lan Sheng\nwat Paterson Ave.\nalaington N. J. 07057\nTel : 973.773.7100 Fax 1 973,773.71!)\n{| B2 |\nDine In # 1011\nServer: Mary 06/13/17\n2 Person 08:38 PM - 09:17 F\n-\nnner\n1 Spicy Chicken w. Spicy Gari\nc Soy V. $18.95\n1 Hf- Peking Duck 15.95\n1 =‘ Stir Beef Fillet w. Tofu $1. 95\n1 Pork w. Spicy Capsicum $1.50\n1 White Rice (S) $12.95\n1 Pork w. Spicy Tofu & Cayen\nneChii ee\noon eenem\nnn eee\nThank You\nLave A Nice Day’",
+ "raw_text": "Lan Sheng\nWath Paterson Ave.\nalington N. J. 07057\nTel : 973.773.7100 Fax: 973.773.7104\n| B2 |\nDine In # 1011\nServer: Mary 06/13/17\n2 Person 08:38 PM - 097 P\naoe\n1 Spicy Chicken w. Spicy Garli\nc Soy V. $18.95\n1 Hf- Peking Duck 15.95\n1 =‘ Stir Beef Fillet w. Tofu $42. 95\n1 Pork w. Spicy Capsicum $1.50\n1 White Rice (S) 12.95\n1 Pork w. Spicy Tofu & Cayen\nnmeChii ee\neen\nThank You\nLave A Nice Day’",
  "checksum": "unchecked",
- "runtime_s": 2.476278667105362,
+ "runtime_s": 1.1454988129999037,
  "rectify_info": {
   "fallback": false,
   "quad": [

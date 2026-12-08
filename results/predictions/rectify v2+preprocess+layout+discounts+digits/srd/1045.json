@@ -1,0 +1,39 @@
+{
+ "items": [
+  {
+   "name": "Stes, Chace t ay tatty",
+   "qty": 1,
+   "price": 4.49
+  }
+ ],
+ "subtotal": 0.0,
+ "tax": 0.0,
+ "tip": null,
+ "total": 22.03,
+ "raw_text": "Y os , BS os,\nUM'S RES TAURAN,\n's MMi.\nSe Ute pa 19 6H\nVere\nStes, Chace t ay tatty (2) 4.49\n4 Winger Fe the aes 720 .\nMurbos « ‘\n4 Winge vo Prd eb 720\nPhantags «\nKd Sauce ¢\nbonnenmace th oatpee 189\nFood Subtoiat: 20..'8\n, Bev Subtotal = 0.00\nFood Tux 1.5\nX Bc Tax 0.00\nTotal: 22.03\nRecewed 2203\nChanys 0.0)\nPAID Cash\nI feaet, Yoon",
+ "discount": null,
+ "checksum": "fail",
+ "runtime_s": 2.9186299100001634,
+ "rectify_info": {
+  "fallback": false,
+  "quad": [
+   [
+    13.042510986328125,
+    0.0
+   ],
+   [
+    283.87249755859375,
+    0.0
+   ],
+   [
+    283.87249755859375,
+    374.00750732421875
+   ],
+   [
+    13.042510986328125,
+    374.00750732421875
+   ]
+  ],
+  "method": "paper+crop"
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "items": [
+  {
+   "name": "GS CARR LAGER",
+   "qty": 2,
+   "price": 8.6
+  },
+  {
+   "name": "V MINGS SHALL",
+   "qty": 1,
+   "price": 9.0
+  },
+  {
+   "name": "FRESH O00",
+   "qty": 1,
+   "price": 18.0
+  }
+ ],
+ "subtotal": null,
+ "tax": null,
+ "tip": null,
+ "total": 65.1,
+ "raw_text": "™\n~ SS\n~~ .\nBar Rua ~ >\nrenee By reet ~\nTrarss: 21S 520 = ~\nW7/0R/2018 Orseo:z¢'em Ss\nQ.en Description S\nCoat =\n2 GS CARR c= PS\n16 LAGER 8.60\nV MINGS SHALL 9.00 >\n1 FRESH O00 18.00 ~\n1 SHELLFISH POT 2H ——\n1 FISH CAKES 750 —~,\n1 PORTION BREAD LARGE 180 .~\nSyrerssersseesseassserssersscesssss2222- —\nTOTAL: 65.10 is.\nscoeseeseossezecssescessneeseerssserst -\nTwitter : @BARRUAODUB\nREVIEW / TRIPADVISOR\n<~REPRINTED->\nFacebook : BAR RUA E",
+ "discount": null,
+ "checksum": "fail",
+ "runtime_s": 2.630014937999931,
+ "rectify_info": {
+  "fallback": false,
+  "quad": [
+   [
+    6.4575042724609375,
+    32.50688171386719
+   ],
+   [
+    252.0,
+    32.50688171386719
+   ],
+   [
+    252.0,
+    449.0
+   ],
+   [
+    6.4575042724609375,
+    449.0
+   ]
+  ],
+  "method": "otsu+crop"
+ }
+}

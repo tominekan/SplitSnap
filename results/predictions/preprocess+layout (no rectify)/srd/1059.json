@@ -11,13 +11,13 @@
    "price": 1.15
   }
  ],
- "subtotal": 6.0,
+ "subtotal": null,
  "tax": 0.4,
  "tip": null,
  "total": 7.55,
- "raw_text": "LANDFALL RESTAURANT\nAPRIL TO DECEMBER ig\nOO084 Table 31 #Party S\nDWYER SvrCk: 13 11:47a 06/10/17\nSeparate checks: 6-of-6\n1 CUP CHOWDER | 6.00\nSub Total: 6.00 :\nTax 0,40\nGRAT 18 1.15\n06/10 1:399TOTAL: 7.55\nLUNCH & DINNER\nWE TAKE RESERVATIONS\nEST 1946\n908-548-1758",
- "checksum": "fail",
- "runtime_s": 4.741371791809797,
+ "raw_text": "LANDFALL RESTAURANT\nAPRIL TO DECEMBER\nOO084 Table 31 #Party S\nDWYER H SvrCk: 13 11:47a 06/10/17\nSeparate checks: 6-of-6\n1 CUP CHOWDER 6.00\nSub Total: 6.00.\nTax 0.40\nGRAT 18 1.15\n06/10 1:3939TOTAL: 7.55\nLUNCH & DINNER\nWE TAKE RESERVATIONS\nEST 1946\n908-548-1758\n:\n= ,\nfee oe\nrn",
+ "checksum": "pass",
+ "runtime_s": 2.9718251440001495,
  "rectify_info": {
   "fallback": null,
   "quad": null

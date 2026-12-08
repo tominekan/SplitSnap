@@ -20,9 +20,9 @@
  "tax": 2.31,
  "tip": null,
  "total": 42.74,
- "raw_text": "Cristftield seafood\nRestaurant\n8012 Georgia Ave.\nSilver S#ing, ™D20910\n(301) 589-1306\nDENIS\nORDER# 134\nCarryout # 3\n12/29/2017 8:38:16 PM GUESTS 4\nTAKE OUT\nDinner Platters\n1 Crisfield Special Platter 27.00\nKKK COOK MEDIUM *KEX\nExtras\n1 Pint Bisque 11,50\nSUBTOTAL: 38.50\nCarry Out 1.93\nTAX: 2.31\nRegister T#0000144 ----------~\nTOTAL : $42.74\nThankw You!\n~“",
+ "raw_text": "Cristfield seafood\nRestaurant\n8012 Georgia Ave.\nSilver S#ing, ™D20910\n(301) 589-1306\nDENIS\nORDER# 134\nCarryout # 8\n12/29/2017 8:38:16 PM GUESTS\nTAKE OUT\nDinner Platters\n1 Crisfield Special Platter 27.00\nKKK COOK MEDIUM *KEX\nExtras\n1 Pint Bisque 11,50\nSUBTOTAL: 38.50\nCarry Out 1.93\nTAX: 2.31\nRegister T#0000144 -----------\nTOTAL: $42.74\nThank~You!\n“\\",
  "checksum": "fail",
- "runtime_s": 1.7489158750977367,
+ "runtime_s": 1.6616848319999917,
  "rectify_info": {
   "fallback": false,
   "quad": [

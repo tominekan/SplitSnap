@@ -6,7 +6,7 @@
  "total": null,
  "raw_text": "1 620.000\nTHAI ICED TEA\n1 20.000\nSUB-TOTAL\nCASH\nCHANGED\nTHAT ICED TEA\n100.000\n60.000\nee",
  "checksum": "unchecked",
- "runtime_s": 0.5744670003186911,
+ "runtime_s": 0.8314217300001019,
  "rectify_info": {
   "fallback": true,
   "quad": null,

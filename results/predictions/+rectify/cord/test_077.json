@@ -1,23 +1,23 @@
 {
  "items": [
   {
-   "name": "a eae | ee er sane nas",
+   "name": "eer webs ee",
    "qty": 1,
-   "price": 47000.0
+   "price": 17000.0
   },
   {
-   "name": "Bieuee oUF",
+   "name": "aT a",
    "qty": 1,
-   "price": 5000.0
+   "price": 17000.0
   }
  ],
  "subtotal": null,
  "tax": null,
  "tip": null,
- "total": null,
- "raw_text": "TRIPPLE CHEESE\n1 x 17,000 —\na eae | ee er sane nas 47,000\nGRAND TOTAL oe\n- 22,000\nBieuee oUF 5,000",
- "checksum": "unchecked",
- "runtime_s": 2.5202560829930007,
+ "total": 17000.0,
+ "raw_text": "TRIPPLE CHEESE\neer webs ee 17,000\naT a 17,000\nGRAND TOTAL 17,000\nCASH IDR 22,000\nCHANGE DUE 5,000",
+ "checksum": "fail",
+ "runtime_s": 2.6128648519998023,
  "rectify_info": {
   "fallback": false,
   "quad": [

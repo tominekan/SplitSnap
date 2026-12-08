@@ -1,0 +1,59 @@
+{
+ "items": [
+  {
+   "name": "Plate",
+   "qty": 1,
+   "price": 9.2
+  },
+  {
+   "name": "BEIJING",
+   "qty": 1,
+   "price": 9.2
+  },
+  {
+   "name": "iUNG",
+   "qty": 1,
+   "price": 1.5
+  },
+  {
+   "name": "Arepvact",
+   "qty": 1,
+   "price": 1.5
+  },
+  {
+   "name": "seers x YAKI cH a",
+   "qty": 1,
+   "price": 2.08
+  }
+ ],
+ "subtotal": null,
+ "tax": null,
+ "tip": null,
+ "total": null,
+ "raw_text": "tt PURCHASE ae\n\"Panda Express 64\na ee ( 718): 246 \"3898\n12/22/2017 4:58:01 PM TO\n: : -T0 Go-\nOrder: 196812 Server: Chervfia M\n1 Plate | 9.20\n; CHOW MEIN-1/2\ns CHOW MEIN-1/2\nme BROCCOLT BEEF\nv BEIJING BEEF\n’ 1 Plat 9.20\ne CHOW MEIN-1/2\n<iUNG hacen l 1.50\n1 TR Arepvact ON\n1 arma EN h YAKI cH 80\n1 seers x a\n1 PEPSI 20 02 a 2.08\n; ‘Subtotal %. Ee\nTotal aK\nVisa Th\nAcet :XXXXXXXX0103\nAuthcode:\nKKRKAKERK KKKKERERE KKK KEE\nRKRIKK\na reer evTRee EK!",
+ "discount": null,
+ "checksum": "unchecked",
+ "runtime_s": 4.449533403999794,
+ "rectify_info": {
+  "fallback": false,
+  "quad": [
+   [
+    37.9937744140625,
+    0.0
+   ],
+   [
+    720.3687744140625,
+    0.0
+   ],
+   [
+    720.3687744140625,
+    999.0
+   ],
+   [
+    37.9937744140625,
+    999.0
+   ]
+  ],
+  "method": "paper+crop"
+ }
+}

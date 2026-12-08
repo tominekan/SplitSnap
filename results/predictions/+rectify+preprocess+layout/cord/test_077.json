@@ -6,13 +6,13 @@
    "price": 17000.0
   }
  ],
- "subtotal": null,
+ "subtotal": 17000.0,
  "tax": null,
  "tip": null,
  "total": 17000.0,
- "raw_text": "TRIPPLE CHEESE\n1 x 17,000 - 17,000\n‘SUBTOTAL =—st—‘<‘C ;C;*;*;*C;*C«SOO\nGRANDTOTAL 17,000\nCASH IDR 22,000\nCHANGE DUE 5,000",
+ "raw_text": "TRIPPLE CHEESE\n1 x 17,000 - 17,000\nSUBTOTAL ==~=~—~—_ 17,000\nGRANDTOTAL 17,000\nCASH IDR 22,000\nCHANGE DUE 5,000\n. 53 ty Ny fo a os < ra ar \\",
  "checksum": "pass",
- "runtime_s": 13.135942124063149,
+ "runtime_s": 9.476685217000067,
  "rectify_info": {
   "fallback": false,
   "quad": [

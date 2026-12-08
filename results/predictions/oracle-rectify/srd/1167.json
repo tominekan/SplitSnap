@@ -4,9 +4,9 @@
  "tax": null,
  "tip": null,
  "total": null,
- "raw_text": "25:17 Astona ova 21.2019\nAston, NY 1108 GsoPm\n(929) 328-0030",
+ "raw_text": "25:17 Astona ova 21.2019\nAAstons, NY 3108 GsoPm\n(929) 328-0030",
  "checksum": "unchecked",
- "runtime_s": 0.19204804091714323,
+ "runtime_s": 0.19530954499987274,
  "rectify_info": {
   "fallback": false,
   "quad": [

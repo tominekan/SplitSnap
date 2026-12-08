@@ -1,0 +1,69 @@
+{
+ "items": [
+  {
+   "name": "Enchi Omelete",
+   "qty": 2,
+   "price": 25.98
+  },
+  {
+   "name": "Open Foo",
+   "qty": 1,
+   "price": 3.19
+  },
+  {
+   "name": "Open Food",
+   "qty": 1,
+   "price": 3.19
+  },
+  {
+   "name": "Hashbrowns Side",
+   "qty": 1,
+   "price": 2.99
+  },
+  {
+   "name": "Hashbrowns Side",
+   "qty": 1,
+   "price": 2.99
+  },
+  {
+   "name": "Coffee Hot",
+   "qty": 1,
+   "price": 2.99
+  },
+  {
+   "name": "Diet Coke",
+   "qty": 1,
+   "price": 2.99
+  }
+ ],
+ "subtotal": 44.32,
+ "tax": null,
+ "tip": null,
+ "total": 48.53,
+ "raw_text": "a Ti,\nLoaded Cafe\nfl r Blvd\n1377 Foner, CA 90705\n135 Nathalie ee\nrb} 34/1 Chk 2763 Gst\nFeb23'19 10:23AM\nDine In\n2 Enchi Omelete 25.98\nSHREDDED BEEF\n1 Open Foo 3.19\nSHREDDED BEEG\nOpen Food 3.19\nHashbrowns Side 2.99\nHashbrowns Side 2.99\nCoffee Hot 2.99\nDiet Coke 2.99\nSUBTOTAL 44 32\nTAX ;\n1AM TOTAL DUE 48.53\nTHANK YOU FOR VISITING",
+ "discount": null,
+ "checksum": "fail",
+ "runtime_s": 4.241255490999947,
+ "rectify_info": {
+  "fallback": false,
+  "quad": [
+   [
+    84.59712219238281,
+    118.05838012695312
+   ],
+   [
+    583.5866088867188,
+    118.05838012695312
+   ],
+   [
+    583.5866088867188,
+    867.48291015625
+   ],
+   [
+    84.59712219238281,
+    867.48291015625
+   ]
+  ],
+  "method": "hough+crop"
+ }
+}

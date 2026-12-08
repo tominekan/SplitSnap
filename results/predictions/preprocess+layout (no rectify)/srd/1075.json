@@ -11,13 +11,13 @@
    "price": 12.0
   }
  ],
- "subtotal": 0.86,
+ "subtotal": 13.5,
  "tax": null,
  "tip": null,
  "total": null,
- "raw_text": "SmokeBoxBBQ\n2361 Whitney Ave\nHamden, CT 06518\n203 909 6545\nGgpeR# 39 ”:~™\nCASHIER\n5/22/2014 2:00:48 PM GUESTS 1\nCash\nChange\n1 FXN DIET BIRCH 1.50\n1 FULL BOX 12.00\nSUBTOTAL: 13.50\nTAX: 0.86\nSERVER T#OOO0074 -----------\nTOTAL:\nTHANK YOU!!\naN -\n‘ %",
+ "raw_text": "SmokeBoxBBQ\n2361 Whitney Ave\nHamden, CT 06518\n203 909 6545\nGapen# 39 t”™~—™\nCASHIER\n5/22/2014 2:00:48 PM GUESTS 1\nCash\nChange\n1 FXN DIET BIRCH 1.50\n1 FULL BOX 12.00\nSUBTOTAL : 13.50\nTAX: 0.86\nSERVER T#OOO0074 -----------\nTOTAL:\nTHANK YOU!!\naN -\n‘ %",
  "checksum": "unchecked",
- "runtime_s": 2.8526094167027622,
+ "runtime_s": 1.797187817999884,
  "rectify_info": {
   "fallback": null,
   "quad": null

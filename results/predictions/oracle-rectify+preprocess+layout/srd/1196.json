@@ -1,18 +1,12 @@
 {
- "items": [
-  {
-   "name": "PALAK, SPINA",
-   "qty": 1,
-   "price": 18.0
-  }
- ],
+ "items": [],
  "subtotal": 95.0,
  "tax": 3.3,
  "tip": null,
  "total": null,
- "raw_text": "SERIES S:\nNAHE: CHARES\nCHECKS 71128.1\nClosed to Credit Card\nDATE/TI¥\npare (i i te 4j/3¥/2018 6:06:02 PH\nSTATION:\nSo happy about your visit!\nItem Count: 6 seeseeneneee\nTTIKKAMASALAS~*~S=«& 200\nCHICKEN (HURGH)\n1 PALAK, SPINA $18.00:\nPANEER (CHEESE)\nT VEGAN BENGAN BHARTAS 317.00.\nSubtotal $95.00\nTax 3.30\nTotal before tip: 130\nTip azount:",
+ "raw_text": "SERRE S:\nNAHE: CHARES\nCHECKS 71128.1\nClosed to Credit Card\nDATE/TIN\npare (Hl i te 4} 3u/2018 6:06:02 PH\nSTATION: 3\nSo happy about your visit!\nItea Count: 8\n1 TIKKA MASALA sS~*~=~S«& 20.\nCHICKEN (HURGH)\n1 PALAK, SPINA $18.00.\nPANEER EESE)\n1 VEGAN BENGAN BHARTAS 317.00.\nSubtotal ~~ $95.00\nTax 3.30\nTotal before tip: 130:\nTip azount:",
  "checksum": "unchecked",
- "runtime_s": 1.0126137498300523,
+ "runtime_s": 0.8292665090000355,
  "rectify_info": {
   "fallback": false,
   "quad": [

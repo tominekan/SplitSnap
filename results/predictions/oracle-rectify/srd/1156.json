@@ -1,12 +1,18 @@
 {
- "items": [],
+ "items": [
+  {
+   "name": "Bett Pain = White",
+   "qty": 1,
+   "price": 9.5
+  }
+ ],
  "subtotal": null,
  "tax": null,
  "tip": null,
  "total": null,
- "raw_text": "Cmca)\nIKEA F000.\nTKEA MILTON KEYNES 185\nVAT: GB 527773320\n‘Address4\nMeatballs 10\nFish & Chips Adult 4\nPetit Pain - White 0\nWine rose: 2\nWine red 2",
+ "raw_text": "Cena)\nIKEA F000.\nTKEA MILTON KEYNES 185\nVAT: GB 527773320\n‘Address4\nHeatbal is 10\nFish & Chips Adult 4\nBett Pain = White 9.50\n2\nWine rose\nWine red)",
  "checksum": "unchecked",
- "runtime_s": 0.3091778748203069,
+ "runtime_s": 0.40205461699997613,
  "rectify_info": {
   "fallback": false,
   "quad": [

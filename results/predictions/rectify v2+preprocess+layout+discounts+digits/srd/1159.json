@@ -1,0 +1,39 @@
+{
+ "items": [
+  {
+   "name": "SFT TACO BF",
+   "qty": 1,
+   "price": 5.89
+  }
+ ],
+ "subtotal": null,
+ "tax": null,
+ "tip": null,
+ "total": 6.59,
+ "raw_text": "(425) 486-4472\n6733 NE 161TH ST\nKENMORE WA 98028\nDT >248\nHost 04/24/2018\np28 7:08 PH\nOrder Type Orive Thru\nSFT TACO BF 5.89\nSatetal ss\nDrive Thru Total 6.59\nCASH $10.00\nChange $3.41\nThank you.\nPlease coze amin",
+ "discount": null,
+ "checksum": "fail",
+ "runtime_s": 2.5941234500000974,
+ "rectify_info": {
+  "fallback": false,
+  "quad": [
+   [
+    18.51250457763672,
+    -11.9849853515625
+   ],
+   [
+    246.41249084472656,
+    -11.9849853515625
+   ],
+   [
+    275.5625,
+    411.4849853515625
+   ],
+   [
+    -7.98748779296875,
+    411.4849853515625
+   ]
+  ],
+  "method": "paper"
+ }
+}

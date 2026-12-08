@@ -1,0 +1,33 @@
+{
+ "items": [],
+ "subtotal": null,
+ "tax": null,
+ "tip": null,
+ "total": 230000.0,
+ "raw_text": "~\n- “BANABERRY FR FRESH CREAN cA ES 0\n\"TOTAL 230 ,000\n*730 .000\nCHANGE 0",
+ "discount": null,
+ "checksum": "unchecked",
+ "runtime_s": 1.677880253000012,
+ "rectify_info": {
+  "fallback": false,
+  "quad": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    575.0,
+    0.0
+   ],
+   [
+    575.0,
+    533.1959838867188
+   ],
+   [
+    0.0,
+    508.0103759765625
+   ]
+  ],
+  "method": "paper"
+ }
+}

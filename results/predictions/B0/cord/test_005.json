@@ -6,7 +6,7 @@
  "total": 31000.0,
  "raw_text": "TRAD KY TOAST CARTE 28. 182\nITEMS 1.00\nSUBTTL 28. 182\nPB-1 10% 2.818\nTOTAL 31.000\nCASH 31.000",
  "checksum": "unchecked",
- "runtime_s": 1.7733074161224067,
+ "runtime_s": 2.730772461000015,
  "rectify_info": {
   "fallback": null,
   "quad": null

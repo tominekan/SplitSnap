@@ -1,12 +1,33 @@
 {
- "items": [],
+ "items": [
+  {
+   "name": "G] Karma Cab Sauv",
+   "qty": 1,
+   "price": 12.0
+  },
+  {
+   "name": "G1 Douglass Green SB",
+   "qty": 1,
+   "price": 11.0
+  },
+  {
+   "name": "PKLI Green Curry Scallops",
+   "qty": 1,
+   "price": 27.95
+  },
+  {
+   "name": "Subtota",
+   "qty": 1,
+   "price": 74.7
+  }
+ ],
  "subtotal": null,
- "tax": null,
+ "tax": 6.0,
  "tip": null,
- "total": null,
- "raw_text": "1660 India Street\nServer: Jake\nTable 24/1\nGuests: 2\nG] Karma Cab Sauv\n§] Douglass Green SB\nPKLI Green Curry Scallops\nPKLI Piri Piri Chicken\nBalance Due\n*3.75% SC - In support\nof the increases to min w\nTo find out why, visit\nwww. wnlhosp.com/rttd\n12/17/2017\n6:29 PM\n20018\n12.00\n11.00\n27.95\n23415\n74.70\n6.00\n2.80\n83.50\n63.50\nage",
- "checksum": "unchecked",
- "runtime_s": 0.7624483341351151,
+ "total": 83.5,
+ "raw_text": "1660 India Street ae ‘ . ‘\n12/17/2017\nServer: Jake\nTable 24/1 6:29 PM\nGuests: 2 20018\nG] Karma Cab Sauv 12.00\nG1 Douglass Green SB 11.00\nPKLI Green Curry Scallops 27.95\nPKLI Piri Piri Chicken 2315\nSubtota] 74.70\nTax 6.00\nSurcharge 3.75% SC* 2.80\nTotal 83.50\nBalance Due 83.50\n*3.75% SC - In support\nof the increases to min wage\nTo find out why, visit\nwww. wnlhosp.com/rttd",
+ "checksum": "fail",
+ "runtime_s": 0.8865574790002029,
  "rectify_info": {
   "fallback": false,
   "quad": [

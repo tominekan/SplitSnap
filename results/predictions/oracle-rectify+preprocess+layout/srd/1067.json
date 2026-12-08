@@ -22,12 +22,12 @@
   }
  ],
  "subtotal": 36.8,
- "tax": null,
+ "tax": 1.38,
  "tip": null,
  "total": null,
- "raw_text": "ANJaDVAT UGLUIIGU RITES I \\\n18128 Pioneer Bivd\nArtesia, Ca 90701\n(562) 991-1801\nwww .anjapparla.com\nAnjappar - Artesia\nOrder #004-864 Ticket #35\nDine In Table #'6\nSeat: 1\nServer: Deepthi R Device Hl\nSeat #1\n1 Ghee Dosa 7.95\nKid is waiting\n1 Anjappar Mutton Meals 14.95\n1 Kaldosa 6.95\n1 Plain Dosa 6.95\nSub Total: 36.80\nTax 13 7\nsse=\n- Tata",
+ "raw_text": "ANJaDVAT UGLUITGU RITES I \\\n18128 Pioneer Bivd\nArtesia, Ca 90701\n(562) 991-1801\nww .anjapparla.com\nAnjappar - Artesia\nOrder #004-864 Ticket #35\nDine In Table #'6\nSeat: 1\nServer: Deepthi R Device Hl\nSeat #1\n1 Ghee Dosa 7.95\nKid is waiting\n1 Anjappar Mutton Meals 14.95\n1 Kaldosa 6.95\n1 Plain Dosa 6.95\nSub Total: 36.80\nTax 1: ~ 38\nssS=\n- —- fata > 4",
  "checksum": "unchecked",
- "runtime_s": 1.8705146671272814,
+ "runtime_s": 1.4605228850002732,
  "rectify_info": {
   "fallback": false,
   "quad": [

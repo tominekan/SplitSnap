@@ -9,25 +9,15 @@
    "name": "BBQ & Blue Chz chips",
    "qty": 1,
    "price": 6.0
-  },
-  {
-   "name": "Sprite",
-   "qty": 1,
-   "price": 2.5
-  },
-  {
-   "name": "Lobster Rol",
-   "qty": 1,
-   "price": 21.0
   }
  ],
- "subtotal": 47.0,
- "tax": 3.29,
+ "subtotal": null,
+ "tax": null,
  "tip": null,
  "total": null,
- "raw_text": "HAMMOCKS TRADING COMPANY\nwww. hammockst radingcompany .com\n7285 Roswel! Road\nSandy Springs, Georgia\n30328 (\n710-395-9592\nNice toWeot :\nTbI:4 f :155091\nChk :202524\nes 7 3/10/2017 6:23 pm\nShrimp Entree 21.00\nMac n Cheese\nFrench Fries\nBBQ & Blue Chz chips 6.00\nDiscount :BBQ & Blue Chz -6,00\nSprite 2.50\nLobster Rol] 21.00\nSubTotal 47.00\nState Tax 3.29\nTotal\nTotal Due -\n1/2 Priced Oysters on the Half Shell 4=\n6 pm daily ‘e",
+ "raw_text": "HAMMOCKS TRADING COMPANY\nwww. hammockst radingcompany .com\n7285 Roswell! Road\nSandy Springs, Georgia\n30328 :\n710-395-9592\nNice toilet :\nTbI:4 f :155091\nChk :202524\ncan i 3/10/2017 6:23 pm\nShrimp Entree 21.00\nMac n Cheese\nFrench Fries\nBBQ & Blue Chz chips 6,00\nDiscount :BBQ & Blue Chz -6,00\nSprite\nLobster Rol]\nSubTotal\nState Tax\nTota]\nTotal Due ~\n1/2 Priced Oysters on the Half Shell 4=\n6 pm daily",
  "checksum": "unchecked",
- "runtime_s": 0.8514540838077664,
+ "runtime_s": 0.8677163830002428,
  "rectify_info": {
   "fallback": false,
   "quad": [

@@ -16,13 +16,13 @@
    "price": 210000.0
   }
  ],
- "subtotal": null,
+ "subtotal": 385000.0,
  "tax": null,
  "tip": null,
  "total": 385000.0,
- "raw_text": "—\n~ i\nSuaSarsassoncssassssssess sees Ssrssesssess=sss= \\\n: 40\nChocolate Log Cake Ix 115,000 115,000\nSnowman Cake Chocolate 1x 60,000 60 ,000\nStrawberry Log Cake 2x 105,000 210,000\nGRAND TOTAL 385,000\n~ VISA MASTER 385,000\n8213 —",
+ "raw_text": "-_—\na re ._—\nChocolate Log Cake Ix 115,000 115,000\nSnowman Cake Chocolate 1x 60,000 60 ,000\nStrawberry Log Cake 2x 105,000 210,000\nSub Total 385,000\nGRAND TOTAL 385,000\n~ VISA MASTER 385,000\n8213 —",
  "checksum": "pass",
- "runtime_s": 1.4656254162546247,
+ "runtime_s": 2.4939607470000738,
  "rectify_info": {
   "fallback": null,
   "quad": null

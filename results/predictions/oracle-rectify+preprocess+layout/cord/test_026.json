@@ -3,7 +3,7 @@
   {
    "name": "esar",
    "qty": 1,
-   "price": 9000.0
+   "price": 65000.0
   },
   {
    "name": "Teh Tawar",
@@ -11,7 +11,7 @@
    "price": 4000000.0
   },
   {
-   "name": "Fu Yurg Hal",
+   "name": "Fu Yurrg Hal",
    "qty": 1,
    "price": 65000.0
   }
@@ -20,9 +20,9 @@
  "tax": null,
  "tip": null,
  "total": 138000.0,
- "raw_text": "Bu\na tecwuuee sam a\nOO PP em Hee wm mmm meme eww os eta\nCap Cay\nNas! Cap Cay Pors{ B\nesar\n1 65.000 09.000\nHi numan\nTeh Tawar\n2 4.000 .000\nLalin-lain\nFu Yurg Hal\n1 65.000 65.000\nSubtotal Rp 138.000\nTotal Rp 138.000\nCash Rp 138.000\nChange kp O",
+ "raw_text": "Pe\now tee wee (sad, 2\nwe mw tem eee pm emo mmm ewe - os ee cce\nCap Cay\nNas! Cap Cay Pors{ B\nesar\n1 65.000 65.000\nHinuman\nTeh Tawar\n2 4.000 .000\nLain-lain\nFu Yurrg Hal\n| 65.000 65.000\nSubtotal Rp 138.000\nTotal Rp 138.000\nCash Rp 138.000\nChange kp O",
  "checksum": "fail",
- "runtime_s": 4.020519000012428,
+ "runtime_s": 1.9948621280000225,
  "rectify_info": {
   "fallback": false,
   "quad": [

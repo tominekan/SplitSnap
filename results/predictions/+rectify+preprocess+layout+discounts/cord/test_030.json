@@ -1,0 +1,39 @@
+{
+ "items": [
+  {
+   "name": "FO1",
+   "qty": 1,
+   "price": 2063.0
+  }
+ ],
+ "subtotal": 3636.0,
+ "tax": null,
+ "tip": null,
+ "total": null,
+ "raw_text": "lupon 3 LByod6\nsubtotal «3,636\nFO1 (10/) 2,063\nDine In Total 31,50\nGach Su, udu\nChange . 18, 5u0",
+ "discount": null,
+ "checksum": "unchecked",
+ "runtime_s": 2.7765270140000666,
+ "rectify_info": {
+  "fallback": false,
+  "quad": [
+   [
+    68.34783935546875,
+    0.0
+   ],
+   [
+    786.1373901367188,
+    0.0
+   ],
+   [
+    786.1373901367188,
+    1295.0
+   ],
+   [
+    68.34783935546875,
+    1295.0
+   ]
+  ],
+  "method": "paper+crop"
+ }
+}

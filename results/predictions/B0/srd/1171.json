@@ -6,7 +6,7 @@
  "total": null,
  "raw_text": "DATE AND TIME PAX TABLE\n266 09/12/2012 4:14 PH SZ\nCASHIER :casHIER\nWATTER :waITER\nFRENCH FRIES\nOPEN Foop\nVAT NO\nASEATHANK",
  "checksum": "unchecked",
- "runtime_s": 0.2925707090180367,
+ "runtime_s": 0.35481083800004853,
  "rectify_info": {
   "fallback": null,
   "quad": null

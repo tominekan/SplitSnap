@@ -1,0 +1,54 @@
+{
+ "items": [
+  {
+   "name": "SPRITE",
+   "qty": 1,
+   "price": 32000.0
+  },
+  {
+   "name": "BEVERAGE",
+   "qty": 1,
+   "price": 64000.0
+  },
+  {
+   "name": "DINE FOR",
+   "qty": 1,
+   "price": 129000.0
+  },
+  {
+   "name": "FOOD",
+   "qty": 1,
+   "price": 214000.0
+  }
+ ],
+ "subtotal": null,
+ "tax": null,
+ "tip": null,
+ "total": 330264.0,
+ "raw_text": "* DANISH FISH & CHIPS DF --- i fe teh\n* NEW YORK FISH & CHIPS --- an pe ty 4,\n« FOOD 214,000 i\nie uct aii it\n1 Epi ee\n| il\nm py VA) i } : eo\n| BLACKCURRANT 32,000 Wyle Sf ke\n| SPRITE 32,000 arratl\n+ BEVERAGE 64,000 angi\n| GRILLED CALAMARI 85 , 000 Hp ‘\n| DINE FOR 2 129,000 ;\nSUBTTL 278,000 full AbIA)\nService Charge 22,240 | ah Vey\nTAX 30,024 Wh) wh\nTOTAL 330,264 HN\n| 1,\nra i) Ay 1} i i i) Wh\nnt hi ‘ii Wh it) i } | |\n‘4 Jy at\ni all it i Ria |",
+ "discount": null,
+ "checksum": "fail",
+ "runtime_s": 14.261454752999953,
+ "rectify_info": {
+  "fallback": false,
+  "quad": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    2303.0,
+    0.0
+   ],
+   [
+    2303.0,
+    4012.90234375
+   ],
+   [
+    0.0,
+    4012.90234375
+   ]
+  ],
+  "method": "otsu+crop"
+ }
+}

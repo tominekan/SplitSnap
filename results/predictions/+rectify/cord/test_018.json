@@ -4,9 +4,9 @@
  "tax": null,
  "tip": null,
  "total": null,
- "raw_text": "Sub Total\nTunai\nKermk\nalian\n186000\n166000",
+ "raw_text": "Sub Tofal\nTunai\nKemk\nalian\n186000\n166000",
  "checksum": "unchecked",
- "runtime_s": 0.2537960831541568,
+ "runtime_s": 0.5082458520000728,
  "rectify_info": {
   "fallback": false,
   "quad": [

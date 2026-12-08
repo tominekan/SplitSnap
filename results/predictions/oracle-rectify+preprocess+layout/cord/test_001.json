@@ -19,10 +19,10 @@
  "subtotal": null,
  "tax": null,
  "tip": null,
- "total": 391000.0,
- "raw_text": "J.STB PROKO 17500\nY.B.BAT 46000\n¥.BASO PROX 27500\nTOTAL 391000\nCASH 91000\n( ¢?",
- "checksum": "fail",
- "runtime_s": 1.7826068752910942,
+ "total": 91000.0,
+ "raw_text": "J.STB PROKO 17500\nY.B.BAT 46000\n¥.BASO PROX 27500\nTOTAL 91000\nCASH 91000\n| «>»",
+ "checksum": "pass",
+ "runtime_s": 1.449799768000048,
  "rectify_info": {
   "fallback": false,
   "quad": [

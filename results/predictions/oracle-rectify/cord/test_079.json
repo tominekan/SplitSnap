@@ -1,23 +1,12 @@
 {
- "items": [
-  {
-   "name": "22.000 xi",
-   "qty": 1,
-   "price": 22000.0
-  },
-  {
-   "name": "otal",
-   "qty": 1,
-   "price": 22000.0
-  }
- ],
+ "items": [],
  "subtotal": null,
  "tax": null,
  "tip": null,
  "total": null,
- "raw_text": "+ ees\n‘Sign\n«\nW1-Choco Bun\n™ 22.000 xi 22.000\n001-Plasti- Bag Small\n= 0 x1 ii]\nafotal Item: 2\n~ otal, 22.000\n= sh",
+ "raw_text": "™ 22.000 x1\n001-Plasti- Bag Small\notal Ites:\notal,",
  "checksum": "unchecked",
- "runtime_s": 0.4159004578832537,
+ "runtime_s": 0.5615863240000181,
  "rectify_info": {
   "fallback": false,
   "quad": [

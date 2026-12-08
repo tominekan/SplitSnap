@@ -1,7 +1,7 @@
 {
  "items": [
   {
-   "name": "Chicken Fingers",
+   "name": "i Chicken Fingers",
    "qty": 1,
    "price": 8.0
   },
@@ -25,9 +25,9 @@
  "tax": null,
  "tip": null,
  "total": 62.7,
- "raw_text": "ee\n’\n—\nKALOOKI'S\nb-2 03/14/2015 8:12 PM\nGO cts $300\nDine la Denise\n# Item Unit Price\n1 Chicken Fingers 8.00 8.00\n1 Spicy Shrimp 20.00 20.00\n1 Steamed Fish tg 25.00 25.00\n2 ~=Bottled Water 2.00 4.00\nSubtotal 87.00\nSarvice Charge 10% 5.70\nTotal $ 62.70\nThank You\nKalooki’s\nBay Road, Blue Hills\n01649 Providenclales\n_ 6493323386",
+ "raw_text": "a\n—\nKALOOKI'S\nb-2 03/14/2015 8:12 PM\n© ete $300\nDine la Denise\n# Item Unit Price\ni Chicken Fingers 8.00 8.00\n1 Spicy Shrimp 20.00 20.00\n1 Steamed Fish tg 25.00 25.00\n2 ~=Bottled Water 2.00 4.00\nSubtotal 87.00\nSarvice Charge 10% 3.70\nTotal $ 62.70\nThank You\nKalook!’s\nBay Road, Blue Hills\n01649 Providenclales\n_ 6493323386",
  "checksum": "fail",
- "runtime_s": 1.3317372079472989,
+ "runtime_s": 0.7381085509998684,
  "rectify_info": {
   "fallback": false,
   "quad": [

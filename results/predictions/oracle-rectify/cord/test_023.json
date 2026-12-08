@@ -6,7 +6,7 @@
  "total": null,
  "raw_text": "6 TWIST DONUT\n1 REDBEAN BREAD\nTOTAL\nCASH\nCHANGE",
  "checksum": "unchecked",
- "runtime_s": 0.4338124168571085,
+ "runtime_s": 0.7869445129999804,
  "rectify_info": {
   "fallback": true,
   "quad": null,

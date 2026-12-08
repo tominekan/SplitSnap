@@ -4,9 +4,9 @@
  "tax": null,
  "tip": null,
  "total": null,
- "raw_text": "B\nTRUFFLE CREAM\n7 EARL GREY MILK WES\nSUBTTL\nservices Charge 6%\nTAX 10%\nTOTAL\nLACK PEPPER MEATBALL PAS\n9,000\n{7,000\n215,000\n12,300\n225, (90\n25O ,690",
+ "raw_text": "B\nTRUFFLE CREAM\n7 EARL GREY MILK WES\nSUBTTL\nservices Charge 6%\nTAX 10%\nTOTAL\nLACK PEPPER MEATBALL PAS\n9,000\n{7,000\n215,000\n12,300\n225 (90\n260,690",
  "checksum": "unchecked",
- "runtime_s": 0.8988144579343498,
+ "runtime_s": 1.0990152399999715,
  "rectify_info": {
   "fallback": false,
   "quad": [

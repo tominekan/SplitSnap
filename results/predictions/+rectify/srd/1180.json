@@ -3,10 +3,10 @@
  "subtotal": null,
  "tax": null,
  "tip": null,
- "total": 12.03,
- "raw_text": "a ae a\nime Pie, Car\n4s\na8\nSoft Orne 27\nfash icy\nsbtotal Na\nte O78\nTotal Paid 12.03",
+ "total": 2.83,
+ "raw_text": "a ae a\nime Pie, Car\n4s\na8\nSoft Orrk 27\nBe icy\nsbtotal Na\ntx O18\nTotal Paid 2.83",
  "checksum": "unchecked",
- "runtime_s": 0.2956583749037236,
+ "runtime_s": 0.30973149600004035,
  "rectify_info": {
   "fallback": false,
   "quad": [

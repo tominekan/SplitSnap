@@ -1,0 +1,39 @@
+{
+ "items": [
+  {
+   "name": "PLASTIK KECIL",
+   "qty": 1,
+   "price": 5000.0
+  }
+ ],
+ "subtotal": null,
+ "tax": null,
+ "tip": null,
+ "total": null,
+ "raw_text": "1x 55\nTALAW UNGU 6 S60\nOISC ITEN -40 006\nAMOUNT “pte\n1x\nAREH = AREH 8 Cun\nDISC ITEM -40 000%\n3.20)\n1S ta\n-420 Ovo\nTom\n)\nMIKA SEDANG 0\n1x 0\nPLASTIK KECIL\n1x 5000\nTEH KOTAK su\n7.0C ITEHs\nSUBTOTAL 24, Suu\nTOTAL 24 Suu\nCARD 24, Suu",
+ "discount": null,
+ "checksum": "unchecked",
+ "runtime_s": 4.154477367999789,
+ "rectify_info": {
+  "fallback": false,
+  "quad": [
+   [
+    114.73922729492188,
+    23.01483154296875
+   ],
+   [
+    443.29681396484375,
+    23.01483154296875
+   ],
+   [
+    443.29681396484375,
+    852.9947509765625
+   ],
+   [
+    114.73922729492188,
+    852.9947509765625
+   ]
+  ],
+  "method": "paper+crop"
+ }
+}

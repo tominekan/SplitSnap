@@ -1,7 +1,7 @@
 {
  "items": [
   {
-   "name": "fartare Tonno",
+   "name": "fartare di Tonno",
    "qty": 1,
    "price": 17.0
   },
@@ -16,12 +16,12 @@
    "price": 14.0
   },
   {
-   "name": "t Carrot Cake",
+   "name": "Carrot Cake",
    "qty": 1,
    "price": 12.0
   },
   {
-   "name": "GI Sangiovese",
+   "name": "t G? Sangiovese",
    "qty": 1,
    "price": 12.0
   },
@@ -31,7 +31,7 @@
    "price": 13.0
   },
   {
-   "name": "Nisc Food",
+   "name": "Mise Food",
    "qty": 1,
    "price": 2.0
   }
@@ -39,10 +39,10 @@
  "subtotal": 118.0,
  "tax": 118.0,
  "tip": null,
- "total": 128.33,
- "raw_text": "1908 099000080000 00 5062 OSSOOOOOOOOOOSOO SS\n& eve\niS) Me nee att eo\nwt Hd lye eet AR\ntH? Wy 77 aad®\nKeog'ta be 4 4: OM\nran\n12\nCdoovcsscccoreccorcneessssseeesesssssee\n! fartare 31 Tonno 17.00\n1 ft tnguine Scaso1 wae\n' Branz tno 28.00\n) Pizza Americana 14.00\nt Carrot Cake 12,00\n(GI Sangiovese 12.00\n1G) Merlot 13.00\n' Nisc Food 2.00 2.\nTaxable 118.00\nSub-total. 118.00\nTaxes\nTotal Due: 128 .33",
- "checksum": "fail",
- "runtime_s": 1.1880020829848945,
+ "total": null,
+ "raw_text": "1900000 0000000000590SSOSSCOOSOOSOOOOE OS\nweve\nho) Qe. ape att ot\nwet Hl Dyeeet A RR\ntee 1D 77 aad&\nwalla te 4 a: OM\nwaren\n12\nCOooosereocoreoderenesHesssseeesesssssee\n! fartare di Tonno 17.00\nIt tngutne Scamp wee\n| Branz tno 28.00\n1 Pizza Americana 14.00\n' Carrot Cake 12.00\nt G? Sangiovese 12.00\n1G) Merlot 13.00\n| Mise Food 2.00 2.\nTaxable 118.00\nSub-total. 118.00\nTotal Due: 128 .33",
+ "checksum": "unchecked",
+ "runtime_s": 0.6189189970002644,
  "rectify_info": {
   "fallback": null,
   "quad": null

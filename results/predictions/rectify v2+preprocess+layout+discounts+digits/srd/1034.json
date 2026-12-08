@@ -1,0 +1,39 @@
+{
+ "items": [
+  {
+   "name": "Coca-COa",
+   "qty": 1,
+   "price": 5.6
+  }
+ ],
+ "subtotal": null,
+ "tax": null,
+ "tip": null,
+ "total": 17.0,
+ "raw_text": "oa\nla ource\n° *s Blain cher 6&\n1h ga\nonus -aleae s te O8 A032\nNOTE\n1 PEARIE® 2.8 60\n1 Coca-COa 3.0 05.60\n2 QS CRANE 5.40.40\nTOTAL EURO *17 .00\n4.1 TVA 10% #1$.85\nDONT TVA 10% “1.55\nTOTAL TIC 1C% 17.\nlai:\n0148.28.44 .8)\nPRIX KET\nCE VOTRE ViSitt\nTELA) int Oman",
+ "discount": null,
+ "checksum": "fail",
+ "runtime_s": 3.3045393359998343,
+ "rectify_info": {
+  "fallback": false,
+  "quad": [
+   [
+    -6.8812408447265625,
+    -7.4906158447265625
+   ],
+   [
+    246.19374084472656,
+    -7.4906158447265625
+   ],
+   [
+    226.31874084472656,
+    257.1781005859375
+   ],
+   [
+    -6.8812408447265625,
+    257.1781005859375
+   ]
+  ],
+  "method": "paper"
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "items": [
+  {
+   "name": "Anount",
+   "qty": 1,
+   "price": 158.07
+  }
+ ],
+ "subtotal": null,
+ "tax": null,
+ "tip": null,
+ "total": null,
+ "raw_text": "oxnnnnhenrdT5T\nie / Entry Hethod: Chie\nAnount:$ \\. 158.07\nTip:\n( __\\g?\nA Py WA | » SL:12\nPh Inv Hs QUIS, tor Codes BS\nwrt: Olin” = +g\nA visite |\n~ As aodeoaocgayg ]\nCC\nIS \\ { f",
+ "discount": null,
+ "checksum": "unchecked",
+ "runtime_s": 1.7712360860002718,
+ "rectify_info": {
+  "fallback": false,
+  "quad": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    749.0,
+    0.0
+   ],
+   [
+    749.0,
+    999.0
+   ],
+   [
+    0.0,
+    999.0
+   ]
+  ],
+  "method": "otsu+crop"
+ }
+}

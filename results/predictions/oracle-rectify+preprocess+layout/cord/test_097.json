@@ -1,11 +1,6 @@
 {
  "items": [
   {
-   "name": "BIiCTaths \"MBF",
-   "qty": 23,
-   "price": 620000.0
-  },
-  {
    "name": "BUBUR GO",
    "qty": 1,
    "price": 40000.0
@@ -25,9 +20,9 @@
  "tax": null,
  "tip": null,
  "total": 55000.0,
- "raw_text": "be ce ht AVA\npagan Ja ANW\nBIiCTaths \"MBF\n23 620.000\nBUBUR GO 40.000\nPUYUH GO 6.000\n3 €3.000\nSATECATIZQ0 9.000\n6.00xITEMS\nTOTAL 55.000\nCASH 55.000\n“es ata fn\nwe ah Y die\n(a @ i” a\nOCORINT +*\neer canbmennne nnateshie a",
- "checksum": "fail",
- "runtime_s": 1.5427469578571618,
+ "raw_text": "be oe bt AV Ar\ni PS\nBIsOMn hs TN)\n23 €20 000\nBUBUR GO 40.000\nPUYUH GO 6.000\n3) @3.000\nSATECATIZQ0 9.000\n6.Q0xITEMS\nTOTAL 55.000\nCASH 55.000\n‘» esta N\naterm tur\nca rt] ee ee\ncm\nons apbbannea anstalie a",
+ "checksum": "pass",
+ "runtime_s": 1.035597750000079,
  "rectify_info": {
   "fallback": false,
   "quad": [

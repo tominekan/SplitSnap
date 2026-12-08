@@ -4,20 +4,15 @@
    "name": "14.000 ve",
    "qty": 1,
    "price": 28000.0
-  },
-  {
-   "name": "fe.000 a",
-   "qty": 1,
-   "price": 22000.0
   }
  ],
  "subtotal": null,
  "tax": null,
  "tip": null,
  "total": 0.0,
- "raw_text": "~™ on we on on om oe\nA RS SO MUR ee mak eae Sn Mm wee se SD OE Grd toms team tome Eng ores seco woud Snen nm SNS ab SOND KON KOE Ca GENE SND NE\n2002-Kyoto Choco Kochi\n14.000 ve 28,000\n100it-Choce Bun\nfe.000 a 22,000\né001-Plastic Bag Small\nif wi 0\nTotal Jteu: 4\nTotal, 00.000\n_\n~—",
+ "raw_text": "— ome se som eee on om on om\nAAP SO Se Soe mae nee ores inch wae Ge muD GED ous ween Gum tonne ONES pres fret wet Gn GRE MNP Gah GED MEAD ED Swe GS GAP\n2002-Kyoto Choco Kochi\n14.000 ve 28,000\n1001t-Choce Bun\n22.000 a 22,000\né001-Plastic Bag Small\nf wi 0\nTotal Jtea: 4\nTotal, 00.000\n_—\nes",
  "checksum": "fail",
- "runtime_s": 10.738240750040859,
+ "runtime_s": 8.321831731000202,
  "rectify_info": {
   "fallback": false,
   "quad": [

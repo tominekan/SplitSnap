@@ -1,12 +1,12 @@
 {
  "items": [
   {
-   "name": "TRIO- POT PIE",
+   "name": "POT PIE",
    "qty": 2,
    "price": 19.98
   },
   {
-   "name": "PIE SLICE",
+   "name": "IE SLICE",
    "qty": 1,
    "price": 0.0
   },
@@ -30,9 +30,9 @@
  "tax": 1.42,
  "tip": 0.0,
  "total": 19.19,
- "raw_text": "Mario Callender o Restarant\nStore #0134\n2131 Price St\nPismo Beach, CA 93449\n(805) 77\n3-0606\nwew.acoles.cor\n111590 Becky\nTol 2/1 Chk 1878 Gst 2\nNov30'14 06:35PM\n1 saCORNBREAD SVC 0.00\n2 TRIO- POT PIE @ 9.99 19.98\n2 ce PIE SLICE 0.00\nNO BEVERAGE 0.00\ni SOFT ORINK 2.79\nBOAY CLUB $5 5. 00-\nSubtotal 17.77\nTax 1.42\n07:10PM Total 19.19\nVE VE PEGE FE VE HE VE VE VE KE WE HE WE WE GO\nIndulge Take home a whole piel",
+ "raw_text": "Mario Callender o Restarant\nStore #0134\n2131 Price St\nPismo Beach, CA 93449\n(803) 77\n3-0606\nwew.acples.con\n111590 Becky\nTol 2/1 Crk 1878 Gst 2\nNov30'14 06:35PM\n1 seCORNBREAD SVC 0.00\n2 TRIO. POT PIE @ 9 99 19.98\n2 ce IE SLICE 0.00\nNO BEVERAGE 0.00\ni SOFT ORINK 2.79\nBOAY CLUB $5 5. 00-\nSubtotal 17.77\nTax 1.42\n07:10PM Total 19.19\nVE VE PEGE PEGE HE VE VE VE KE WE HE WE WE GO\nIndulge Take home a whole piel",
  "checksum": "fail",
- "runtime_s": 1.0068135419860482,
+ "runtime_s": 0.8525034090000645,
  "rectify_info": {
   "fallback": false,
   "quad": [

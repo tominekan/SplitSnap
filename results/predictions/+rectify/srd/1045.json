@@ -4,9 +4,9 @@
  "tax": null,
  "tip": null,
  "total": null,
- "raw_text": "y\nUm's RESTAURANY\nWalk_in\n347\n20:78\n000\n22.03\n2203\n9.09\nPAID Cash\n— Thank You",
+ "raw_text": "y\nUm's RESTAURANY\nWalk_in\n347\n20:78\n000\n22.03\n2203\n9.09\nPAID Cash\na Thank You",
  "checksum": "unchecked",
- "runtime_s": 0.22005520877428353,
+ "runtime_s": 0.2393879180001477,
  "rectify_info": {
   "fallback": false,
   "quad": [

@@ -1,0 +1,44 @@
+{
+ "items": [
+  {
+   "name": "Bumbu Katdu Ayam",
+   "qty": 1,
+   "price": 36000.0
+  },
+  {
+   "name": "Tunal",
+   "qty": 1,
+   "price": 60000.0
+  }
+ ],
+ "subtotal": 36000.0,
+ "tax": null,
+ "tip": null,
+ "total": null,
+ "raw_text": "———_—————————\nee\nSe\nBumbu Katdu Ayam 4\n36000 36000\nSub Tofal\n36000\nDiscount (0 %)\nTunal 60000\nKembalian 14000\n—oOCCoCoaeSs=—S EE:\n—_ eee\ncee VVC UVUCCEV UCU TUUUCY\nMARE - op ae",
+ "discount": null,
+ "checksum": "unchecked",
+ "runtime_s": 1.6504836230001274,
+ "rectify_info": {
+  "fallback": false,
+  "quad": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    575.0,
+    0.0
+   ],
+   [
+    575.0,
+    796.456787109375
+   ],
+   [
+    0.0,
+    796.456787109375
+   ]
+  ],
+  "method": "paper+crop"
+ }
+}

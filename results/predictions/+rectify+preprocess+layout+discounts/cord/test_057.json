@@ -1,0 +1,16 @@
+{
+ "items": [],
+ "subtotal": null,
+ "tax": null,
+ "tip": null,
+ "total": null,
+ "raw_text": "‘22,000\n‘42> ,0ag00",
+ "discount": null,
+ "checksum": "unchecked",
+ "runtime_s": 0.7283489599999484,
+ "rectify_info": {
+  "fallback": true,
+  "quad": null,
+  "method": "fallback"
+ }
+}

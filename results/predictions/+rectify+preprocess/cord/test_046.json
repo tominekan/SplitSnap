@@ -1,12 +1,12 @@
 {
  "items": [
   {
-   "name": "S-Bubb Te HIT Tea €20,000",
+   "name": "Bubble Milk Tea 420,000",
    "qty": 1,
    "price": 20000.0
   },
   {
-   "name": "Carame? Milk Teh €20,000",
+   "name": "Caramel Milk Teh €20,000",
    "qty": 1,
    "price": 20000.0
   }
@@ -15,9 +15,9 @@
  "tax": null,
  "tip": null,
  "total": 40000.0,
- "raw_text": "1 S-Bubb Te HIT Tea €20,000 20,000\n0%\n1X $-Carame? Milk Teh €20,000 20,000\n100%\n~ Total: 40,000\nCash: 40,000\nCHANGE / 0\nenews oweenorrne >\n(A\nween",
+ "raw_text": "1X § Bubble Milk Tea 420,000 20,000\n0x\n1X $-Caramel Milk Teh €20,000 20,000\n100%\n\"Total: 40,000\nCash: 40,000\nCHANGE / 0\nenews cweenorene >\n(A ‘",
  "checksum": "pass",
- "runtime_s": 4.1382500000763685,
+ "runtime_s": 2.492435405999913,
  "rectify_info": {
   "fallback": false,
   "quad": [

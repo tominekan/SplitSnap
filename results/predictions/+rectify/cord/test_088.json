@@ -1,18 +1,12 @@
 {
- "items": [
-  {
-   "name": "ih od ileHelewo",
-   "qty": 1,
-   "price": 49000.0
-  }
- ],
+ "items": [],
  "subtotal": null,
  "tax": null,
  "tip": null,
  "total": 47000.0,
- "raw_text": "——\nOo ad\noe\nSTIX ECLAIRS\nih od ileHelewo 49,000\nALMOND CREAM CHEESE\n1 x 28,000 28,000\nSUBTOTAL. (rr AF 0G\nGRAND TOTAL 47,000\nVISA 8945 47,000\nCHANGE DUE",
- "checksum": "fail",
- "runtime_s": 0.7479717908427119,
+ "raw_text": "—\nOa\nve\nSTIX ECLAIRS\n1 x 19,000 49,000\nALMOND CREAM CHEESE\n1 x 28,000 28,000\nSUBTOTAL. ( A OG\nGRAND TOTAL 47,000\nVISA 8945 47,000\nCHANGE DUE",
+ "checksum": "unchecked",
+ "runtime_s": 1.1592276369999581,
  "rectify_info": {
   "fallback": false,
   "quad": [

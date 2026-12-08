@@ -25,9 +25,9 @@
  "tax": null,
  "tip": null,
  "total": 91000.0,
- "raw_text": "t\nGoblin's Mace 1 35,000\nMozarella Flot 2 38,000\nDog\nChill Pepper 1 14.000\nCroquette\nCheese 1 14.000\nCroquatte\nPlastik Amook 1 0\nPlastik Putity 1 9)\nTako Away\nSubtotal 91 000\nDiscount (0)\nTOTAL Rp. 91,000\nDebit 91.000\nOOOO OOOKK",
+ "raw_text": "f\nGoblin's Mace 1 35,000\nMozarella Flot 2 38,000\nDog\nChill Pepper 1 14,000\nCroquette\nCheese 1 14.000\nCroquatte\nPlastik Amook 1 0\nPlastik Putity 1 0\nTako Away\nSubtotal 91 000\nDiscount (0)\nTOTAL Rp. 91,000\nDebit 91.000\nOOOOOOXOOOKK",
  "checksum": "fail",
- "runtime_s": 3.379853749880567,
+ "runtime_s": 2.0211072920001243,
  "rectify_info": {
   "fallback": false,
   "quad": [

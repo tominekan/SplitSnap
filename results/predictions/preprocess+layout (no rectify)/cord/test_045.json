@@ -9,20 +9,15 @@
    "name": "Mike Berry",
    "qty": 1,
    "price": 28000.0
-  },
-  {
-   "name": "Rot! KeJu Manis",
-   "qty": 1,
-   "price": 7000.0
   }
  ],
  "subtotal": null,
  "tax": null,
  "tip": null,
  "total": null,
- "raw_text": "Lemon Tea (L).\n1 Mike & Ike Original 28. 000\n1 Mike & Berry 28. 000\n1 Rot! KeJu Manis. 7.000 | {\nos . =",
+ "raw_text": "Lemon Tea (L).\n1 Mike & Ike Original 28. 000\n1 Mike & Berry 28. 000\n1 Rot! KeJu Mants. 7.000 ' {\nCASH 49, 000\nCHANGED Y\nas\n~ 8 &\ne . -",
  "checksum": "unchecked",
- "runtime_s": 3.5938622921239585,
+ "runtime_s": 1.7948654030001308,
  "rectify_info": {
   "fallback": null,
   "quad": null

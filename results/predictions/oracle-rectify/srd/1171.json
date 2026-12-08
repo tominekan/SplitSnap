@@ -6,28 +6,28 @@
    "price": 190.0
   },
   {
-   "name": "OPEN FOOD",
+   "name": "OPEN FooD",
    "qty": 1,
    "price": 60.0
   },
   {
-   "name": "1.00 MANESH SAUS",
+   "name": "1.00 HANESH — SAUS",
    "qty": 1,
    "price": 60.0
   },
   {
    "name": "PANEER TIKKA",
    "qty": 1,
-   "price": 248.0
+   "price": 288.0
   }
  ],
  "subtotal": null,
  "tax": null,
  "tip": null,
  "total": null,
- "raw_text": "omni 6:14 PH 6 82\nCASHIER :CASHIER\nwarreR\n2 FRENCH FRIES 190.00\n1 OPEN FOOD 60.00\n1.00 MANESH SAUS 60.00\n1 PANEER TIKKA 248.00\nTotal\nSERVICE TAX @ 4.94%\nGrand Total\nVaT NO : 27840289613V\nSS¥STHANK YOU & VISIT AGAIN 320%",
+ "raw_text": "; 9712/2012 6:14 PH 8 52\nCASHIER 3 CASHIE .\nwarTER ‘a\n2 FRENCH FRIES 190.00\n1 OPEN FooD 60.00\n1.00 HANESH — SAUS 60.00\n1 PANEER TIKKA 288.00\nTotal\nSERVICE TAX @ 4.94%\nGrand Total\nVaT NO : 27840289613V\nSS¥STHANK YOU & VISIT AGAIN 3288",
  "checksum": "unchecked",
- "runtime_s": 0.37027524993754923,
+ "runtime_s": 0.4008686630002103,
  "rectify_info": {
   "fallback": false,
   "quad": [

@@ -1,0 +1,33 @@
+{
+ "items": [],
+ "subtotal": null,
+ "tax": null,
+ "tip": null,
+ "total": null,
+ "raw_text": "ye\nwf\nwes es ween.\nTOTAL\nCASH\nCHANGE\ny BANABERRY FRESH CREAN rr ES 0\n230, ,000\n0",
+ "discount": null,
+ "checksum": "unchecked",
+ "runtime_s": 1.701299715999994,
+ "rectify_info": {
+  "fallback": false,
+  "quad": [
+   [
+    -17.236785888671875,
+    -15.163177490234375
+   ],
+   [
+    591.7967529296875,
+    -15.163177490234375
+   ],
+   [
+    591.7967529296875,
+    533.1959838867188
+   ],
+   [
+    -17.236785888671875,
+    508.0103759765625
+   ]
+  ],
+  "method": "paper"
+ }
+}

@@ -1,0 +1,59 @@
+{
+ "items": [
+  {
+   "name": "RedVelvet Cheese",
+   "qty": 1,
+   "price": 3000.0
+  },
+  {
+   "name": "Fish nm Chips",
+   "qty": 1,
+   "price": 63000.0
+  },
+  {
+   "name": "fushroom Soup",
+   "qty": 1,
+   "price": 33000.0
+  },
+  {
+   "name": "Iced Tea",
+   "qty": 1,
+   "price": 9000.0
+  },
+  {
+   "name": "CAS",
+   "qty": 1,
+   "price": 200000.0
+  }
+ ],
+ "subtotal": 238000.0,
+ "tax": null,
+ "tip": 17830.0,
+ "total": null,
+ "raw_text": "_-\n1 RedVelvet Cheese Slo 3,000\n1 Chicken Baked Rice vd 000\n1 Fish nm Chips 63,000\n1 fushroom Soup 33,000\n1 Chamomile ou, 000\n1 Iced Tea £9,000\nSUBTOTAL 238 , 000\nService 17,830\nPHI 20 yuad\nTOTAL mith, 445\nCoupon 100,000\nCAS 200 , 000\nChange 18,065\nUD GD CE OME ERED Gey TENT Oe CED GEE) ODE CUES ee cD SnD GR Shke SEND SONY GEERT CERT GERD HEED DEES ANG POD OHS COGh CUTE GET OE SrEN Giut Guth GED OeR SUED OEED OtEY\ney Ohm SEE Oty kasd aE OED Beeb Oies tam bam ote ee Ow coe fan Ge OOF se OR Oe OT",
+ "discount": 100000.0,
+ "checksum": "unchecked",
+ "runtime_s": 7.187449759999936,
+ "rectify_info": {
+  "fallback": false,
+  "quad": [
+   [
+    372.4632568359375,
+    130.152099609375
+   ],
+   [
+    1561.783203125,
+    130.152099609375
+   ],
+   [
+    1561.783203125,
+    2595.2880859375
+   ],
+   [
+    372.4632568359375,
+    2595.2880859375
+   ]
+  ],
+  "method": "paper+crop"
+ }
+}

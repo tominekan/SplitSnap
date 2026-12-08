@@ -1,12 +1,28 @@
 {
- "items": [],
+ "items": [
+  {
+   "name": "Prem Glass",
+   "qty": 3,
+   "price": 72.5
+  },
+  {
+   "name": "HED Veggie",
+   "qty": 1,
+   "price": 27.0
+  },
+  {
+   "name": "Pa ts",
+   "qty": 1,
+   "price": 62.47
+  }
+ ],
  "subtotal": null,
  "tax": null,
  "tip": null,
  "total": null,
- "raw_text": "=\nPrimo! .\nFamily } Restaurant agit,\nA hi\nPaysents ” $52.47\nRASTERCARD eee617\nboant De\n9 8:14 OH vy\nrasan 0. Tables 40 Checks 137 val rik Es, Mi\n3 Prea Glass 67. =o $72.50} 4t/' if in \"\na)\nbarge Receipt\nServer: DARWIN D",
+ "raw_text": "oe\nPrimo!\nFamily } Restaurant i: 4h),\nA i\n9 8:14 PM -\ncain 0. Table: 10 Checks 137 Val! re 0%, hy\nv anenenacascasweesoree---~- vaseeees- ; ti\n3 Prem Glass 67.50 72.50 {UL ifn ‘\n1 HED Veggie €27.00 $27.00 a) A\nee TT ee oe -- ie ’\nSub-Total\nPa ts -\nniSTERCND ess6170 $62.47\nboant De\nGarg Receipt\nServer: DARWIN D",
  "checksum": "unchecked",
- "runtime_s": 2.125681791920215,
+ "runtime_s": 1.1612678840001536,
  "rectify_info": {
   "fallback": null,
   "quad": null

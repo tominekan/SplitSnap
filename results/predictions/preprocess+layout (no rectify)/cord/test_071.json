@@ -3,7 +3,7 @@
   {
    "name": "Cuka Apel Tefes",
    "qty": 1,
-   "price": 498000.0
+   "price": 499000.0
   },
   {
    "name": "sl",
@@ -11,7 +11,7 @@
    "price": 1981000.0
   },
   {
-   "name": "nn",
+   "name": "uns",
    "qty": 1,
    "price": 200200.0
   }
@@ -20,9 +20,9 @@
  "tax": null,
  "tip": null,
  "total": null,
- "raw_text": "oe\nCuka Apel Tefes 1\n198000 498000\nsl 1981000\nnn 200200\nKembalian 92000 eo\n————\neT\nad laln Dd 5,\nAAAAASAASAAAAASAMAMAAAA Aili bdegb",
+ "raw_text": "————S O_O Ooh EE\nCuka Apel Tefes 1\n198000 499000\nsl 1981000\nuns 200200\nKembalian 92000 em\n——OEes=®«ooaaa\nTE\nedad 5,\nAAAAASAASAAAAASAMAMAA AAA ithe gb",
  "checksum": "unchecked",
- "runtime_s": 4.487576999003068,
+ "runtime_s": 1.626745617000097,
  "rectify_info": {
   "fallback": null,
   "quad": null

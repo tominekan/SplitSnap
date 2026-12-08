@@ -1,0 +1,79 @@
+{
+ "items": [
+  {
+   "name": "Nasi Putih",
+   "qty": 3,
+   "price": 30000.0
+  },
+  {
+   "name": "Nasi Tambah",
+   "qty": 1,
+   "price": 7000.0
+  },
+  {
+   "name": "Ayam Pop",
+   "qty": 2,
+   "price": 40000.0
+  },
+  {
+   "name": "Samabal SP",
+   "qty": 1,
+   "price": 11000.0
+  },
+  {
+   "name": "Sambal Gabus ASin Cb",
+   "qty": 4,
+   "price": 12000.0
+  },
+  {
+   "name": "tean Bawal Besa",
+   "qty": 1,
+   "price": 28500.0
+  },
+  {
+   "name": "Telur Dadar",
+   "qty": 1,
+   "price": 10000.0
+  },
+  {
+   "name": "Teh Manis",
+   "qty": 1,
+   "price": 3000.0
+  },
+  {
+   "name": "Es Batu",
+   "qty": 1,
+   "price": 4000.0
+  }
+ ],
+ "subtotal": null,
+ "tax": null,
+ "tip": null,
+ "total": 179500.0,
+ "raw_text": "Om\neb bd baa ty\n2 IOI OK\n3 Nasi Putih 30.000\n1 Nasi Tambah 7.000\n2 Ayam Pop 40.000\n1 Samabal SP 11.000\n4 Sambal Gabus ASin Cb\nK Kuah 12000\nerupyu va\ntean Bawal Besa 28.500\n1 Telur Dadar 10.000\n17 S 7.000\nTeh Manis 3.000\n; Es Batu 4.000\n<protal 179.500\nsubr Rest.107 17950\n14 Total 197.450\nTt MaKanan 159.500\nTet Mineman 20.000\ncash 197.450",
+ "discount": null,
+ "checksum": "fail",
+ "runtime_s": 6.921954956999798,
+ "rectify_info": {
+  "fallback": false,
+  "quad": [
+   [
+    537.4553833007812,
+    15.9718017578125
+   ],
+   [
+    1772.0,
+    15.9718017578125
+   ],
+   [
+    1772.0,
+    2363.0
+   ],
+   [
+    537.4553833007812,
+    2363.0
+   ]
+  ],
+  "method": "paper+crop"
+ }
+}

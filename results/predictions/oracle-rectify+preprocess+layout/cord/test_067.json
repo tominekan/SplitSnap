@@ -1,18 +1,12 @@
 {
- "items": [
-  {
-   "name": "GNS--LHEESE TCH",
-   "qty": 1,
-   "price": 7966.0
-  }
- ],
+ "items": [],
  "subtotal": null,
  "tax": null,
  "tip": null,
- "total": 9500600.0,
- "raw_text": "‘GNS--LHEESE TCH\n*, 802 09 J 7, 966 Jo\nTota, ‘res:\nTotal. 9,500,600\nCash\nener. 43 nL\n— 2.",
- "checksum": "fail",
- "runtime_s": 1.7323038750328124,
+ "total": null,
+ "raw_text": "ce me eo eee ne —\neee eee | ee\n\"CDS-CHEESE ITOH\n%, 900,09 J 7, 966 uo\n‘ota, ‘res:\nCash\nener. ds 7 oo\n—- we +",
+ "checksum": "unchecked",
+ "runtime_s": 2.407046631999947,
  "rectify_info": {
   "fallback": false,
   "quad": [

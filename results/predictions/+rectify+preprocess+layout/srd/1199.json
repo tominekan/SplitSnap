@@ -1,7 +1,7 @@
 {
  "items": [
   {
-   "name": "fartare di Tonno",
+   "name": "fartare dt fonno",
    "qty": 1,
    "price": 17.0
   },
@@ -16,7 +16,7 @@
    "price": 14.0
   },
   {
-   "name": "Carrot Cake",
+   "name": "t Carrot Cake",
    "qty": 1,
    "price": 12.0
   },
@@ -26,23 +26,28 @@
    "price": 12.0
   },
   {
-   "name": "Gl Harlot",
+   "name": "1G) Harlot",
    "qty": 1,
    "price": 13.0
   },
   {
-   "name": "MIse Food",
+   "name": "Misc Food",
    "qty": 1,
    "price": 2.0
+  },
+  {
+   "name": "taes",
+   "qty": 1,
+   "price": 10.33
   }
  ],
  "subtotal": 118.0,
  "tax": 118.0,
  "tip": null,
  "total": 128.33,
- "raw_text": "se ev evaceeessoseoeososaoessdeeeceksrrs”\nwore\n28 Me el th!\nwet Het yaa a RRS\nta? Wye zi @ast\nNy te 4 to On\nwaran\n12\n! fartare di Tonno 17.00\nIf inguine Scaap! ope\n' Branz ino 28.00\n1 Pizza Americana 14.00\n' Carrot Cake 12,00\n' GI Sangiovese 12.00\n1 Gl Harlot 13.00\n' MIse Food 2.00 2.\n=e\nTaxable 118.00\nSub-total 118.00\ntaxes (0.33)\nTotal Due: 128.33",
+ "raw_text": "22 eee raeseessoseoeosesasesseseerdsdbsrrs™’\nweve\n: fo im moet thet\ntet Ht Dyed a\nto UN i aadé\nway Ne 4 3° OM\nsaran\n12\n! fartare dt fonno 17.00\n! ft tinguine Scamp 1002.\n' Branz ino 28.00\n1 Pizza Americana 14,00\nt Carrot Cake 12,00\n1 GI Sangiovese 12.00\n1G) Harlot 13.00\n1 Misc Food 2.00 2.\nTaxable 118.00\nSub-total 118.00\ntaes (10.33)\nTotal Due: 128.33",
  "checksum": "fail",
- "runtime_s": 0.786545499926433,
+ "runtime_s": 0.5343245500000648,
  "rectify_info": {
   "fallback": false,
   "quad": [

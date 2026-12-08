@@ -1,0 +1,74 @@
+{
+ "items": [
+  {
+   "name": "sChsBleu",
+   "qty": 1,
+   "price": 13.95
+  },
+  {
+   "name": "Our’ Burger **Avocado",
+   "qty": 1,
+   "price": 15.95
+  },
+  {
+   "name": "Fint Boston Lager",
+   "qty": 1,
+   "price": 6.0
+  },
+  {
+   "name": "Pint Yeungling",
+   "qty": 2,
+   "price": 12.0
+  },
+  {
+   "name": "ona Longboard",
+   "qty": 1,
+   "price": 6.0
+  },
+  {
+   "name": "Quesadt ita",
+   "qty": 1,
+   "price": 13.95
+  },
+  {
+   "name": "food",
+   "qty": 1,
+   "price": 56.8
+  },
+  {
+   "name": "liquor",
+   "qty": 1,
+   "price": 24.0
+  }
+ ],
+ "subtotal": null,
+ "tax": 3.98,
+ "tip": null,
+ "total": 84.78,
+ "raw_text": "Bar\n1 Artnur's Burger sChsBleu 13.95\n1 Our’ Burger **Avocado 15.95\n1 Loaded Nachos 12.95\n1 Fint Boston Lager 6.00\n2 Pint Yeungling 12.00\n1 ¥.ona Longboard 6.00\n1 Quesadt ita 13.95\nfood . 56.80\nliquor 24.00\nTax ~ 3.98\n02:25F4 Total Due 84.78\n20% added to parties 8 or more\nTrank You for Dining with Us!\nPrivate Rooms\nAvailable for\nYour Next Party!",
+ "discount": null,
+ "checksum": "fail",
+ "runtime_s": 0.9543848309999703,
+ "rectify_info": {
+  "fallback": false,
+  "quad": [
+   [
+    147.98751831054688,
+    306.5000305175781
+   ],
+   [
+    666.0625,
+    306.5000305175781
+   ],
+   [
+    666.0625,
+    999.0
+   ],
+   [
+    147.98751831054688,
+    999.0
+   ]
+  ],
+  "method": "paper+crop"
+ }
+}

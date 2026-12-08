@@ -1,7 +1,7 @@
 {
  "items": [
   {
-   "name": "RedVelvet, Cheese Sle",
+   "name": "RedVelvet, Cheese Shc",
    "qty": 1,
    "price": 38000.0
   },
@@ -16,7 +16,7 @@
    "price": 65000.0
   },
   {
-   "name": "i Susmroom Soup",
+   "name": "i Ausmroom Soup",
    "qty": 1,
    "price": 35000.0
   },
@@ -31,12 +31,12 @@
    "price": 20000.0
   },
   {
-   "name": "Pal is",
+   "name": "Pa is",
    "qty": 1,
-   "price": 20000.0
+   "price": 25000.0
   },
   {
-   "name": "Coupon Tria ene",
+   "name": "Coupon i a Sea",
    "qty": 1,
    "price": 100000.0
   }
@@ -45,9 +45,9 @@
  "tax": null,
  "tip": null,
  "total": null,
- "raw_text": "“ ~\n& «\neahee ett he ee ee ee ee\n1 RedVelvet, Cheese Sle 38,000\n1 Chicken Baked Rice 33,000\ni Fish » Chips 65,000\ni Susmroom Soup 35,000\ni Chamumile 20,000\ni Teed Tea — 20,000\nSUBTOTAL 238 , 000\nbervice : eee LF, Cul\nPal is - (20,000\nTOTAL 281,435.\nCoupon Tria ene 100,000\nCAS rags n 200,000 —",
+ "raw_text": "> ~*~\n4 «4\neA mk ee nN gen Sm ek me wk aah mk mR SS A RN Ym RE RE ee nt ane ee\n1 RedVelvet, Cheese Shc 38,000\n1 Chicken Baked Rice 33,000\ni Fish » Chips 65,000\ni Ausmroom Soup 35,000\ni Chamumile 20,000\ni Teed Tea — 20,000\nSUBTOTAL 238 , 000\nService eee LF, C00\nPa is - (25,000\nTOTAL 281,455.\nCoupon i a Sea 100,000\nDAS! ee 200,000 —",
  "checksum": "unchecked",
- "runtime_s": 1.6826478748116642,
+ "runtime_s": 1.546845502999986,
  "rectify_info": {
   "fallback": false,
   "quad": [

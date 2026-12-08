@@ -1,17 +1,17 @@
 {
  "items": [
   {
-   "name": "THAT ICED GREEN TEA",
+   "name": "THAI ICED GREEN TEA",
    "qty": 1,
    "price": 24000.0
   },
   {
-   "name": "ee Meee ee UE SD ED ED ee Se SS a DO Sy an eS ee ce a a et es es ee ee oo",
+   "name": "ee Mle ae ae A SS ED ee SS a DO Sy ae eS ee ee Se cs ee et ee es OD ee oo",
    "qty": 1,
    "price": 50000.0
   },
   {
-   "name": "oa",
+   "name": "ev",
    "qty": 1,
    "price": 26000.0
   }
@@ -20,9 +20,9 @@
  "tax": null,
  "tip": null,
  "total": null,
- "raw_text": "- A rs LS\n- = =\nSeal 25\n. -\n- . LLL LS SL A A Ne ak ee eke se eee cy SD HY SD A SA A Ae DR) SOE SD Me Ma pd SE SD nS nk OD\n67\nTHAT ICED GREEN TEA\n1 824,000 24,000\nee Fe AD aes Se PE ES SS SR Se ey GD os ee es ee ee\nae MS ce ces OE eee GD Sa AN SY AS SS OH MN SE ES GANS LT SD SNEED ant SN SY\nSUB-TOTAL 24.000\n2D OE Oke OES ee Se Oe ee ee ee ee ee oe ee ee ee ee ee ee en ee ee ee ee ee\nSUT mod — [E\nee Meee ee UE SD ED ED ee Se SS a DO Sy an eS ee ce a a et es es ee ee . oo\noa CASH 50.000 ie\nCHANGED 26.000 ax\n” - -",
+ "raw_text": "- A _ —_\n; e\n—_— se\n, -\n” LL LA LT LL. A A Me ak ee a Aa cen Gy mm Pen FD SR SA SES Set ASR Gi wea SO orn ers Par NS YS SMD OD\n7\nTHAI ICED GREEN TEA\n1 824.000 24,000\nme Vem We ees Oo 2 ES Se ee\nAS ET a A cuD ey SS ae GED ne SN GD es See GRAN MENA GO MS AY AT SE SEND One SN EY\nSUB-TOTAL 24,000\nSOTA mid Ls\nee Mle ae ae A SS ED ee SS a DO Sy ae eS ee ee Se cs ee et ee es OD ee . oo\nev] CASH 50.000\nCHANGED 26,000\nne . -",
  "checksum": "unchecked",
- "runtime_s": 18.843841958092526,
+ "runtime_s": 11.568605061000198,
  "rectify_info": {
   "fallback": true,
   "quad": null,

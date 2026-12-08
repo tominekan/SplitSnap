@@ -1,0 +1,39 @@
+{
+ "items": [
+  {
+   "name": "REG] BLACK SAKURA",
+   "qty": 1,
+   "price": 45455.0
+  }
+ ],
+ "subtotal": 45455.0,
+ "tax": 4545.0,
+ "tip": null,
+ "total": 50000.0,
+ "raw_text": "e | ey * @\n* > é &\n% 494 roc *\nan ,\n>e\n1 [REG] BLACK SAKURA 45,455\n1 COOKIE DOH SAUCES 0\n1 NATA DE COCO 0\nSub Total 45,455\nPB1 (10%) 4545\nRounding )\nTotal 50,000\n»\n‘ 73\nCard Payment 50,000",
+ "discount": null,
+ "checksum": "pass",
+ "runtime_s": 4.106248813000093,
+ "rectify_info": {
+  "fallback": false,
+  "quad": [
+   [
+    0.93963623046875,
+    0.0
+   ],
+   [
+    863.0,
+    0.0
+   ],
+   [
+    863.0,
+    1268.6949462890625
+   ],
+   [
+    0.93963623046875,
+    1268.6949462890625
+   ]
+  ],
+  "method": "paper+crop"
+ }
+}

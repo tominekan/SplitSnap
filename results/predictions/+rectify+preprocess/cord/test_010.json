@@ -1,12 +1,12 @@
 {
  "items": [],
- "subtotal": 0.0,
+ "subtotal": 17000.0,
  "tax": null,
  "tip": null,
  "total": 17000.0,
- "raw_text": "GD vu sthe Vere\nCINNAMON SUGAR\n1 x 17,000 17,000\nSUBTOTAL =i sss—(isé—S« 0000\nGRAND TOTAL 17,000\nCASH IDR 20,000\nCHANGE DUE 3,000\n. ‘\n* ©",
- "checksum": "fail",
- "runtime_s": 2.7536850832402706,
+ "raw_text": "GD Vissthe Naver\neon\nCINNAMON SUGAR\n1 x 17,000 17,000\nSUBTOTAL = ~~ =~=~=~—_ 17,000\nGRAND TOTAL 17,000\nCASHIDR 20,000\nCHANGE DUE 3,000\n*",
+ "checksum": "pass",
+ "runtime_s": 1.253182274999972,
  "rectify_info": {
   "fallback": false,
   "quad": [

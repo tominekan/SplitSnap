@@ -4,9 +4,9 @@
  "tax": null,
  "tip": null,
  "total": null,
- "raw_text": "El Heson Mexican Restaurant\n794 South Perry St-unit EF\nCASTLE ROCK, CO 60104\n(720) 733-9705",
+ "raw_text": "El Heson Mexican Restaurant\n74 South Perry St-unit EF\nCASTLE ROCK, CO 60104\n(720) 733-9705",
  "checksum": "unchecked",
- "runtime_s": 0.2174664579797536,
+ "runtime_s": 0.24883995400023196,
  "rectify_info": {
   "fallback": false,
   "quad": [

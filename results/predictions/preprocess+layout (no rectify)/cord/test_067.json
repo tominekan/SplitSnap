@@ -1,18 +1,18 @@
 {
  "items": [
   {
-   "name": "ROR-EHEESE TOHK",
+   "name": "TO\"--CHEESE TOHN",
    "qty": 1,
-   "price": 7906.0
+   "price": 1906.0
   }
  ],
  "subtotal": null,
  "tax": null,
  "tip": null,
  "total": 9900009.0,
- "raw_text": "‘ROR-EHEESE TOHK\n+. 708 09 | 7,906.46\n\"at3. ‘Tem\nTotal. 9,900,009\nCash\nar tet - 4s",
+ "raw_text": "‘TO\"--CHEESE TOHN\n¥,508 09 1 ¥. 906,08\n\"ah3. \"Tem\nTotal. 9,900,009\nCash\nar tet. 4s",
  "checksum": "fail",
- "runtime_s": 4.003959499998018,
+ "runtime_s": 1.8665715979998367,
  "rectify_info": {
   "fallback": null,
   "quad": null

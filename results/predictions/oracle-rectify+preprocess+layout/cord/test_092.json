@@ -1,18 +1,18 @@
 {
  "items": [
   {
-   "name": "TICREL £P",
+   "name": "gots. <TICREL.EP",
    "qty": 4,
-   "price": 80000240000.0
+   "price": 60009240000.0
   }
  ],
  "subtotal": null,
  "tax": null,
  "tip": null,
  "total": null,
- "raw_text": "ee ee libel\n901016 “TICREL £P -\n4 80.000, 240,000\npeewee ewe eeeee ec coe eee eee ween beeen\nTOTAL cat$=4.00)240.000\n- CASH eo) 230.000\nCHANGE ¢ ? 10,000",
+ "raw_text": "ee i E llatbeel\nwee weneene wage a ee Gs S\ngots. == <TICREL.EP =\n4 60,009, 240,000\neS ee beweee\nTOTAL cat$=4.00)240.000\n- CASH eo 230.000\nCHANGE ‘_ ? 10,000",
  "checksum": "unchecked",
- "runtime_s": 2.349901792127639,
+ "runtime_s": 1.4026382929996544,
  "rectify_info": {
   "fallback": true,
   "quad": null,

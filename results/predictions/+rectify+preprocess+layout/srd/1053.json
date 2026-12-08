@@ -4,15 +4,20 @@
    "name": "Pree Glass",
    "qty": 3,
    "price": 7.5
+  },
+  {
+   "name": "MED Vegate",
+   "qty": 1,
+   "price": 27.0
   }
  ],
- "subtotal": null,
+ "subtotal": 0.59,
  "tax": null,
  "tip": null,
- "total": 19.5,
- "raw_text": "¥\nPrimo\nFamily ’ Restaurant ‘5;\n9 8:14 mn fy ij\nzap. ate Beet rf\n3 Pree Glass 07.50 wen |i):\n* HED veggte €27.00 wo fo\nQb-Total $19.50 ,\nSales Tox £2.37\nPaysents $62.47\nMASTERCARD 966170",
- "checksum": "fail",
- "runtime_s": 1.4036847918760031,
+ "total": null,
+ "raw_text": "OF\nPelme\nFamily Restaurant 5;\n9 8: 14 mn a ij\n3 Pree Glass 07.50 wen |i):\n* MED Vegate #27.00 mo fo}\nSb-Total $0.59 ’\nSales To $2.97\nPaysents $62.41\nMASTERCARD #866170",
+ "checksum": "unchecked",
+ "runtime_s": 1.0191628430000037,
  "rectify_info": {
   "fallback": false,
   "quad": [

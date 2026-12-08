@@ -16,8 +16,8 @@
    "price": 46000.0
   },
   {
-   "name": "iw",
-   "qty": 1,
+   "name": "Tau",
+   "qty": 2,
    "price": 6000.0
   },
   {
@@ -30,9 +30,9 @@
  "tax": null,
  "tip": null,
  "total": null,
- "raw_text": "net\n4 4 6 &e\nSua €L y\n4 - oe :\n‘ao2 Fie. 6\nBASO TAHU *46000\nNASI PUTIH +6000\nBASO iw *46000\n=x 6000\nNAST PUITH *12000\nNEWS 5s\naN\nmT TOR ve\ne uv s ‘ 2",
+ "raw_text": "amet\n© “x\n4 db » be\nSua ey\n4 ‘, te. :\nia? tie. 6\nBASO TAHU #46000\nNASI PUTIH +6000\nBASO Tau *46000\n2x 6000\nNAST PUITH *12000\nNEWS 55\naN\nmT TOR ve\nerles 2",
  "checksum": "unchecked",
- "runtime_s": 2.3804341261275113,
+ "runtime_s": 2.617637795000064,
  "rectify_info": {
   "fallback": false,
   "quad": [

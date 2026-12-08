@@ -1,0 +1,49 @@
+{
+ "items": [
+  {
+   "name": "Prea Glass",
+   "qty": 3,
+   "price": 22.5
+  },
+  {
+   "name": "RED Veggie",
+   "qty": 1,
+   "price": 27.0
+  },
+  {
+   "name": "weSTERCAD",
+   "qty": 1,
+   "price": 52.47
+  }
+ ],
+ "subtotal": 349.8,
+ "tax": 1.97,
+ "tip": null,
+ "total": null,
+ "raw_text": "Ee h@ |\nFamily Restaurant i\n/3\nCAMINO. Table: 10 Check: 137\n3 Prea Glass @7.50 $22.50\n1 RED Veggie €27.00 $27.00\n‘Sb-Total \"349.80\nSales Tax ae . _ 27\nLe Ce mM\nweSTERCAD #946170 $52.47\nAcount De 41.0\nCharge Receipt\nServer NO.\nTable No: 10\ni $i\n‘",
+ "discount": null,
+ "checksum": "unchecked",
+ "runtime_s": 2.9791732720000255,
+ "rectify_info": {
+  "fallback": false,
+  "quad": [
+   [
+    18.511428833007812,
+    0.0
+   ],
+   [
+    289.1771240234375,
+    0.0
+   ],
+   [
+    289.1771240234375,
+    347.0
+   ],
+   [
+    18.511428833007812,
+    347.0
+   ]
+  ],
+  "method": "paper+crop"
+ }
+}

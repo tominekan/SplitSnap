@@ -3,16 +3,16 @@
   {
    "name": "otal",
    "qty": 1,
-   "price": 13660.0
+   "price": 13686.0
   }
  ],
- "subtotal": 13060.0,
+ "subtotal": 13686.0,
  "tax": null,
  "tip": null,
  "total": null,
- "raw_text": "~ Subtotal 13,060\n' dajak -\n) otal 13,660",
+ "raw_text": "\\ , pubur Polos + Telur\n13.000 13.666\n* Subtotal 13.686\n\\ dajak -\notal 13.686",
  "checksum": "unchecked",
- "runtime_s": 1.3691404999699444,
+ "runtime_s": 1.3914157540002634,
  "rectify_info": {
   "fallback": false,
   "quad": [

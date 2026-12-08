@@ -1,17 +1,12 @@
 {
  "items": [
   {
-   "name": "SC LT",
+   "name": "LT",
    "qty": 1,
-   "price": 3.99
+   "price": 9.99
   },
   {
-   "name": "ner",
-   "qty": 1,
-   "price": 3.98
-  },
-  {
-   "name": "Ton",
+   "name": "Tor",
    "qty": 1,
    "price": 10.94
   }
@@ -20,9 +15,9 @@
  "tax": null,
  "tip": null,
  "total": null,
- "raw_text": "CHURCH'S CHICKEN 84717\n7635 WINNETKA uo”\nCANOGA PARK CA 818 576\n1- #753 -+ 9-- DR= 7\n1 SC LT 3.99\nner 3.98\nTXTL S\nTon 10.94\nASt 11.0\nHN, 6\nCoenecoocvcsecocegsesereressseis\nWAM IN TOME AGAIN ffs\n‘a Brin atin Fez.\nGur MAY.21°19 REGCOO2",
+ "raw_text": "CHURCH'S CHICKEN 84717\n7635 WINNETKA ou”\nCANOGA PARX CA 818 576\neos DR— 7)\n19°C LT 9.99\nwet 3.8\nTXTL SS\nTor 10.94\nAS 11.€0\naN, 6\nMITIIITIIIIIIGII reyes ias\nidl oN TOME AGAIN f88\n( BTN atin [Fee\nGur MAY.21°19 REGCOOZ",
  "checksum": "unchecked",
- "runtime_s": 1.0584448331501335,
+ "runtime_s": 0.6876282579999042,
  "rectify_info": {
   "fallback": false,
   "quad": [

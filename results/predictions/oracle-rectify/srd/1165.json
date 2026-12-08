@@ -4,9 +4,9 @@
  "tax": null,
  "tip": null,
  "total": null,
- "raw_text": ". EL CHICO MEXICAN RESTAURANT\nJER,\nTEL : 04-7059680\n1050 Hose Det\nTel 1014/1 chk 1958 Gst 0\nNovi2'16 05:41PH\nHome Delivry\n1 Ts Guac.\n1 Grande Chicken,",
+ "raw_text": ". EL CHICO MEXICAN RESTAURANT\nJBR,\nTEL : 04-7059680\n1050 Hose Det\nTel 1014/1 chk 1958 Gst 0\nNovi2\"16 05:41PH\nHome Delivry\n1 Ts Guac\n1 Grande Chicken,",
  "checksum": "unchecked",
- "runtime_s": 0.2243568329140544,
+ "runtime_s": 0.2560525979999966,
  "rectify_info": {
   "fallback": false,
   "quad": [

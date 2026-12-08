@@ -1,23 +1,12 @@
 {
- "items": [
-  {
-   "name": "owt",
-   "qty": 1,
-   "price": 16500.0
-  },
-  {
-   "name": "Cass 0",
-   "qty": 1,
-   "price": 10.0
-  }
- ],
+ "items": [],
  "subtotal": null,
  "tax": null,
  "tip": null,
  "total": 15000.0,
- "raw_text": "/\\ e\nae ew = - cwe awe ~\n2am e = o - ealind\n- o-oo\n-\n| Chichen HEC. IPcs\n15.000\ncub Total 15,000\nna eovreewnmwe\nP.pect 10 % 1.590\nowt 16500\nCass 0, 0010\nKenbal $3, S00",
- "checksum": "fail",
- "runtime_s": 7.846471751108766,
+ "raw_text": "/\\ st\nasnaeoewe wae - -~ me cad\n~-— cad\nod een ene a\n. -s2-=\n| Chicken HEC. IPcs\n15.000\ncub Total 15,000\nenone =\nP.Pect IO % 1.590\noist =a\nCaz 0, O(10\nKembal $3, S00",
+ "checksum": "unchecked",
+ "runtime_s": 6.684587827000087,
  "rectify_info": {
   "fallback": false,
   "quad": [

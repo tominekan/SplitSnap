@@ -1,0 +1,39 @@
+{
+ "items": [
+  {
+   "name": "Processing Fee",
+   "qty": 1,
+   "price": 0.21
+  }
+ ],
+ "subtotal": null,
+ "tax": 0.74,
+ "tip": null,
+ "total": 10.0,
+ "raw_text": "jatnay\n512- vetltl ih \"i 3950\na Provessing fee W ri 1 be Fenoved ~\nthe check is paid in\nSTH Yn GAR PHSTNG re\nCheck 94 Table\neg\nSales Tax 0.74\nProcessing Fee 0.21\nTOTAL 10.0\nBALANCE DUE 10.00",
+ "discount": null,
+ "checksum": "fail",
+ "runtime_s": 2.3094734060005067,
+ "rectify_info": {
+  "fallback": false,
+  "quad": [
+   [
+    13.546600341796875,
+    -13.364990234375
+   ],
+   [
+    325.5731201171875,
+    -13.364990234375
+   ],
+   [
+    308.50457763671875,
+    458.864990234375
+   ],
+   [
+    4.719879150390625,
+    458.864990234375
+   ]
+  ],
+  "method": "hough"
+ }
+}

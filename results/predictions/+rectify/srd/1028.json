@@ -4,9 +4,9 @@
  "tax": null,
  "tip": null,
  "total": null,
- "raw_text": "*DRV THRU\nCash",
+ "raw_text": "",
  "checksum": "unchecked",
- "runtime_s": 0.18751824996434152,
+ "runtime_s": 0.19471733899990795,
  "rectify_info": {
   "fallback": false,
   "quad": [

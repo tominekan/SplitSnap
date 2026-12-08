@@ -1,12 +1,18 @@
 {
- "items": [],
+ "items": [
+  {
+   "name": "Tuna",
+   "qty": 1,
+   "price": 100005.0
+  }
+ ],
  "subtotal": 85090.0,
  "tax": null,
  "tip": null,
  "total": null,
- "raw_text": "Ash Cnick Samba! Matar = 75. XO\nJapur Goreng 2 10.20\nsubtotal 85.090\nPalak (108) 8 500\nTotal $3 500\nTuna! 10).00\n<enba lt 6 50\nS",
+ "raw_text": "Ash Cnick Samba! Matar = 5.0\njapur Goreng 2 10.00\nSubtotal 85.090\nPajak (10%) 8 500\nTotal $3 5c0\nTuna! 100.005\n<emba lt 6 50\nS",
  "checksum": "unchecked",
- "runtime_s": 3.6305198748596013,
+ "runtime_s": 1.3512164860001121,
  "rectify_info": {
   "fallback": false,
   "quad": [

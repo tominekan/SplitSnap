@@ -4,9 +4,9 @@
  "tax": null,
  "tip": null,
  "total": null,
- "raw_text": "- > ‘\n1 XI Java Tea (M)\n1 Combo 2\nTOTAL\nCASH\nSHANGED\nwen ow eee\nOm\nwoorr™ -\n—_=-\na\none",
+ "raw_text": "- > ‘\n1 XX] Java Tea (M)\n1 Combo 2\nTOTAL\nCASH\nCHANGED\nwen oweee\nOm\noorr” -\n—_—\na\none",
  "checksum": "unchecked",
- "runtime_s": 2.2264071661047637,
+ "runtime_s": 1.9084948740000982,
  "rectify_info": {
   "fallback": null,
   "quad": null

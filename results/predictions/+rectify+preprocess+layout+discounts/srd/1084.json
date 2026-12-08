@@ -1,0 +1,49 @@
+{
+ "items": [
+  {
+   "name": "STUFFED ARTICHOKE",
+   "qty": 1,
+   "price": 18.0
+  },
+  {
+   "name": "BK FETT AL PORCINI",
+   "qty": 1,
+   "price": 36.0
+  },
+  {
+   "name": "COSTOLETTE/ALLA/PAPs",
+   "qty": 1,
+   "price": 42.0
+  }
+ ],
+ "subtotal": null,
+ "tax": null,
+ "tip": null,
+ "total": null,
+ "raw_text": "Trattoria sapor tg\n328 Washingtonstreet\nHoboken, NJ 07030\n201-533-1801\nTABLE # 4\nCHECK# 27273\nDATE (TIME 7/1/2018 5:53:48 PM\nSERVER: Gastone\nSTATION: 01\nItem Count: 4\n1 STUFFED ARTICHOKE* $18.00\n1 BK FETT AL PORCINI * $36.00\n| COSTOLETTE/ALLA/PAPs $42.00\n| BROUCOLT RABE W/ GA 10:50\n8\nSubtotal =t”*” $17. 5\nTax\nGRAND TOTAL ‘1 a\nOpened: 7/1/2018 5:53:48 PM",
+ "discount": null,
+ "checksum": "unchecked",
+ "runtime_s": 1.632504893000032,
+ "rectify_info": {
+  "fallback": false,
+  "quad": [
+   [
+    29.081268310546875,
+    0.0
+   ],
+   [
+    749.0,
+    0.0
+   ],
+   [
+    722.0562744140625,
+    999.0
+   ],
+   [
+    2.581268310546875,
+    999.0
+   ]
+  ],
+  "method": "paper"
+ }
+}

@@ -11,7 +11,7 @@
    "price": 12.0
   },
   {
-   "name": "1. Don Julio Anejo",
+   "name": "Don Julio Anejo",
    "qty": 1,
    "price": 15.0
   },
@@ -30,9 +30,9 @@
  "tax": null,
  "tip": null,
  "total": null,
- "raw_text": "KAAVERAS\nMEXICAN CUISINE & BAR\nKALAVERAS - BELLFLOWER\n16530 BELLFLOWER BLVD.\nBELLFLOWER, CA 90706\n5624610599\nhttp://www. kalaveras.com/\nORDER: Bar B11\nCashier: BAR PM\n30-Aug-2019 3:24:10P\n1 Classic Michelada $12.00\n1 Classic Michelada $12.00\n1. Don Julio Anejo $15.00\n1 Classic Michelada $12.00\n1 Balam Madurado $12.00\nSubtotal\nTax\nTotal\nThank you for your vis\n1 MULAN\n83V4Q)\n. # 83V40QC31PI",
+ "raw_text": "KAAVERAS\nMEXICAN CUISINE & BAR\nKALAVERAS - BELLFLOWER\n16530 BELLFLOWER BLVD.\nBELLFLOWER, CA 90706\n5624610599\nhttp://www. kalaveras.com/\nORDER: Bar B11\nCashier: BAR PM\n30-Aug-2019 3:24:10P\n1 Classic Michelada $12.00\n1 Classic Michelada $12.00\n1 Don Julio Anejo $15.00\n1 Classic Michelada $12.00\n1 Balam Madurado $12.00\nSubtotal\nTax\nTotal\nThank you for your vis\nMULAN\n83V4Q)\n. 83V40Q0QC31PI",
  "checksum": "unchecked",
- "runtime_s": 0.7589674580376595,
+ "runtime_s": 0.7298031440002433,
  "rectify_info": {
   "fallback": false,
   "quad": [

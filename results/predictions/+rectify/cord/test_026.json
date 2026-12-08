@@ -4,9 +4,9 @@
  "tax": null,
  "tip": null,
  "total": null,
- "raw_text": "a)\nthet | Aa nm\nee ee",
+ "raw_text": "al\nthant | Atm\nee ae",
  "checksum": "unchecked",
- "runtime_s": 0.35914566670544446,
+ "runtime_s": 0.4369199790000948,
  "rectify_info": {
   "fallback": false,
   "quad": [

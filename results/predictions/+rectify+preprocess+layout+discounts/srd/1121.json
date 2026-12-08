@@ -1,0 +1,49 @@
+{
+ "items": [
+  {
+   "name": "Traditional Pork Clams",
+   "qty": 1,
+   "price": 20.95
+  },
+  {
+   "name": "Osso Buco Sp",
+   "qty": 1,
+   "price": 28.95
+  },
+  {
+   "name": "House Wines Half Pitcher",
+   "qty": 1,
+   "price": 16.0
+  }
+ ],
+ "subtotal": 65.9,
+ "tax": 5.68,
+ "tip": null,
+ "total": 71.5,
+ "raw_text": "ata tele)\naa \\\nEU :\nRUA niere Satie Peaeihay\na ins oy\nqt\npity Msn tattete\nHi i\nPai tieatisvatutateaeetitite nae\nae ite\n4 “ss eat\nHeart of Portugal Restaurant\n241 Mineola Blvd\nMineola, NY 11501\n516-742-9797\nServer: oscar d 09/10/17 3:28 PM\nCheck #11 Table D2\nTraditional Pork & Clams $20.95\n1 Osso Buco Sp $28.95\nHouse Wines Half Pitcher $16.00\nSubtotal] $65 90\nTax $5.68\nTotal $71.50\nThanks for Dining with Us!\nsee you soon!!!\nTN OCS G0 OT OTOL UT TTTY TITY UTE OY IF (FV ODED VUPUTUT\navast ChCl Terenas\nayer’",
+ "discount": null,
+ "checksum": "pass",
+ "runtime_s": 3.8871090019999883,
+ "rectify_info": {
+  "fallback": false,
+  "quad": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    749.0,
+    0.0
+   ],
+   [
+    749.0,
+    999.0
+   ],
+   [
+    0.0,
+    999.0
+   ]
+  ],
+  "method": "otsu+crop"
+ }
+}

@@ -1,23 +1,12 @@
 {
- "items": [
-  {
-   "name": "Cappucino (Hot/Iced",
-   "qty": 1,
-   "price": 30303.0
-  },
-  {
-   "name": "Cafe .atte",
-   "qty": 1,
-   "price": 30303.0
-  }
- ],
- "subtotal": 316017.0,
+ "items": [],
+ "subtotal": null,
  "tax": null,
  "tip": null,
  "total": null,
- "raw_text": "Ler\n«\nChicken Maryland 47619.00\nCappucino (Hot/Iced) 30303 in\nNaga Lychee Juice 34632.\nCafe .atte 30303 UG\nHot Chocolate Marsninallo 30303.)\nChicken Cesar Salad 43290 .0U\nMinera] Water 12987 .Of\nMineral Water 12987 .u\nLychee/Peach/Lemon/Mango 2.74.09\nChicken Maryland 47619.00\nSubtotal 316017 CO\nService Charge 5% + 45982 .68\nme 365000.00",
+ "raw_text": "|\ntO\nChicken Maryland 47619.00\nCappucino (Hot/Iced) 36303 .110\nNaga Lychee Juice 34632.\nCafe .atte 30303. Ub\nHot Chocolate Marsniallo 30303 G1\nChicken Cesar Salad 43290 .0u\nMineral Water 12987 .Of\nMineral Water 12987.\nLychee/Peach/Lemon/Mango 2° 74.09\nChicken Maryland 47619 .00\nSubtotal 316017 60\nService Charge 5% + 43982 .68\nme 365000.00",
  "checksum": "unchecked",
- "runtime_s": 5.770005291793495,
+ "runtime_s": 1.8988859650000904,
  "rectify_info": {
   "fallback": false,
   "quad": [

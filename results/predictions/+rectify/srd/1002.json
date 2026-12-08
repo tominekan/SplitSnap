@@ -1,11 +1,6 @@
 {
  "items": [
   {
-   "name": "No Cheese",
-   "qty": 1,
-   "price": 0.0
-  },
-  {
    "name": "Rg Or ange Crsh Fz",
    "qty": 1,
    "price": 1.99
@@ -15,9 +10,9 @@
  "tax": null,
  "tip": null,
  "total": 1.61,
- "raw_text": "See Bag, \"8\nAe: 1279-4\nweal] =]\nJANOS en Espano})\n*\nTaco Be}) 7814\n72 Pendleton p\nKGI7 STN 4\n9/1/2016\nOrder 378752 Cashier: DAs\n1 Power Veg Bow)\nNo Sour ¢\nNo Cheese. 0.00\n1 Rg Or ange Crsh Fz 1.99\nSubTotal 6.98\nTax oe\n} ah\nTotal 1.61\nA\nICTS KKKKKKKK 2276\n, | Approval 571883\nDRIVE THRU\nx\nMOBILE\nORDERING\nIS HERE\nDremaarear\nvisiting!\n| stove NO Am",
+ "raw_text": "See Bag, e\nHe Mg\nweal] -]\nNOS en Espano})\nm\nTaco Be}} ON78t4\n72 Pendleton p\nKGI7 STN 4\n9/1/2016\nOrder 378752 Cashier: DAs\n1 Power Veg Bow)\nNo Sour ¢\n1 Rg Or ange Crsh Fz 1.99\nSubTotal 6.98\nTax oe\n} das\nTotal 1.61\nAc\nICTS KKKKKKKK 2276\n, | Approval 571883\nDRIVE THRU\nR\nMOBILE\nORDERING\nIS HERE\nIII\nvisiting!\n| stove NO Am’",
  "checksum": "fail",
- "runtime_s": 0.6128747500479221,
+ "runtime_s": 0.6270686969999133,
  "rectify_info": {
   "fallback": false,
   "quad": [

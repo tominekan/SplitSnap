@@ -1,12 +1,23 @@
 {
- "items": [],
- "subtotal": null,
+ "items": [
+  {
+   "name": "WEEKOAY DINNER $29.88",
+   "qty": 1,
+   "price": 29.88
+  },
+  {
+   "name": "ais",
+   "qty": 1,
+   "price": 3.01
+  }
+ ],
+ "subtotal": 29.88,
  "tax": null,
  "tip": null,
  "total": null,
- "raw_text": "Moonstar Restaurant\n| 383 Gellert Blvd., Daly City, CA 94015\n(650) 992-2888\nPAID REPRINT 1\nT3382 P Pee) #2406\nVB NWE) UP PRICE\nwea’ at oe mi & a9\n18% ee zone Sys } er\nfe a\n7 CASH: Le ba 100.00\nHANGE 6\nTHANK YOU",
+ "raw_text": "Moonstar Restaurant\n| 383 Gellert Blvd., Daly City, CA 94015\n(650) 992-2888\nPATO REPRINT 1\nT932 PH #2406\naTv/LB NAME uP PRICE\nWEEKOAY DINNER $29.88 29.88\nSUBTOTAL: = 29.88\n18% pone oHREEN, BAS Lemar\nais ( { 3.01\nTHANK YOU",
  "checksum": "unchecked",
- "runtime_s": 0.5900253339204937,
+ "runtime_s": 0.4794363309997607,
  "rectify_info": {
   "fallback": false,
   "quad": [

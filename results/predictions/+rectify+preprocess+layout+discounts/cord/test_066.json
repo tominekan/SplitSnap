@@ -1,0 +1,33 @@
+{
+ "items": [],
+ "subtotal": null,
+ "tax": null,
+ "tip": null,
+ "total": null,
+ "raw_text": "1 ' {i *\nnat o. als olrcitasd wus ad A\nLib. Lew es\n- ae a oe)\n1 ao oi\nroo os\nty oo Wis aad CN\nfli bene big we oul\n(. eee)\n«sw\ncy? “ary “ \" WS,\n|\nbo teobe a. wey\n‘",
+ "discount": null,
+ "checksum": "unchecked",
+ "runtime_s": 2.834677131000035,
+ "rectify_info": {
+  "fallback": false,
+  "quad": [
+   [
+    42.306304931640625,
+    0.0
+   ],
+   [
+    775.5506591796875,
+    0.0
+   ],
+   [
+    775.5506591796875,
+    1295.0
+   ],
+   [
+    42.306304931640625,
+    1295.0
+   ]
+  ],
+  "method": "paper+crop"
+ }
+}

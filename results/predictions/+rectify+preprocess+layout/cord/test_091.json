@@ -1,7 +1,7 @@
 {
  "items": [
   {
-   "name": "UUKt NGAN",
+   "name": "GONt NGAN",
    "qty": 1,
    "price": 6000.0
   }
@@ -10,9 +10,9 @@
  "tax": null,
  "tip": null,
  "total": null,
- "raw_text": "3\n' BAKLO BNUKS 1» O00\nUUKt NGAN 6,000\nth - 21, OHO\ncASt 30.a00\nCG 8 000",
+ "raw_text": "4s\n\" BAKLO BNUKS 1» OOO\nGONt NGAN 6,000\nth °-2171, OOO\nCAS 30.0a00\nCG 8 000",
  "checksum": "unchecked",
- "runtime_s": 4.371590167051181,
+ "runtime_s": 1.0906431219998467,
  "rectify_info": {
   "fallback": false,
   "quad": [

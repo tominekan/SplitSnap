@@ -6,18 +6,23 @@
    "price": 22.5
   },
   {
-   "name": "RED Veggie €27. 00",
+   "name": "RED Veggie €27.00",
    "qty": 1,
    "price": 27.0
+  },
+  {
+   "name": "weSTERCAD #946170",
+   "qty": 1,
+   "price": 52.47
   }
  ],
  "subtotal": null,
  "tax": null,
  "tip": null,
- "total": 49.59,
- "raw_text": "i FIN |\nFamily Restaurant\n/3\nCARMIN DO. Table: 10 Check: 137\n3 Prea Glass @7.50 $22.50\n1 RED Veggie €27. 00 $27.00\n‘Sb-Total \"$49.59\nSales Re cdl\nLe Le stl\nPatella #496170 S82 AT\nAcount Dee 40.0\nCharge Revelot\nServer NO.\nTable No: 10\ni fi\nf",
- "checksum": "pass",
- "runtime_s": 1.263220707885921,
+ "total": 349.8,
+ "raw_text": "Ee h@ |\nFamily Restaurant i\n/3\nCAMINO. Table: 10 Check: 137\n3 Prea Glass @7.50 $22.50\n1 RED Veggie €27.00 $27.00\n‘Sb-Total \"349.80\nSales Tax ae . _ 27\nLe Ce mM\nweSTERCAD #946170 $52.47\nAcount De 41.0\nCharge Receipt\nServer NO.\nTable No: 10\ni $i\n‘",
+ "checksum": "fail",
+ "runtime_s": 0.7052202720001333,
  "rectify_info": {
   "fallback": false,
   "quad": [

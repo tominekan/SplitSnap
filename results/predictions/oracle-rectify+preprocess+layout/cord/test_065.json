@@ -1,18 +1,18 @@
 {
  "items": [
   {
-   "name": "fubur Palas: Telur",
+   "name": "fubur Polos Telur",
    "qty": 1,
-   "price": 13686.0
+   "price": 13660.0
   }
  ],
- "subtotal": 13668.0,
+ "subtotal": 13686.0,
  "tax": null,
  "tip": null,
- "total": 13660.0,
- "raw_text": "{\n{ fubur Palas: + Telur\n.698 13.686\n* Subtotal 13.668\nt fajak -\n:otal 13,660\nme a a a solstenchaeieneantnnecedanten RMD",
+ "total": 13688.0,
+ "raw_text": "fubur Polos + Telur\n13.688 13.660\nSubtotal 13.686\n4 fajak -\n‘otal 13,688",
  "checksum": "pass",
- "runtime_s": 3.2358229579403996,
+ "runtime_s": 1.6373439560002225,
  "rectify_info": {
   "fallback": false,
   "quad": [

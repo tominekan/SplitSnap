@@ -4,9 +4,9 @@
  "tax": null,
  "tip": null,
  "total": null,
- "raw_text": "CHANGED\n+> a) dem\na 7",
+ "raw_text": "CHANGED\n+ > ee em\na 7",
  "checksum": "unchecked",
- "runtime_s": 0.27080549905076623,
+ "runtime_s": 0.4803171650000877,
  "rectify_info": {
   "fallback": false,
   "quad": [

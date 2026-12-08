@@ -9,15 +9,25 @@
    "name": "Drink",
    "qty": 2,
    "price": 3.98
+  },
+  {
+   "name": "Beverages",
+   "qty": 1,
+   "price": 3.98
+  },
+  {
+   "name": "Food",
+   "qty": 1,
+   "price": 27.18
   }
  ],
  "subtotal": 31.16,
  "tax": 2.57,
  "tip": null,
- "total": 3.73,
- "raw_text": "a\nLin Buffet\n2988 N. Expressway\nBrownsville, TX\nFhone(956)544-6600\nDate: Feb 24, 2019 Time: 03:22PM\nServer: kenya Judith # Guest: 1\nBill: 0270\n#H O770\n2 Weekend Buffet 27.18\n2 Drink 3.98\n| \"Subtotal eee 31.16\nPSsiles Tax 2.57\nTotar oO 0 83.73\nVisa 73.\n-, 33.73\nBeverages 3.98\nFood 27.18\nOpen Time : Feb 24, 2019 03:22PM",
- "checksum": "fail",
- "runtime_s": 1.8991118748672307,
+ "total": null,
+ "raw_text": "a\nLin Buffet\n2988 N. Expressway\nBrownsville, TX\nFhone(956)544-6600\nee ee ee eo 0 0 ee ee ee ee\nBSS SRS SS. Sele ee ee ae ee ae a ae ee oe ae a ae a ae a ae ae oe a oa ee ay\nDate: Feb 24, 2019 Time: 03:22PM\nServer: Kenya Judith # Guest: 1\nBill: 0270\n#H O270\n2 Weekend Buffet 27.18\n2 Drink 3.98\n“Subtotal ee 31.16\neSsiles Tax 2.57\nTotal OS 33773\nVisa 72.\n~, 33.73\nBeverages 3.98\nFood 27.18\nOpen Time : Feb 24, 2019 03:22PM",
+ "checksum": "unchecked",
+ "runtime_s": 1.5943169649999618,
  "rectify_info": {
   "fallback": false,
   "quad": [

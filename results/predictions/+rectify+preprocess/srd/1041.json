@@ -1,12 +1,28 @@
 {
- "items": [],
+ "items": [
+  {
+   "name": "coca-COA 5.09",
+   "qty": 1,
+   "price": 695.6
+  },
+  {
+   "name": "1 25 Gane 5.40",
+   "qty": 1,
+   "price": 4.4
+  },
+  {
+   "name": "H.T TVA 10x",
+   "qty": 1,
+   "price": 15.45
+  }
+ ],
  "subtotal": null,
  "tax": null,
  "tip": null,
  "total": null,
- "raw_text": "—\nZ4\nlacSurce\nLx] se begs, sad\n(eae.\nous alee + i O8 AS\nNOTE\n1 PLMTIE® 2.8 5.6\n1 coca-COA 5.09 96 #5. 60\n1 15 aN avr new Y,)\nTOTAL EURO *17 .00\nH.T TVA 10x #\\S.85\nDONT TVA 10% 155\nTOTAL VIC 0% 17.\nTei. 01,48.28.44.8)\nPRIX NET\nMERC] CE VOTRE VISIR",
+ "raw_text": "-_\n4\nlacSurce\nss] se ee eo\nay Saas\nous Alem + iw O8 ALS\nNOTE\n1 Prater 2.8 5.0\n1 coca-COA 5.09 695.60\n1 25 Gane 5.40 4.40\nTOTAL EURO *17 .00\nH.T TVA 10x *15.45\nDONT TVA 10% 155\nTOTAL TIC 10% 017.\nTei. 01,48.28.44.8)\nPRIX NET\nMERCI] CE VOTRE VISIR",
  "checksum": "unchecked",
- "runtime_s": 0.9821559167467058,
+ "runtime_s": 0.630444826999792,
  "rectify_info": {
   "fallback": false,
   "quad": [

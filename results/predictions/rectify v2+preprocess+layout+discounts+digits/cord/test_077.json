@@ -1,0 +1,39 @@
+{
+ "items": [
+  {
+   "name": "TRIPPLE CHEESE",
+   "qty": 1,
+   "price": 17000.0
+  }
+ ],
+ "subtotal": 17000.0,
+ "tax": null,
+ "tip": null,
+ "total": 17000.0,
+ "raw_text": "eae EE ETT Ml |\nSar eet NR,\nho\nTRIPPLE CHEESE\n1 x 17,000 | 17,000\nSUBTOTAL = =—__ 17,00\nGRANDTOTAL 17,000\nCASH IDR 22,000\nCHANGE DUE 5,000\npe TR BN A tee SA",
+ "discount": null,
+ "checksum": "pass",
+ "runtime_s": 12.101263751000033,
+ "rectify_info": {
+  "fallback": false,
+  "quad": [
+   [
+    -68.96630859375,
+    -8.2174072265625
+   ],
+   [
+    2367.84619140625,
+    -105.9071044921875
+   ],
+   [
+    2367.84619140625,
+    3655.14208984375
+   ],
+   [
+    -68.96630859375,
+    3519.46240234375
+   ]
+  ],
+  "method": "paper"
+ }
+}

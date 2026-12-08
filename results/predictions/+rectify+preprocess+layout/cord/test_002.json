@@ -1,17 +1,17 @@
 {
  "items": [
   {
-   "name": "owSeIPE MT CL",
+   "name": "olSHINE MT CL",
    "qty": 1,
    "price": 24006.0
   },
   {
-   "name": "NCONUT JELLY CL",
+   "name": "WCONUT JELLY CL",
    "qty": 1,
    "price": 4000.0
   },
   {
-   "name": "SUB TOA",
+   "name": "SUB ThA",
    "qty": 1,
    "price": 28000.0
   }
@@ -19,10 +19,10 @@
  "subtotal": null,
  "tax": null,
  "tip": null,
- "total": 40008.0,
- "raw_text": "1 owSeIPE MT CL) 24,006\nNCONUT JELLY CL 4,000\n: a - e - oe -t\nSUB TOA 28,000\nTOTAL SA +3 40.008\nTOTAL 1Nist8\nCASH 100,000\né\nCHANGE 72,000\nTs | rr",
+ "total": 28000.0,
+ "raw_text": "olSHINE MT CL) 24,006\n|\nWCONUT JELLY CL 4,000\n: oe s+ . -- -{\nSUB ThA 28,000\n- y - : rete - -t\nTOTAL 5A+3 | 28,000\nTOTAL Weds\nCASH 100,000\ni\nCHANGE | 72,000",
  "checksum": "fail",
- "runtime_s": 3.000634792027995,
+ "runtime_s": 2.171426363000137,
  "rectify_info": {
   "fallback": false,
   "quad": [

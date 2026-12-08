@@ -35,9 +35,9 @@
  "tax": 8.5,
  "tip": null,
  "total": 91.45,
- "raw_text": "DAILY GRILL\nEXCELLENCE SERVED DAILY\nDaily Grill\n#20027\n| 2501 Colorado Ave\nsae Santa Monica, CA 90404\n; Server: Dana 11/01/2018\n\"a Table 54/1 7:30 PM\noe Guests: 2\nCoke 3.65\nShort Rib 27.95\nDiet Coke 3.65\nCrispy Naked Wings 11.95\nRib Eye Steak 35.75\nBroccoli\nBecome a fan or write a review.\nFind us on Facebook, Twitter & Yelp.\nSubtotal 82.95\nTax 8.50\nTota] 91.45\nBalance Due 91.45\nSign up 8 DailyGrill.com\nto Receive Exclusive\nOffers & Promotions.",
+ "raw_text": "DAILY GRILL\nEXCELLENCE SERVED DAILY\nme Daily Grill\n“| 2501 Colorado Ave\nade Santa Monica, CA 90404\n: Server: Dana 11/01/2018\nva\nTable 54/1 7:30 PM\n“7 Guests: 2\n#20027\nCoke 3.65\nShort Rib 27.95\nDiet Coke 3.65\nCrispy Naked Wings 11.95\nRib Eye Steak 35.75\nBroccoli\nBecome a fan or write a review.\nFind us on Facebook, Twitter & Yelp.\nSubtotal 82.95\nTax 8.50\nTota] 91.45\nBalance Due 91.45\nSign up 8 DailyGrill.com\nto Receive Exclusive\nOffers & Promotions.",
  "checksum": "fail",
- "runtime_s": 5.62212891690433,
+ "runtime_s": 2.295219988999861,
  "rectify_info": {
   "fallback": false,
   "quad": [

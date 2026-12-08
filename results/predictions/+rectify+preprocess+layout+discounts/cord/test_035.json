@@ -1,0 +1,49 @@
+{
+ "items": [
+  {
+   "name": "BANANA DONUT",
+   "qty": 1,
+   "price": 11000.0
+  },
+  {
+   "name": "CREAMCHEESE BREAD",
+   "qty": 1,
+   "price": 13000.0
+  },
+  {
+   "name": "FRANKFRUT SAUSAGE ROLL",
+   "qty": 1,
+   "price": 12000.0
+  }
+ ],
+ "subtotal": null,
+ "tax": null,
+ "tip": null,
+ "total": null,
+ "raw_text": ". ~ ~\nts oe i ry r wo\n~ Seem. »\n« <\n“2 TWIsT OMT =—SCS:«*B, O00\n1 BANANA DONUT 11,000\n1 CREAMCHEESE BREAD 13,000\n1 FRANKFRUT SAUSAGE ROLL 12,000\nTOTAL of ,000\nCASH 104 ,000\nCHANGE of ,000\n->_\n>? Zz ‘ ——) a\nen\n—_",
+ "discount": null,
+ "checksum": "unchecked",
+ "runtime_s": 3.111724487000174,
+ "rectify_info": {
+  "fallback": false,
+  "quad": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    863.0,
+    0.0
+   ],
+   [
+    863.0,
+    1218.353271484375
+   ],
+   [
+    0.0,
+    1218.353271484375
+   ]
+  ],
+  "method": "paper+crop"
+ }
+}

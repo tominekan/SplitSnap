@@ -1,18 +1,23 @@
 {
  "items": [
   {
-   "name": "ter ol",
+   "name": "WINGS",
    "qty": 1,
-   "price": 2.11
+   "price": 12.51
+  },
+  {
+   "name": "Tex",
+   "qty": 1,
+   "price": 2.17
   }
  ],
  "subtotal": null,
  "tax": null,
  "tip": null,
- "total": null,
- "raw_text": "oe\noo a a\nWG\neX Sou FOOD & cnet\nL131B YONKERS AY\nYONKERS, NY 38\n814-237-5083\nJune 23, 2019 at 2:33 PM\nhitaen\nWINGS (5) | -\nWAC & CHEESE |\nYAMS\n“ES, ens 12. 0¢\nYAMS\nMAC & CHEESE\nCOLLARD GREENS\nter 24,5\nol 2.11\nret 0. 0¢\nTota! 0:0\nne\nA",
- "checksum": "unchecked",
- "runtime_s": 2.5706347490195185,
+ "total": 26.63,
+ "raw_text": "me\n\\G\neX SOUL FOOD 5 cael\nL231B YONKERS AY\nYONKERS, NY 38\n914-237-5083\nJune 23, 2019 at 2:33 PM\nORDER # 1019\nAgen\nWINGS (5) ; 12.51\nWAC & CHEESE\nVAMS\nSIDE (SH) x3 12. 0¢\nYAMS\nMAC & CHEESE\nCOLLARD GREENS\nSubtota | 24.5\nTex 2.17\nDiscount 0.0\nTotal 26. 63\na\nHA",
+ "checksum": "fail",
+ "runtime_s": 1.4854788420000204,
  "rectify_info": {
   "fallback": false,
   "quad": [

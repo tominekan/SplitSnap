@@ -1,0 +1,44 @@
+{
+ "items": [
+  {
+   "name": "my Chole Samosa #xpT@ G0",
+   "qty": 1,
+   "price": 5.99
+  },
+  {
+   "name": "ARENT",
+   "qty": 1,
+   "price": 6.56
+  }
+ ],
+ "subtotal": null,
+ "tax": null,
+ "tip": null,
+ "total": null,
+ "raw_text": "*\n, Pom. ¢\ny\n\\ we: SURATI FARSAN MART\n~ 1814 eth STREET Z __-\n\\. + ARTESIA, cA 90701 ;\n\\S . 562-860-2310 f\nRy , Bain.\n‘is nf >. 2\nwe eeae Pewee een Na hE on QS\ne\n~ 5\nCp wae hw\n~~ my Chole Samosa #xpT@ G0 #2 5.99\nOOKKOOCNKBAOZ\n4 “VISA “ \", .- av 6.58 /\nFOOD 4 99\nA we 57\nARENT 6.56\n(ootipttesseces 16 Cheék chosee—» ween nnn\npam nnn-=—hggs 19 “OT:34PH-~~--—~~—.\na\n_ jpank vot for your business A\nFre ground Bhiering on orders\nibe oF more..\na) Wi SURATIFARSAN: coy? _\n} }= rear ae *\nvf",
+ "discount": null,
+ "checksum": "unchecked",
+ "runtime_s": 1.7622747660000186,
+ "rectify_info": {
+  "fallback": false,
+  "quad": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    662.6937255859375,
+    0.0
+   ],
+   [
+    662.6937255859375,
+    999.0
+   ],
+   [
+    0.0,
+    999.0
+   ]
+  ],
+  "method": "paper+crop"
+ }
+}

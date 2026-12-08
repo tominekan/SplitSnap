@@ -1,18 +1,12 @@
 {
- "items": [
-  {
-   "name": "BBQ Chicken",
-   "qty": 4,
-   "price": 41000.0
-  }
- ],
+ "items": [],
  "subtotal": null,
  "tax": null,
  "tip": null,
  "total": null,
- "raw_text": "GE Ea SE as\npetits: 4\ntab ower vei\nue Pipette. “Potteme\ni’\n_\neS __—_——___—-\n4 BBQ Chicken 41,000\n4 -Tidak Pedas 0\nhen\nTEMS oH)\nPay Cash 50,000 Change :9,000\nnl -",
+ "raw_text": "SOLE SE\nfae ly eb\nee ae\n”\neawunnnenermnweneumnnnn\n44,000\noO\ncevnenseennnennumeecavesenets\n4 BBQ Chicken\n4 -Tidak Pedas\nBRE LNS) SEES\nTEMS oH)\nPay Cash 50,000 Change :9,000\nrl -",
  "checksum": "unchecked",
- "runtime_s": 0.5998763330280781,
+ "runtime_s": 0.660126685999785,
  "rectify_info": {
   "fallback": false,
   "quad": [

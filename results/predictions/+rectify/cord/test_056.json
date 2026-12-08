@@ -4,9 +4,9 @@
  "tax": null,
  "tip": null,
  "total": null,
- "raw_text": "AIR MINERAL no. 1S\nSUBTOTAL Gh, Gt\noper ome\nTD",
+ "raw_text": "AIR MINERAL : a. Le\nSAU RON Ale ol, 1G\noper ome\nTL",
  "checksum": "unchecked",
- "runtime_s": 0.5251947501674294,
+ "runtime_s": 0.7205137550001837,
  "rectify_info": {
   "fallback": false,
   "quad": [

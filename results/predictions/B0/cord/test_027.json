@@ -17,7 +17,7 @@
  "total": 56000.0,
  "raw_text": "AYAM 33,000\nOTAK 23,000\nTOTAL 56,000\n5,600\n61,600\n61,600",
  "checksum": "pass",
- "runtime_s": 0.3833769578486681,
+ "runtime_s": 0.6393386690000398,
  "rectify_info": {
   "fallback": null,
   "quad": null

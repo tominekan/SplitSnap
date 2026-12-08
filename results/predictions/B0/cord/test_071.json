@@ -12,7 +12,7 @@
  "total": null,
  "raw_text": "fg#000\nSub Total\n198000\nTuna\na 200200\nKernbalian 22000",
  "checksum": "unchecked",
- "runtime_s": 0.25824191700667143,
+ "runtime_s": 0.4165748530000428,
  "rectify_info": {
   "fallback": null,
   "quad": null

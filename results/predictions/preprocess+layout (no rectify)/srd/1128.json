@@ -9,15 +9,30 @@
    "name": "Classic Michelada",
    "qty": 1,
    "price": 12.0
+  },
+  {
+   "name": "Don Julio Anejo",
+   "qty": 1,
+   "price": 15.0
+  },
+  {
+   "name": "Classic Michelada",
+   "qty": 1,
+   "price": 12.0
+  },
+  {
+   "name": "Balam Madurado",
+   "qty": 1,
+   "price": 12.0
   }
  ],
  "subtotal": 63.0,
  "tax": 5.99,
  "tip": null,
- "total": null,
- "raw_text": "KAAVERAS\n~ ve 4\nJin i\n1 1\n1 yao KALAVERAS - BELLFLOWER &, “4\nee AR 16530 BELLFLOWER BLVD t > say\nJ BELLFLOWER, CA 90706 a ‘\nwd 5624610599 a .\n” http://www. kalaveras.com/ »\n, ,\nIss +} A *\nor ORDER: Bar B11 noe 2\n“*\"T Cashier: BAR PM , rr\n30-Aug-2019 3.24:10P i 2 ‘\n1 Classic Michelada $12.00 Oey\n1 Classic Michelada is aN _\n~4 1 Don Julio Anejo . 2.\n“41 Classic Michelada $12.00 bs\n1 Balam Madurado $12.00 ' ‘\nSubtotal $63.00 ae\nTax $5.99 -\nThank you for your visit! ‘n ©\n83V4QQC31PPMT “|\nOrder 83V4QQC31PPMT",
- "checksum": "unchecked",
- "runtime_s": 3.3345665000379086,
+ "total": 68.99,
+ "raw_text": "KAAVERAS\n— a 4\nod oe KALAVERAS - BELLFLOWER %, “4\n16530 BELLFLOWER BLVD t > “a\n”, BELLFLOWER, CA 90706 4\nFe 5624610599 _ :\n_ http://www. kalaveras.com/ .\ndes 4» .\na ORDER: Bar B11 : Na,\n“I Cashier: BAR PM “ r\n30-Aug-2019 3.24:10P ? 3 ue\n&\n1 Classic Michelada $12.00 le? x\n1 Classic Michelada $12.00 1\n*4 1 Don Julio Anejo $15.00 1\n“11 = Classic Michelada $12.00 < ty\n1 Balam Madurado $12.00 or\nSubtotal $63.00 wot\nTax $5.99 wa *\nTotal $68.99\n, i Thank you for your visit! wy (*S\na\norder 83V4QQC31PPMT Yn\n: @",
+ "checksum": "pass",
+ "runtime_s": 1.7674832600000627,
  "rectify_info": {
   "fallback": null,
   "quad": null

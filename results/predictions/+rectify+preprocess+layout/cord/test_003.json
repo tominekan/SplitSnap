@@ -1,7 +1,7 @@
 {
  "items": [
   {
-   "name": "Bt",
+   "name": "WO j",
    "qty": 1,
    "price": 11000.0
   },
@@ -15,9 +15,9 @@
  "tax": null,
  "tip": null,
  "total": 11000.0,
- "raw_text": "Bt\n1K @11000\nDONAT GULA 11,000\n1.00xITENs\nSUBTOTAL 11,000\nTOTAL 11,000\n11,000",
+ "raw_text": "Qehery & Cote a\n=\nWO j - :\ne\n1K @11000\nDONAT GULA 11,000\n1.00xITENs\nSUBTOTAL 11,000\nTOTAL 11,000\n11,000",
  "checksum": "fail",
- "runtime_s": 1.8686052919365466,
+ "runtime_s": 1.6541033179998976,
  "rectify_info": {
   "fallback": false,
   "quad": [

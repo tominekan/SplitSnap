@@ -11,7 +11,7 @@
    "price": 5.8
   },
   {
-   "name": "i ORANCE",
+   "name": "ORANCE",
    "qty": 1,
    "price": 5.4
   }
@@ -20,9 +20,9 @@
  "tax": null,
  "tip": null,
  "total": 17.0,
- "raw_text": "|\nlacSHource\nbi] ao Alaw, chats\nith Frans\nAs aleee + bu O8 “ib\nNOTE\n1 PERRIER >. *5.00\ni Coca-CQa 5.80 5.0\ni ORANCE 5.40 5.40\nTOTAL EURO *17 .00\nH.T TVA 10% 015.45\nDONT TVA 10% “155\nTOTAL TIC ict #17 00\nTat: 01.48.28.44.8)\nMERCI DE VOTRE VISIM—E —-",
+ "raw_text": "|\nlacSHurce\nS wae Alay, Snare\ntbh Pais\n0s alewe ty O8 tb\nNOTE\n1 PERRIER 2.8 *5.00\ni Coca-CQa 5.80 5.0\n1 ORANCE 5.0 5.40\nTOTAL EURO *17 .00\nH.T TVA 10% 015.85\nDONT TVA 10% “155\nTOTAL TIC 10% 017.0\nTat: 01.48.28.44.8)\nMERCI CE VOTRE VISIO.",
  "checksum": "fail",
- "runtime_s": 1.5749445839319378,
+ "runtime_s": 0.9016779999999471,
  "rectify_info": {
   "fallback": null,
   "quad": null

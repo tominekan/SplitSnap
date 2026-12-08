@@ -1,18 +1,12 @@
 {
- "items": [
-  {
-   "name": "PHY Os",
-   "qty": 1,
-   "price": 10093.0
-  }
- ],
+ "items": [],
  "subtotal": null,
  "tax": null,
  "tip": null,
- "total": 11000.0,
- "raw_text": "Rupor 1S Lh, O00\nADL CHICKEN BO) Ri¢\nsubtotal 160, 70'9\nPHY Os 10,093\nTotal (11,000\nCash SC",
- "checksum": "fail",
- "runtime_s": 2.102221333887428,
+ "total": null,
+ "raw_text": "Rupa 1S Lh0, 00\nADO CHICKEN BO) 78\nsubtotal 100, 709\nFRY VA0v, 10,09!\nCash Ch",
+ "checksum": "unchecked",
+ "runtime_s": 1.2601918230000138,
  "rectify_info": {
   "fallback": false,
   "quad": [

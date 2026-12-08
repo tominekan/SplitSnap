@@ -1,7 +1,7 @@
 {
  "items": [
   {
-   "name": "Pies's Cup",
+   "name": "Pias’s Cup",
    "qty": 1,
    "price": 14.0
   },
@@ -41,7 +41,7 @@
    "price": 6.0
   },
   {
-   "name": "Pens",
+   "name": "Pepsi",
    "qty": 1,
    "price": 6.0
   },
@@ -54,10 +54,10 @@
  "subtotal": 290.0,
  "tax": null,
  "tip": null,
- "total": null,
- "raw_text": "Gordon Ramsay Steak\nParis Las Vegas\n10/21/2014 19:41\n| Ge ordon Ramsay Steak\nCheck: 2042367 Table: T-35\nServer: Lomberto Guests: 2\nTeruinal: 42\nRegular\n1 Pies's Cup 14,00\n2 The Orifter 28,00\n6 14.00\n1 Kobe Beef Slider 18.00\n1 New York 63.00\n1 Amer Kobe Filet 79.00\n1 Lobster Taj] 38,00\n1 Potato Puree 12.00\n1 Grlld Asparagus 13.00\n1 Peppercorn 6.00\n1 Pens{ 6.00\n1 Choc Pot De Crem 13.00\nSubtota] 290.00\nlax 3,\nTota} 313 ‘a",
- "checksum": "unchecked",
- "runtime_s": 2.153578042052686,
+ "total": 313.49,
+ "raw_text": "Gordon Ramsay Steak\nParis Las Vegas\n10/21/2014 19:41\nGordon Ramsay Steak\nCheck: 2042367 Table: T-35\nServer: Lomberto Guests: 2\nTeruinal: 42\nRegular\n1 Pias’s Cup 14,00\n2 The Orifter 28,00\n6 14.00\n1 Kobe Beef Slider 18.00\n1 New York 63.00\n1 Amer Kobe Filet 79.00\n1 Lobster Taj] 38,00\n1 Potato Puree 12.00\n1 Grlld Asparagus 13.00\n1 Peppercorn 6.00\n1 Pepsi 6.00\n1 Choc Pot De Crem = 13.00\nSubtotal] 290.00\nTax 23.\nTota} 313.49",
+ "checksum": "fail",
+ "runtime_s": 0.9201032229998418,
  "rectify_info": {
   "fallback": null,
   "quad": null

@@ -1,18 +1,18 @@
 {
  "items": [
   {
-   "name": "SPRIS",
+   "name": "TAK",
    "qty": 1,
-   "price": 7.09
+   "price": 5.36
   }
  ],
  "subtotal": null,
  "tax": null,
  "tip": null,
- "total": 80.46,
- "raw_text": "SPRIS 7.09\nAWOUNT 0 80:45\n74.49\n3.36\nAMOUNT DUE $80.46\nFKEASE CONTACT 1-877-672-pagy\nOR CUSTOMERSERVICESHNSHOST CoM\n10 SHARE YouR EXPERTENcE\nSTOREIO: swerecns",
+ "total": 74.49,
+ "raw_text": "UTE\nW/ ORESS OM Sine\n| SD BRUSSEL SPRIS 7 94\nTax 5.96 AMOUNT 9 8045,\nsuaTOTAL 74.49\nTAK. 5.36\nAVOUT DUE “Se OL aS\nFe faNT. TO HEAR YOUR FEEDBACK:\nFhEASE CONTACT 1-877-672-pagy\nOR CUSTONERSERV ICE ST.\n10 SHARE YouR EXPERTENcE\nSTOREIO: swerecns",
  "checksum": "fail",
- "runtime_s": 0.3613332088571042,
+ "runtime_s": 0.36880148999989615,
  "rectify_info": {
   "fallback": false,
   "quad": [

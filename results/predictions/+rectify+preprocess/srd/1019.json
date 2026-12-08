@@ -1,24 +1,19 @@
 {
  "items": [
   {
-   "name": "eae Draty",
-   "qty": 1,
-   "price": 5.0
-  },
-  {
-   "name": "Capra! FIRST",
+   "name": "Capra” FIRST",
    "qty": 1,
    "price": 7.0
   },
   {
-   "name": "wee",
+   "name": "arity",
    "qty": 1,
    "price": 0.0
   },
   {
-   "name": "pa FIRST",
+   "name": "ba FiRSt",
    "qty": 1,
-   "price": 12.5
+   "price": 12.8
   },
   {
    "name": "Pepper Rings (s",
@@ -30,9 +25,9 @@
  "tax": null,
  "tip": null,
  "total": null,
- "raw_text": "Mott Pizzeria & Tavern\ntrent WI meted\n(734) 692-4300\n\" Tinity Station: 2\nce Ine In\nathe ear cunete: 2\n2.50\neae Draty 5.00\nee rea 0:00\nCapra! FIRST 7.00\nwee 0.00\npa FIRST 12.50\nReg Carnivore (s)\nPepper Rings (s) 10.00\neg Margherita’ (s)\n00\nTOTAL: ys\nI\" Bsssssses\n(: $5.43\n>» Ticket ds 128 «\n5/12/2017 7:48:12 FH\nTHANK YOU!",
+ "raw_text": "Mott Pizzeria & Tavern\ntrent WI meted\n(734) 692-4300\n\" ewe Station: 2\nce Ine In\n2.50\nte Drafe $.00\nri rea 0:00\nCapra” FIRST 7,00\narity 0.00\nba FiRSt 12.80\nReg Carnivore (s)\nPepper Rings (s) 10.00\ni) Margherita’ (s)\n.00\nTOTAL: ys\n\" Bsssssss\n(: $5.53\n>» Ticket d: 128 «\n5/12/2017 7:48:12 FH\nTHANK YOU!",
  "checksum": "unchecked",
- "runtime_s": 1.0906884162686765,
+ "runtime_s": 0.9282088840000142,
  "rectify_info": {
   "fallback": false,
   "quad": [

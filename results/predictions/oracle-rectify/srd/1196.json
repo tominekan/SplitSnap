@@ -1,23 +1,23 @@
 {
  "items": [
   {
-   "name": "Si",
+   "name": "tn",
    "qty": 1,
-   "price": 20.0
+   "price": 920.0
   },
   {
-   "name": "1 VEGAN BENGAN SHARTA",
+   "name": "1 VEGAN BENGAN SHARTAE",
    "qty": 1,
    "price": 17.0
   }
  ],
- "subtotal": 5.0,
+ "subtotal": null,
  "tax": null,
  "tip": null,
  "total": null,
- "raw_text": "eee) eet\nNAME: CHARES\nQHECK® 7128.1\nClosed to Credit Cara\nDATE/TIME: 12/31/2018 6:06:02 PH\nGATE /TINES 12/31/2018 6:05:02\nSTATION: OF\nSo happy about your visit!\nIten Count:\n|\naa\nSi $20.00\n1 THR sss i\nPMs ssn ‘bees iy\n+1 VEGAN BENGAN SHARTA $17.00\nSubtotal $5.00\nTotal before tip:\nTip amount: nm",
+ "raw_text": "eee) eee\nNAME: CHARES:\nQHECKE 7128.1\nClosed to Credit Cara\nDATE/TIME: 12/31/2018 6:06:02 PH\nSeve ja }2/91/208 6:05:02\nSTATION: OF\nSo happy about your visit!\nten Count:\n|\naa\ntn 920.00\n1TH se ‘\nPA eee ‘bees dy\n+ 1 VEGAN BENGAN SHARTAE $17.00\nSubtotal $5100\nTotal before tip:\nTip amount: nm",
  "checksum": "unchecked",
- "runtime_s": 0.35438091587275267,
+ "runtime_s": 0.3740038559999448,
  "rectify_info": {
   "fallback": false,
   "quad": [

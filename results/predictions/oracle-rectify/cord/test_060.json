@@ -4,9 +4,9 @@
  "tax": null,
  "tip": null,
  "total": 26250.0,
- "raw_text": "Topping Milo Sparkle (untuk 1 Po\nrsi)\n1x |. 250 1.256\nBola Ubi Nini Original (14 Pes\n)\n2X 12.508 25,060\nSubtota] 26 250\nPajak a\nTotal 26.250\nGO-PAY",
+ "raw_text": "Topping Milo Sparkle (untuk 1 Po\nrsi)\n1x 250 1.256\nBola Ubi Nini Original (14 Pes\n)\n2X 12.508 25,060\nSubtota] 26 250\nPajak a\nTotal 26.250\nGO-PAY",
  "checksum": "unchecked",
- "runtime_s": 0.541316042188555,
+ "runtime_s": 0.6501718030001484,
  "rectify_info": {
   "fallback": false,
   "quad": [

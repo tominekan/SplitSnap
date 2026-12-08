@@ -25,9 +25,9 @@
  "tax": 38.86,
  "tip": 2.14,
  "total": null,
- "raw_text": "Araxi Burger Aventura\n17861 BISCAYNE BLVD\nAventura, FL 33160\nServer: Valerie P 03/17/19 5:33 PH\nCheck #33 Table 12\n$12.00\n2 Vanilla Bean\nClassic Burger 402 $8.00\nRoute 66 Burger 802 $14.00\n10% (10.00%) - $3.40\nSubtotal $30.60\nService Charge (18.00%) $6.12 ie\nTax $2.14\n$38.86\nTotal\nPowered by Toast",
+ "raw_text": "Araxi Burger Aventura\n17861 BISCAYNE BLVD\nAventura, FL 33160\nServer: Valerie P 03/17/19 5:33 PH\nCheck #33 Table 12\n$12.00\n2 Vanilla Bean\nClassic Burger 402 $8.00\nRoute 66 Burger 802 $14.00\n10% (10.00%) - $3.40\nSubtotal $30.60\nService Charge (18.00%) $6.12 :\nTax $2.14\n$38.86\nTotal\nPowered by Toast",
  "checksum": "unchecked",
- "runtime_s": 3.2559958742931485,
+ "runtime_s": 2.1826128259999678,
  "rectify_info": {
   "fallback": null,
   "quad": null

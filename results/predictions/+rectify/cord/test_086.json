@@ -10,9 +10,9 @@
  "tax": null,
  "tip": null,
  "total": null,
- "raw_text": "| Chcezemania\nMamamia\nSUBTOTAL 22,000\nDUE 22,000\nCASH 52,000\nCHANGE 30,000\nITEN 2 PCS",
+ "raw_text": "| Chvezemania\nMamamia\nSUBTOTAL 22,000\nDUE 22,000\nCASH 52,000\nCHANGE 30,000\nITEM 2 PCS",
  "checksum": "unchecked",
- "runtime_s": 0.41360808280296624,
+ "runtime_s": 0.5567812389999744,
  "rectify_info": {
   "fallback": false,
   "quad": [

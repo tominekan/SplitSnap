@@ -4,20 +4,15 @@
    "name": "No Sour Cream",
    "qty": 1,
    "price": 0.0
-  },
-  {
-   "name": "SubTo",
-   "qty": 1,
-   "price": 0.63
   }
  ],
  "subtotal": null,
- "tax": null,
+ "tax": 0.63,
  "tip": null,
  "total": null,
- "raw_text": "RRXKAREREXEEARARRR eee rere egy\nFor | Chance to HIN «\nSee Back of Receipt §\nSurvey Code: (279-033-201-190\n(Diganos en Espanol)\nMTTTTTISERELLAAASStT TST ta Teta\nfr\n- >\nz\nTaco Bell 017314 -\n7230 Pendleton Pike 9\nCopan O22 z\na\n8:35.38 PH *\n9/4/2098752 Cashier’ DAJA G -\n¥\ner Veg Bowl 499 §\n1 Pow No Sour Cream 900 |\nNo Cheese 0.00 |\n1 Rg Orange Crsh F2 199 j\ntal 698\nSubTo ° 0.63 ‘\nTotal Vol 2\nVisa 613\nAcct : XXXXXXXX2276 ,\nApproval :571883 ;\n3\n>\nThank you for visiting! &\na\n~ a\nKa >\nMOBILE |§\nORDERING =:\nIS HERE >\nyi a",
+ "raw_text": "KRRKKARERERERALARER rae ee veer ees\nFor | Chance to WIN «\nSee Back of Receipt §\nSurvey Code: (279-033-201-190\n(Diganos en Espanol)\nTETITTRTLARELLLAASCERRSTtT ttt LLLae\nfu\n_ >\n:\nTaco Bell 017314 %\n7230 Pendleton Pike 9\nic\nCoty bate O22 z\na\n8:35.38 PH *\n9/4/2098752 Cashier: DAJA G -\n~\nPower Veq Bowl 499 %\n1 Mow No Sour Cream 900 |\nNo Cheese 0.00 |\n1 Rg Orange Crsh Fz 199 j\nSubTotal 698 |\nTax 0.63 ‘\nTotal Tol 2\nVisa 61 )\nAcct : XXXXXXXX2276 ,\nApproval :571883 ;\n3\n>\nThank you for visiting! &\na\n~ n\nhe >\n— Ee zr\nMOBILE |\nORDERING\nIS TERE >\ndi on",
  "checksum": "unchecked",
- "runtime_s": 5.323049250990152,
+ "runtime_s": 1.741432259000021,
  "rectify_info": {
   "fallback": false,
   "quad": [

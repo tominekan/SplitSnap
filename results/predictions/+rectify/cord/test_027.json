@@ -4,9 +4,9 @@
  "tax": null,
  "tip": null,
  "total": null,
- "raw_text": "33,000\n23,000\n2.0081 TEMS\nTOTAL 56 ,000\n5,600\n61,600\n61,600\na\n= __—-_—_—_——————-—-———\nBON ess",
+ "raw_text": "33,000\n23,000\n2.0081 TEMS\nTOTAL 56 ,000\n5,600\n61,600\n61,600\na\n= __—-—_—_—_——————-—-————\na thai",
  "checksum": "unchecked",
- "runtime_s": 0.7687601679936051,
+ "runtime_s": 0.8496409670001412,
  "rectify_info": {
   "fallback": false,
   "quad": [

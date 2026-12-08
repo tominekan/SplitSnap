@@ -4,9 +4,9 @@
  "tax": null,
  "tip": null,
  "total": null,
- "raw_text": "‘\nPARK CA 818 376.0400\n(a Sema\n1S Ut\nner 3.3\nDi\nPig Reoi002",
+ "raw_text": "‘\nPARK CA 818 376.0400\n(a scm\n1st Ut\nner 3.3\nDi.\nPig Reoi002",
  "checksum": "unchecked",
- "runtime_s": 0.20960900117643178,
+ "runtime_s": 0.21595946699994784,
  "rectify_info": {
   "fallback": false,
   "quad": [

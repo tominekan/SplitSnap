@@ -11,7 +11,7 @@
    "price": 172000.0
   },
   {
-   "name": "POCAI 3 “111,000",
+   "name": "POCAI 3 111,000",
    "qty": 1,
    "price": 222000.0
   },
@@ -21,9 +21,9 @@
    "price": 163000.0
   },
   {
-   "name": "RBIHUN GORENG JJ",
+   "name": "RIHUN GORENG JJ",
    "qty": 1,
-   "price": 116000.0
+   "price": 114000.0
   },
   {
    "name": "ICED TEA 12,000",
@@ -31,7 +31,7 @@
    "price": 60000.0
   },
   {
-   "name": "NASI PUTIH 16,000",
+   "name": "NASI PUTIH 110,000",
    "qty": 1,
    "price": 70000.0
   },
@@ -55,9 +55,9 @@
  "tax": 142358.0,
  "tip": null,
  "total": null,
- "raw_text": "UDANG RE (214,000 432\n=¥LARGEX==\nAYM GR JUN NJAN 108,000\n=3MEDIUMK=\nSAPO TH SEAFOOD 172,000\n=#LARBEX==\nPOCAI 3 “111,000 222,000\n=¥MEDIUMX=\nGURAME FILLET M 163,000\n\" ASAM MANIS\nRBIHUN GORENG JJ 116,000\n=¥LARGEX==\nICED TEA 12,000 60,000\nNASI PUTIH 16,000 70,000\nFOOD 1,213,000\nBEVERAGES ~ \"60,000\nOTHERS 70,000\nSUBTOTAL 1,343,000\nSERVICE CHARGE 80, 580\nTax 10% 142,358\nDU 1,565,938.",
+ "raw_text": "UDANG RE (214,000 432\n=*LARGEX==\nAYM GR JUN NJAN 108,000\n=XMEDIUMK=\nSAPO TH SEAFOOD 172,000\n=#LARGEX==\nPOCAI 3 111,000 222,000\n=KMEDIUMK=\nGURAME FILLET M 163,000\n\" ASAN MANIS\nRIHUN GORENG JJ 114,000\n=#LARGEX==\nICED TEA 12,000 60,000\nNASI PUTIH 110,000 70,000\nFOOD 1,213,000\nBEVERAGES ~ \"60,000\nOTHERS 70,000\nSUBTOTAL 1,343,000\nSERVICE CHARGE 80, 580\nTax 10% 142,358\nDU 1,565,938.",
  "checksum": "unchecked",
- "runtime_s": 0.8493085000663996,
+ "runtime_s": 1.1833099420000508,
  "rectify_info": {
   "fallback": null,
   "quad": null

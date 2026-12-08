@@ -4,9 +4,9 @@
  "tax": null,
  "tip": null,
  "total": 60000.0,
- "raw_text": "901016 -TICKET C?\n9 60.000 60.000\nTOTAL DISS $ -60,.000\nTAX ‘5 55\nSubtotal 60.000\nTOTAL caty 2.00 60,000\n- EDC CINB NIAGA No: xx7730 60.000\neer ee Lh te ee |\nrneTronurca THcA",
+ "raw_text": "901016 -TICKET C?\n9 60,000 €0.000\nTOTAL DISS $ -60,.000\nTAX ‘5 55\nSubtotal 60.000\nTOTAL caty 2.00 60,000\n- EDC CINB NIAGA No: xx7730 60.000\nee Lt ble eT)\nrherougcea THcA",
  "checksum": "pass",
- "runtime_s": 3.1143070419784635,
+ "runtime_s": 2.183246894999911,
  "rectify_info": {
   "fallback": null,
   "quad": null

@@ -4,15 +4,25 @@
    "name": "MD] SOFT MORNING ROLL",
    "qty": 1,
    "price": 18000.0
+  },
+  {
+   "name": "USTARD BRIOCHE",
+   "qty": 4,
+   "price": 36000.0
+  },
+  {
+   "name": "2ASH",
+   "qty": 1,
+   "price": 100000.0
   }
  ],
  "subtotal": null,
  "tax": null,
  "tip": null,
  "total": null,
- "raw_text": "—_ <2 me res es tame eee ems aoe —\nae Se ee ee ee “\nea Oa Meee ee ee A ee pee SE eS Sey ES wom Swe Me a Se\n1 [MD] SOFT MORNING ROLL 18,000\n2 %EAL HONEY PANCAKE BREAD 20,000\n4 USTARD BRIOCHE 36 , 000",
+ "raw_text": "ae On me ee ee ee ee cee os ee oe es ce ee\n=e eee = ee oe we ee ee es ee ees ee ee ee ee oo\nLS eS AS UD SS UD Se SS Ma SU Ge Mee SDS MOD tnt SD Wes OD SD te NS\n1 [MD] SOFT MORNING ROLL 18,000\n2 %EAL HONEY PANCAKE BREAD 20,000\n4 USTARD BRIOCHE 36,000\nTOTAL = ©—»-74, 000\n2ASH 100,000\nCHANGE —-26 000",
  "checksum": "unchecked",
- "runtime_s": 12.67899641720578,
+ "runtime_s": 10.519100020999986,
  "rectify_info": {
   "fallback": false,
   "quad": [

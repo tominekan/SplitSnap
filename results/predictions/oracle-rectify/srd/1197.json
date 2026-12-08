@@ -1,6 +1,11 @@
 {
  "items": [
   {
+   "name": "Macedonia",
+   "qty": 1,
+   "price": 10.0
+  },
+  {
    "name": "Insalata Negombo",
    "qty": 1,
    "price": 10.0
@@ -20,9 +25,9 @@
  "tax": null,
  "tip": null,
  "total": null,
- "raw_text": "BAR RISTORANTE\nSTABTLIMENTO MARINO E TERHALE\nSAN HONTANO S.R.L\nVIR S.HONTANO - LACCO AHENO CHAD\nPARTITA Tua 00200430635\nEURO\n2 x 0,50\nUassoi_e Stoviglie 1-00\n2x 5,00\nMacedonia 10-00\nInsalata Negombo 10,00\nBufala 8-00\nPomodor ini 4.00\nNat 1/2 It 1.00\nCONTANTE\nREG. 001 OPER. 1\n28-08-2018 12:41 ft\nSCONTRINO FISCALE N82\nmn 0 a 11 a",
+ "raw_text": "BAR RISTORANTE\nSTABTLIMENTO MARINO E TERHALE\nSAN HONTANO S.R.L\nVIR S.HONTANO - LACCO AHENO CHAD\nPARTITA Tua 00200430635\nEURO\n2 x 0,50\nassole Stovislie 1-00\nx 5.\nMacedonia 10.00\nInsalata Negombo 10.00\nBufala 8-00\nPomodor ini 4.00\nNat 1/2 It 1,00\nCONTANTE\nREG. 001 OPER. 1\n28-08-2018 12:41 t\nSCONTRINO FISCALE N82\nVa 0 aa 1 4",
  "checksum": "unchecked",
- "runtime_s": 0.35850295796990395,
+ "runtime_s": 0.3853843809999944,
  "rectify_info": {
   "fallback": false,
   "quad": [

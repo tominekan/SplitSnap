@@ -4,9 +4,9 @@
  "tax": null,
  "tip": null,
  "total": null,
- "raw_text": "cara Here\npet\nCOMMAN\n1 25/ CP, UP\n1 25/COSMO up\n4 sour 3\n1 TURTLE\n1 CATFISH\n1 TOSTADA\nGIN, up\nAY, Ue\npach",
+ "raw_text": "cara Here\npe\nCOMMAN\n1 25/ CP» we\n1 25/COSMO up\n1 sour OJ\n1 TURTLE\n1 CATFISH\n1 TOSTADA\nGIN, up\nAY, ue\njacd",
  "checksum": "unchecked",
- "runtime_s": 0.4422145008575171,
+ "runtime_s": 0.5863298529998247,
  "rectify_info": {
   "fallback": false,
   "quad": [

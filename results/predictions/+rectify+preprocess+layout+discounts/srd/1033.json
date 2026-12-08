@@ -1,0 +1,32 @@
+{
+ "items": [
+  {
+   "name": "guests",
+   "qty": 1,
+   "price": 15.49
+  },
+  {
+   "name": "Taco Salad",
+   "qty": 1,
+   "price": 8.99
+  },
+  {
+   "name": "Add Chicken Fajita",
+   "qty": 1,
+   "price": 18.99
+  }
+ ],
+ "subtotal": null,
+ "tax": 46.73,
+ "tip": null,
+ "total": 46.73,
+ "raw_text": "ance Parkway\ng030 Renalss\nham NC 27713\npurham,\n(984) 329-2900\n» ANASTASHIA 95/18/2012\nere 12:25 PM\nguests: 2 g0001\nTaco Salad 15.49\nGround Beef\nAdd Chicken Fajita 8.99\npechuga de Pollo 18.99\nSubtotal\nTax 8G\nTotal\n46.73\nBalance\nDue 46.73\nAsk your Server\n. about th\nee to iain and tense rata\n. Of rewards t\n0 earn!",
+ "discount": null,
+ "checksum": "fail",
+ "runtime_s": 1.7762350829998468,
+ "rectify_info": {
+  "fallback": true,
+  "quad": null,
+  "method": "fallback"
+ }
+}

@@ -1,23 +1,23 @@
 {
  "items": [
   {
-   "name": "rsi",
+   "name": "Ix",
    "qty": 1,
    "price": 1250.0
   },
   {
    "name": "Bola Ubi Mini Ortyinal Pes",
    "qty": 2,
-   "price": 25868.0
+   "price": 25060.0
   }
  ],
  "subtotal": null,
  "tax": null,
  "tip": null,
  "total": 26258.0,
- "raw_text": "Topping Milo Sparkle (untuk Po |\nrsi)\n1x 1.250 1.250 |\nBola Ubi Mini = Ortyinal 114 Pes |\n)\n2X 12.500 25.868\nsubtotal 06 250\nPajak -\nTotal 26.258 |\n'\nPembayaran GO-PAY\nPARRA ARREARS OM MRAM MORAN AO MAN AR ren ae Mm Og, :",
- "checksum": "fail",
- "runtime_s": 2.5777150420472026,
+ "raw_text": "Topping Milo Sparkle (untuk Po |\nrsi)\nIx 1.260 1.250 |\nBola Ubi Mini = Ortyinal 114 Pes |\n)\n2X 12.500 25.060\nsubtotal 06 250\nPajak -\nTotal 26.258 |\nt\nPembayaran GO-PAY\nieee tent LL Tae L, Cat Ce alata Veal adie COLO nen OT Oe at PY Ante,’",
+ "checksum": "pass",
+ "runtime_s": 2.6390058899999076,
  "rectify_info": {
   "fallback": null,
   "quad": null

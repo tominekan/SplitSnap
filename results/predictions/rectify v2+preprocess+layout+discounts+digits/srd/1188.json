@@ -1,0 +1,59 @@
+{
+ "items": [
+  {
+   "name": "Beef w. Broccoli",
+   "qty": 1,
+   "price": 8.25
+  },
+  {
+   "name": "w. Chicken Fried Rice",
+   "qty": 1,
+   "price": 2.0
+  },
+  {
+   "name": "Sweet Sour Chicken",
+   "qty": 1,
+   "price": 7.95
+  },
+  {
+   "name": "Chicken Chow Mein",
+   "qty": 1,
+   "price": 6.75
+  },
+  {
+   "name": "Amount",
+   "qty": 1,
+   "price": 24.95
+  }
+ ],
+ "subtotal": null,
+ "tax": null,
+ "tip": null,
+ "total": 26.96,
+ "raw_text": "Gvuaevey\n1130 North Higley Rd Suite#7-102\nMesa, AZ\nAZ 85205\nTel (480}218-9888/9892°\nWalk In\nDule: 03 - 12-2016 Time: 4:02PM # 23\nServer: BOSS\n1 Beef w. Broccoli 8.25\nw. Chicken Fried Rice 2.00\n1 Sweet / Sour Chicken 7.95\n1 Chicken Chow Mein 6.75\nAmount: 24.95\nTAX(8.05%}: 2.0]\nTOTAL: 26.96\nThank vou very much",
+ "discount": null,
+ "checksum": "fail",
+ "runtime_s": 3.9089828979999766,
+ "rectify_info": {
+  "fallback": false,
+  "quad": [
+   [
+    0.0,
+    48.98219299316406
+   ],
+   [
+    321.47625732421875,
+    48.98219299316406
+   ],
+   [
+    321.47625732421875,
+    365.8603515625
+   ],
+   [
+    0.0,
+    365.8603515625
+   ]
+  ],
+  "method": "hough+crop"
+ }
+}

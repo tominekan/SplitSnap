@@ -1,0 +1,33 @@
+{
+ "items": [],
+ "subtotal": 5.0,
+ "tax": null,
+ "tip": null,
+ "total": null,
+ "raw_text": "Eran hat Pata\n\"0326 Ham\neat, FL Ure\n1 Hitter cite” HITED « os\nSUB TOTAL: 5.00\nSales Tax: ag\nTOTAL: GS\noes =\n“pie 5 «\nCre 7 10:13:17 PM\ncreate, Novae 10:13:25 PM\nTHANK YOU!\nvt i\nSees ote yp",
+ "discount": null,
+ "checksum": "unchecked",
+ "runtime_s": 1.7332736289999957,
+ "rectify_info": {
+  "fallback": false,
+  "quad": [
+   [
+    167.73751831054688,
+    36.45001220703125
+   ],
+   [
+    611.6124877929688,
+    15.250030517578125
+   ],
+   [
+    599.6875,
+    1027.550048828125
+   ],
+   [
+    158.46250915527344,
+    995.75
+   ]
+  ],
+  "method": "paper"
+ }
+}

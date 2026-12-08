@@ -3,22 +3,22 @@
   {
    "name": "t DB WOODFRO RES",
    "qty": 1,
-   "price": 17.99
+   "price": 17.39
   },
   {
-   "name": "caa PEsU SAaUv S",
+   "name": "caa PEsU SAUV S",
    "qty": 1,
    "price": 17.0
   },
   {
    "name": "SAND GRLO CHIX",
    "qty": 1,
-   "price": 78.5
+   "price": 74.5
   },
   {
-   "name": "te SHRINE LourE",
+   "name": "Sto SHRINE LourE",
    "qty": 1,
-   "price": 24.69
+   "price": 24.09
   },
   {
    "name": "SD BRUSSEL SPRTS",
@@ -26,7 +26,7 @@
    "price": 7.0
   },
   {
-   "name": "HEREESE FEETERE",
+   "name": "HERSERE FRREEEE",
    "qty": 1,
    "price": 74.49
   }
@@ -35,9 +35,9 @@
  "tax": 80.45,
  "tip": null,
  "total": 80.45,
- "raw_text": "Eee\nESQUIRE GRILLE\nSACRAMENTQ INTL AIRPORT\n947079 Jodt\n126/) Gst 2\n144\nAPRO4' 16 6: O9PH\n\" pINe IN\nRtee SEAT 1 ueee\nt DB WOODFRO RES 2 17.99\nWEAT\n1 caa PEsU SAaUv S$. 17.00\nPeju Cabernet Sauvignon\n? SAND GRLO CHIX 78.50\n1 $te SHRINE LourE 24.69\nW/ ORESS ON SIDE\n1 SD BRUSSEL SPRTS 7.00\nTAX 5.96 AMOUNT D 80.45\nHEREESE FEETERE\nSUBTOTAL 74.49\nANOUNT DUE $80.45\nWE WANT TO HEAR YOUR FEEDBACK:\nPLEASE CONTACT 1-877-672-7467\nGR CUSTOMERSERVICESHNSHOST .COM\nTO. SHARE YOUR EXPERIENCE,\nSOTNMAMETNH+ SMEERENG",
+ "raw_text": "Eee\nESQUIRE GRILLE\nSACRAMENTQ INTL AIRPORT\n147079 Jodt\n126 i GST 2\n14a\nAPROS'16 6:09PH\n\" pINe IN\nReve SEAT 1 ueee\nt DB WOODFRO RES 2 17.39\nWEAT\n1 caa PEsU SAUV S- 17.00\nPeju Cabernet Sauvignon\n? SAND GRLO CHIX 74.50\n1 Sto SHRINE LourE 24.09\nW/ ORESS OW SIDE\n1 SD BRUSSEL SPRTS 7.00\nTAX 5.96 AMOUNT D 80.45\nHERSERE FRREEEE\nSUBTOTAL 74.49\nANOUNT DUE $80.45\nWE WANT TO HEAR YOUR FEEDBACK:\nPLEASE CONTACT 1-877-672-7467\nGR CUSTOMERSERVICESHNSHOST .COM\nTO. SHARE YOUR EXPERIENCE,\nSOTNMMETN+ SCMEERENG",
  "checksum": "fail",
- "runtime_s": 1.9825420419219881,
+ "runtime_s": 1.125244574999897,
  "rectify_info": {
   "fallback": null,
   "quad": null

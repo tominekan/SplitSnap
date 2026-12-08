@@ -1,7 +1,7 @@
 {
  "items": [
   {
-   "name": "GORtTNGAN",
+   "name": "GORtNGAN",
    "qty": 6,
    "price": 6000.0
   }
@@ -10,9 +10,9 @@
  "tax": null,
  "tip": null,
  "total": null,
- "raw_text": "e ~ ey\na\n' BAKSO BNUKS th QOO\n6 GORtTNGAN 6,000\nV4 -21, O00\nCASI 30. Q00\nCG @ 000\nTEQIRS BASIN\nWR ce\nnay» Mees\n—",
+ "raw_text": "* -~°s\n%\n' BAKSO BNUKS 1» QOO\n6 GORtNGAN 6,000\num -21, O00\nCASI 30.000\nCG g@ 000\nTexted KLSIM\nAM a\nmB Were\n—",
  "checksum": "unchecked",
- "runtime_s": 1.4049192909151316,
+ "runtime_s": 1.0024761780000517,
  "rectify_info": {
   "fallback": false,
   "quad": [

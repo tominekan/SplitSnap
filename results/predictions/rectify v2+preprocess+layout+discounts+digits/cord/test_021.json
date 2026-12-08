@@ -1,0 +1,39 @@
+{
+ "items": [
+  {
+   "name": "C.D",
+   "qty": 1,
+   "price": 35000.0
+  }
+ ],
+ "subtotal": null,
+ "tax": null,
+ "tip": null,
+ "total": null,
+ "raw_text": "Wee ER Ae Oo OMe et PORTION\n'\né\n84m O:retee Mim Bm |\n@ ms mw « 4 .\noe ee eee fb\nout? a\n* C.D\n1 35.000 Rp35. 000\nNAST GOR SFD TLR\n1 3.000 Rr3. 000\nES TEH TAWAR\naTOTAL «=Re3e. 000\nCASH Re50. 000\nCHANGE Re1?.000\n(r11® @ ere\n¢ @ as\nfaq. ‘we Oren\nBob Radin alte BA dt th Adal ld",
+ "discount": null,
+ "checksum": "unchecked",
+ "runtime_s": 4.260809012999744,
+ "rectify_info": {
+  "fallback": false,
+  "quad": [
+   [
+    132.22402954101562,
+    156.60003662109375
+   ],
+   [
+    847.93603515625,
+    156.60003662109375
+   ],
+   [
+    847.93603515625,
+    1279.0
+   ],
+   [
+    132.22402954101562,
+    1279.0
+   ]
+  ],
+  "method": "otsu+crop"
+ }
+}

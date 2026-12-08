@@ -20,9 +20,9 @@
  "tax": 0.91,
  "tip": null,
  "total": null,
- "raw_text": "ty\nLN Gourdough's Public House\n2700 South Lanar Blvd\nAustin, 1X 78704\nPhone: (512) 912-9070\n; 1 FREEBIRD\n5.50\n1 ICE CREAM 2.00\n1 LONESTAR 3,50\nORIGINAL TTL 11,00\nTAX 0.91\n09:38PM TOTAL Ay. A\nFollow us @gourdoughspud on\nFacebook or Twitter for the\n; r Hea ‘and greatest specials!",
+ "raw_text": "te\nLN Gourdough's Public House\n2700 South Lamar Blvd\nAustin, 1X 78704\nPhone: (512) 912-9070\n; 1 FREEBIRD\n5.50\n1 ICE CREAM 2.00\n1 LONESTAR 3,50\nORIGINAL TTL 11,00\nTAX 0.91\n09:38PM TOTAL ty\nFollow us @gourdoughspud on\nFacebook or Twitter for the\n; ‘si Mea ‘and greatest specials!",
  "checksum": "unchecked",
- "runtime_s": 0.34586766571737826,
+ "runtime_s": 0.39034001799996076,
  "rectify_info": {
   "fallback": false,
   "quad": [

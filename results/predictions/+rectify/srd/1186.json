@@ -1,12 +1,23 @@
 {
- "items": [],
+ "items": [
+  {
+   "name": "Prem Glass",
+   "qty": 3,
+   "price": 67.5
+  },
+  {
+   "name": "1 6D Veogle",
+   "qty": 1,
+   "price": 627.0
+  }
+ ],
  "subtotal": null,
  "tax": null,
  "tip": null,
  "total": null,
- "raw_text": "Frimoy\nFamily Restaurant",
+ "raw_text": "rrimo\nFamily Restaurant\na4\nDaan 0\n3 Prem Glass 67.50\n1 6D Veogle 627.00",
  "checksum": "unchecked",
- "runtime_s": 0.2149679590947926,
+ "runtime_s": 0.24728634799998872,
  "rectify_info": {
   "fallback": false,
   "quad": [

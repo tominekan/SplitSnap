@@ -1,0 +1,54 @@
+{
+ "items": [
+  {
+   "name": "PREM WHITE",
+   "qty": 1,
+   "price": 16.75
+  },
+  {
+   "name": "UP",
+   "qty": 1,
+   "price": 3.28
+  },
+  {
+   "name": "VONG RIPYENE",
+   "qty": 1,
+   "price": 9.75
+  },
+  {
+   "name": "OTET sOA",
+   "qty": 1,
+   "price": 3.78
+  }
+ ],
+ "subtotal": null,
+ "tax": 9.76,
+ "tip": null,
+ "total": null,
+ "raw_text": "MRRTANACCT &\nREtTAURANT\n*RALE 403 CHECK 39\nReger Qasr 6 SER MBt | GLO\nPREM WHITE 16.75\nPREN RED 16.7S\nOIYTET SoA 3e 7b\n7? UP 3.28\nVONG RIPYENE 9.75\nChtcken Para2i.78\nSCAMPI MILAN2S. 75\nLING VONGO 22.785\n1/2 PASTA SP16.78\nOTET sOA 3.78\n7 1p 3.25\n“wetTor 132.286\nTax 9.76\n‘OTAL 247? ©3\noon 6\n.- -_ =, + ames",
+ "discount": null,
+ "checksum": "unchecked",
+ "runtime_s": 1.053692797000167,
+ "rectify_info": {
+  "fallback": false,
+  "quad": [
+   [
+    32.19500732421875,
+    0.0
+   ],
+   [
+    292.9549865722656,
+    0.0
+   ],
+   [
+    292.9549865722656,
+    391.82000732421875
+   ],
+   [
+    32.19500732421875,
+    391.82000732421875
+   ]
+  ],
+  "method": "paper+crop"
+ }
+}

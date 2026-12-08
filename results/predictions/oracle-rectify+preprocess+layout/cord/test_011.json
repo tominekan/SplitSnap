@@ -3,10 +3,10 @@
  "subtotal": null,
  "tax": null,
  "tip": null,
- "total": null,
- "raw_text": "| ‘BANBERRY FR FRESH CREAN C cK 20, 00\nTOTAL 230. ,000\na CHA NGE 0",
+ "total": 230000.0,
+ "raw_text": "“BANABERRY FR FRESH CREAN C cAK 20, 00\n~ TOTAL 230 ,000\nCHA NGE 0",
  "checksum": "unchecked",
- "runtime_s": 2.0823574168607593,
+ "runtime_s": 1.4307447409998986,
  "rectify_info": {
   "fallback": true,
   "quad": null,

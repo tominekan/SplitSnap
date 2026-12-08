@@ -4,9 +4,9 @@
  "tax": null,
  "tip": null,
  "total": null,
- "raw_text": "it Bell 017314\nPend] eton Pike\n720 P\n(31s SaytN IN e026\n9/1/2016 8 ba\nOrder 378752 Cashi ere aA\n1 Power Veg Bow!\n1 Rg Orange Crsh F2\nSubTotal 6\nTax 0.\nTotal 16\nVisa\nAcct : KXXXXXXX2276\nApproval :571883\nDRIVE THRU\nThank you for visiting!\nMOBILE\n_ORDERIE\nIS TERE",
+ "raw_text": "it Bell 017314\nPendleton Pike\n720 P\n(31 SaytN IN e026\n9/1/2016 3 ba\nOrder 378752 Cashi er: aA\n1 Power Veg Bow!\n1 Rg Orange Crsh F2\nSubTotal 6\nTax 0.\nTotal 1\nVisa\nAcct : KXXXXXXK2276\nApproval :571883\nDRIVE THRU\nThank you for visiting!\nMOBILE.\n_ORDERIE\nIS TERE",
  "checksum": "unchecked",
- "runtime_s": 3.603587584104389,
+ "runtime_s": 1.466621959999884,
  "rectify_info": {
   "fallback": false,
   "quad": [

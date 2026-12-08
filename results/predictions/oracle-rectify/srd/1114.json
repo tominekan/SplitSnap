@@ -4,9 +4,9 @@
  "tax": null,
  "tip": null,
  "total": null,
- "raw_text": "\\ urce\nom “cai?\nae ce\nTA, 2, 17\npa ee\nmatte\ntate guia.\nPrix Mer",
+ "raw_text": "\\ urce\nom “cai?\nae ce\nTA, 2, 17\neA\nmah\ntate usp. aea\nPrix Mer",
  "checksum": "unchecked",
- "runtime_s": 0.2831448761280626,
+ "runtime_s": 0.22127407300013147,
  "rectify_info": {
   "fallback": false,
   "quad": [

@@ -6,18 +6,18 @@
    "price": 19000.0
   },
   {
-   "name": "xX",
+   "name": "ALMOND CREAM CHEESE",
    "qty": 1,
    "price": 28000.0
   }
  ],
- "subtotal": 47000.0,
+ "subtotal": null,
  "tax": null,
  "tip": null,
  "total": 47000.0,
- "raw_text": "<>\nGY Nunc tiie.\n7?\na egy\nSTIX ECLAIRS\n1 x 19,000 19,000\nALMOND CREAM CHEESE\n1 xX 28,000 28,000\nSUBTOTAL \"47000\nGRAND TOTAL 47,000\nVISA 8945 47,000\nCHANGE DUE 0",
+ "raw_text": "<>\n69 Auauichnase-\n7\noo gg\nSTIX ECLAIRS\n1 x 19,000 19,000\nALMOND CREAM CHEESE\n1 X 28,000 28,000\nSUBTOTAL 47 000\nGRAND TOTAL 47,000\nVISA 8945 47,000\nCHANGE DUE 0",
  "checksum": "pass",
- "runtime_s": 7.078075248980895,
+ "runtime_s": 2.262798582999949,
  "rectify_info": {
   "fallback": null,
   "quad": null

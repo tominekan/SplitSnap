@@ -25,9 +25,9 @@
  "tax": null,
  "tip": null,
  "total": null,
- "raw_text": "| aie wet\nTae se ;\n| BASO TAHU 46000\n| NASI PUTLH *6000\n| BASO TAHU *46000\n2x 6000\nNASI PUITH *12000",
+ "raw_text": "| aie peut 8\n| oe > min\n| BASO TAHU 46000\n| NASI PUTLH *6000\n| BASO TAHU *46000\n2x 6000\nNASI PUITH *12000",
  "checksum": "unchecked",
- "runtime_s": 0.6150348328519613,
+ "runtime_s": 1.0314167149999776,
  "rectify_info": {
   "fallback": false,
   "quad": [

@@ -1,18 +1,12 @@
 {
- "items": [
-  {
-   "name": "in Drink (1602",
-   "qty": 1,
-   "price": 2.17
-  }
- ],
+ "items": [],
  "subtotal": null,
  "tax": null,
  "tip": null,
  "total": null,
- "raw_text": "Moo Pizza\n‘76902 92nd Ave NW\nSuite A\nStanwood, WA 96292\nPhone 960.205.9680\n9/19/2019 4:06:54 PH\nOrder Td: AABT4HNEACCH\n#77 - HERE —\n$9.94\nDraft Beer (2 @ 4.97)\nin Drink (1602) $2.17",
+ "raw_text": "MOD Pizza\n‘6902 92nd Ave NH ‘\nSuite A\nStanwood, WA 96292\nPhone 360.205.9680\n5/19/2019\nOrder Id: AABT4HN6ACCM\n#77 - HERE\nDraft Beer (2 @ 4,97)\nin Drink (1602)",
  "checksum": "unchecked",
- "runtime_s": 0.27162216580472887,
+ "runtime_s": 0.28444002400010504,
  "rectify_info": {
   "fallback": false,
   "quad": [

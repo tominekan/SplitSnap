@@ -1,7 +1,7 @@
 {
  "items": [
   {
-   "name": "WEEKDAY comer ee",
+   "name": "TN EEKDAY DINNER eG",
    "qty": 1,
    "price": 29.88
   }
@@ -9,10 +9,10 @@
  "subtotal": null,
  "tax": null,
  "tip": null,
- "total": 7.37,
- "raw_text": "~\\\nMoonstar Restaurant\n363 Gellert Blvd., Daly City, CA 94915\n(650) 992-2888\nPAT D REPRINT 1\n® 332 PRT #2406\n\"WEEKDAY comer $29 ee 29.88\nTe ; te 2a\n‘TOTAL: = 87.37\n“CASH: +~ 100.00\nIl i\n10/29/2018 19:51\nTHANK YOU\ni",
- "checksum": "fail",
- "runtime_s": 1.6513886251486838,
+ "total": null,
+ "raw_text": "\\\nMoonstar Restaurant\n363 Gellert Blvd., Daly City, CA 94915\n(650) 992-2888\nPAID REPRINT 1\n® 332 P Rot #2406\nTN EEKDAY DINNER $29 eG 29.88\naa ee\nete - eo aa\nIl wit\n10/29/2018 19:51\nTHANK YOU\n{",
+ "checksum": "unchecked",
+ "runtime_s": 0.9889153149999856,
  "rectify_info": {
   "fallback": false,
   "quad": [

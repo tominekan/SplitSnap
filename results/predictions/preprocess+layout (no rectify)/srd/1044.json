@@ -1,23 +1,23 @@
 {
  "items": [
   {
-   "name": "9PC LT",
+   "name": "SPC LT",
    "qty": 1,
-   "price": 9.89
+   "price": 9.99
   },
   {
-   "name": "RET",
+   "name": "TOIL",
    "qty": 1,
-   "price": 8.94
+   "price": 10.94
   }
  ],
  "subtotal": null,
  "tax": null,
  "tip": null,
- "total": 10.94,
- "raw_text": "CHURCH'S CHICKEN 84717\n7635 WINNETKA /”\nCANOGA PARK CA 818\n[#753 6 3-- DRT)\n1 9PC LT 9.89\nRET 8.94\ntort 10.94\nCASH 11.C0\nJHNG iv)\neoecoveccsacaceesesesspassetests\n(HAND UN) COME AGAIN !8\n(7 SBETH atin Peg\nfh? U7 MAY.21°19 REGOOO2",
- "checksum": "fail",
- "runtime_s": 1.5171520840376616,
+ "total": null,
+ "raw_text": "CHURCH'S CHICKEN 84717\n7635 WINNETKA /\nCANOGA PARK CA 818\n#253 6 DRT\n1 SPC LT 9.99\nNET 9.9\nTOIL 10.94\nCASH 11.00\nCHNG AP)\nCOoooreessecceesesessararesessts\nTHANE (Ou: COME AGAIN 8\n—,\n‘an Fe\n0203. 257 gu? uay 21°19 REGDOO2",
+ "checksum": "unchecked",
+ "runtime_s": 0.7095826720001241,
  "rectify_info": {
   "fallback": null,
   "quad": null

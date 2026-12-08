@@ -30,9 +30,9 @@
  "tax": null,
  "tip": null,
  "total": 41.31,
- "raw_text": "WAU, HAWAII\nLongboards\n| 92-161 Walpahe Place\nKapolei, HI 96707\n(808) 679-4700\nServer: Elijah J 01/11/2019\nCheck: 24016 12:46 PM\nTable: 44/0 Dine In\nTtem Price\nGreen Salad 8.00\nRanch\nWagyu Cheeseburger 19,00\nMedium Wel]\nGarlic Fries 2.00\nADD RAW ONIONS& BACON PLZ\nDrink of the Day 9.75\nTea 4,00\nSubtotal $42.75\nOhana Discount Breakfast -3,30\nHI HNLKO 4.712% GET 1.86\nTotal $41.31\nGratuity\nTotal",
+ "raw_text": "WAU, HAWAII\nLongboards\n; 92-161 Walpahe Place\n<q * Kapolei, HI 96707\na 4 (808) 679-4700\npee\nye Server: Elijah J 01/11/2019\ny Check: 24016 12:46 PM\n. Table: 44/0 Dine In\nTtem Price\nGreen Salad 8.00\nRanch\nWagyu Cheeseburger 19,00\nMedium Wel]\nGarlic Fries 2.00\nADD RAW ONIONS& BACON PLZ /\nDrink of the Day 9.75\nTea 4,00\nSubtotal $42.75\nOhana Discount Breakfast -3,30\nHI HNLKO 4.712% GET 1.86\nTotal $41.31\nGratuity\nTotal",
  "checksum": "fail",
- "runtime_s": 2.102681458927691,
+ "runtime_s": 2.0716938729999583,
  "rectify_info": {
   "fallback": false,
   "quad": [

@@ -1,7 +1,7 @@
 {
  "items": [
   {
-   "name": "WONUT JELLY CL",
+   "name": "WONUT JELLY CL 4",
    "qty": 1,
    "price": 4000.0
   }
@@ -10,9 +10,9 @@
  "tax": null,
  "tip": null,
  "total": null,
- "raw_text": "13° NET SD\nWONUT JELLY CL 4,000\nSUB [UT\nTOTAL SASS\nTOTAL TEMS\nCASH\nCHANGE &",
+ "raw_text": "13° 1 NET SD\nWONUT JELLY CL 4 4,000\nSUB [UT\nTOTAL SASS\nTOTAL TEMS\nCASH\nCHANGE &",
  "checksum": "unchecked",
- "runtime_s": 0.5466617911588401,
+ "runtime_s": 0.801209966999977,
  "rectify_info": {
   "fallback": false,
   "quad": [

@@ -1,12 +1,18 @@
 {
- "items": [],
+ "items": [
+  {
+   "name": "1 98 2UCOHINT",
+   "qty": 1,
+   "price": 2.49
+  }
+ ],
  "subtotal": null,
  "tax": null,
  "tip": null,
  "total": null,
- "raw_text": "DOUGLAS BURGERS #15\n11325 Wasnington Bly\nWitter, Calif $0805\nED\n2001:\n2/88 $:80o\nfries ©\nfesertean cit\nee el\nor entens\n1 Sib zea 248\nRasoberry ice Te\n‘sesame bun\neitalaes\nee ed\n\"Nes ‘\n13\n3.00\n* onions rings + 243,\n£0181",
+ "raw_text": "DOUGLAS BURGERS #15\n11325 Wasnington Bly\nWitter, Calif 90805\nEe\n2001\nzieyis | $508\n* fries ©\nieee 2 70\nsari] ontonse\n1 98 2UCOHINT 2.49\nRaspberry Toe Te\n* onions rings +",
  "checksum": "unchecked",
- "runtime_s": 0.36976275010965765,
+ "runtime_s": 0.2912474749998637,
  "rectify_info": {
   "fallback": false,
   "quad": [

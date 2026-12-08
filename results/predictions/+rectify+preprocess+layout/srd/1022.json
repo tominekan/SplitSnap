@@ -1,17 +1,12 @@
 {
  "items": [
   {
-   "name": "uM a",
+   "name": "WEEKDAY DINNER",
    "qty": 1,
    "price": 29.88
   },
   {
-   "name": "WEEKDAY",
-   "qty": 1,
-   "price": 20.88
-  },
-  {
-   "name": "Fe",
+   "name": "wei: ae",
    "qty": 1,
    "price": 87.37
   }
@@ -20,9 +15,9 @@
  "tax": null,
  "tip": null,
  "total": null,
- "raw_text": "Moonstar Restaurant\n383 Gellert Blvd., Daly City, CA 94915\n(650) 992-2888\nPAID REPRINT 1\nTabi332 el #2406\nawe - a” ee\nWEEKDAY uM $29 $20.88 _ 29.88\nFe 28\nme \\_ 87.37\nmri .\n10/29/2018 19:51\n| THANK YOU\n{",
+ "raw_text": "Moonstar Restaurant\n383 Gellert Blvd., Daly City, CA 94915\n(650) 992-2888\nPAID REPRINT 1\nTabi332 P Va #2406\nary AS - up “PRICE\nWEEKDAY DINNER $29 #0 88 _ 29, 88\nix ang ( me? “s\nwei: ae\nms \\_ 87.37\nnih .\n10/29/2018 19:51\n| THANK YOU\n{",
  "checksum": "unchecked",
- "runtime_s": 1.554729457711801,
+ "runtime_s": 1.2608063279999442,
  "rectify_info": {
   "fallback": false,
   "quad": [

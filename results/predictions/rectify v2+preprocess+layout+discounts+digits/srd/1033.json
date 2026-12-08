@@ -1,0 +1,33 @@
+{
+ "items": [],
+ "subtotal": null,
+ "tax": null,
+ "tip": null,
+ "total": null,
+ "raw_text": "server: ANASTASHIA\nTable 57,\nguests:\nTaco salad\nground Beef\nAdd Chicken Fajita\nPechuga de Pollo\nsubtotal\nTax\nTotal\nBalance Due AG\nAsk your Server about th\n$ e\nNye hit Julfo’s Loyalty Program\noin and tons of rewards to earn!",
+ "discount": null,
+ "checksum": "unchecked",
+ "runtime_s": 1.9321140619999824,
+ "rectify_info": {
+  "fallback": false,
+  "quad": [
+   [
+    0.0,
+    120.7314453125
+   ],
+   [
+    725.3089599609375,
+    120.7314453125
+   ],
+   [
+    725.3089599609375,
+    935.68896484375
+   ],
+   [
+    0.0,
+    935.68896484375
+   ]
+  ],
+  "method": "hough+crop"
+ }
+}

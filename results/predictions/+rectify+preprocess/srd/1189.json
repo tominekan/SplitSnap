@@ -6,7 +6,7 @@
    "price": 0.0
   },
   {
-   "name": "ENCH VERDE",
+   "name": "ERCH VERDE",
    "qty": 1,
    "price": 12.5
   },
@@ -19,10 +19,10 @@
  "subtotal": null,
  "tax": 1.78,
  "tip": null,
- "total": 27.08,
- "raw_text": "MIGUELS MEXICAN\n3035 W. KENNEDY BLYD\nTOPA , FL\n(813) 876 - 2587\n187 MEGAN F\nTol 42/1 Kk 393—«Gst 2\nJul05'17 05:53°H\nDINE IN\n2 WATER 0.00\n1 ENCH VERDE 12.50\n1 ENCH MANUEL 12.80\nSbtotal 8.0\nTax 1.78\n06:11PM Total 27.08\nPLEASE PAY YOUR SERVER\nTHANK YOU\nFOR CHOOSING HIGUELS CAFE",
- "checksum": "pass",
- "runtime_s": 1.0698852920904756,
+ "total": 8.3,
+ "raw_text": "MIGUELS MEXICAN\n3035 W. KENKEDY BL YD\nTPA , FL\n(813) 876 - 2587\n187 MEGAN F\nTbl 42/1 Kk 393—SOi«Gsts 2\nJul05'17 05:53°H\nDINE IN\n2 WATER 0.00\n1 ERCH VERDE 12.50\n1 ENCH MANUEL 12.80\nSbtotal 8.30\nTax 1.78\n06:11PM Total 27.08\nPLEASE PAY YOUR SERVER\nTHANK YOU\nFOR CHOOSING HIGUELS CAFE",
+ "checksum": "fail",
+ "runtime_s": 0.897042559999818,
  "rectify_info": {
   "fallback": false,
   "quad": [

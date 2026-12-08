@@ -1,7 +1,7 @@
 {
  "items": [
   {
-   "name": "Saal] Fries",
+   "name": "Saal) Fries",
    "qty": 1,
    "price": 1.83
   }
@@ -10,9 +10,9 @@
  "tax": null,
  "tip": null,
  "total": 4.33,
- "raw_text": "3\nwn\nwendy 's Restaurant #0000375\n401 Bergan St “\nHarrison, KJ 07029 2\n(973) 483-8704 e\nf-\n#3264 =\nx\nHost: JULIANA 03/18/2937\n83264 8243224\nOrder Type: PUN 2\nveogle Sandwich 0xs3\nNO American Cheese 2\nNO Kayo “\nSaal] Fries 1.83\nPlain Potato 1979\nADD Chives\n3\nTotal Itess 3 6087\nTax Os2\nnm\nPUW Total 4. 33\nBalance Que $4.99\nHow was your visit? 3\nCall us at 888-624-8140 =",
+ "raw_text": "3\nwn\nKendy's Restaurant #00002675\n401 Bergan St 3\nHarrison, \"J 07029 =\n(973) 483-8704 &\nae\n#3264 =\nx\nHost: JULIANA 03/18/2937\n93264 8: 4852\"\nOrder Type: PUN 2\nYeogle Sandwich 0x83\nNO American Cheese 2\nNO Kayo “\nSaal) Fries 1.83\nPlain Potato 1979\nADD Chives\n3\nTotal Itess 3 4057\nTax os2\nwm\nPUW Total 4. 33\nBalance Que $4,99\nHow was your visit? 3\nCall us at 888-624-8140 on",
  "checksum": "fail",
- "runtime_s": 1.6217205829452723,
+ "runtime_s": 1.1476763250000204,
  "rectify_info": {
   "fallback": false,
   "quad": [

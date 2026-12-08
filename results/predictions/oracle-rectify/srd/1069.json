@@ -4,9 +4,9 @@
  "tax": null,
  "tip": null,
  "total": null,
- "raw_text": "River Village Fami)\n22825 Huron Ri\nRockwood, MI 48\n(734)236-40.\nServer: Jasmine G\nCheck #7\nApple French Toast\nCoffee\nSubtotal\nTax\nTotal\n2.99 early bird breakfast spec\nMonday- Friday 7am - 8am\nRiver village kayaking now open)\nThursday 7:00an-B:00e\"\nay/Saturday 7:00an-9:00P8\nthe cash register",
+ "raw_text": "River Village Fami)\n22825 Huron Ri\nRockwood, MI 48\n(734)236-40:\nServer: Jasmine G\nCheck #7\nApple French Toast\nCoffee\nSubtotal\nTax\nTotal\n2.99 early bird breakfast spec\nMonday- Friday 7am - 8am\nRiver village kayaking now open)\nThursday 7:00am-B:00e\"\nrday 7:00am-9:00p\"\nister",
  "checksum": "unchecked",
- "runtime_s": 0.4738013749010861,
+ "runtime_s": 0.4323124889997416,
  "rectify_info": {
   "fallback": false,
   "quad": [

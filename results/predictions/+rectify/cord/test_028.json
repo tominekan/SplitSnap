@@ -4,9 +4,9 @@
  "tax": null,
  "tip": null,
  "total": null,
- "raw_text": "SAMGYOPSAL\nSUL LUNG TANG\nMAKOLI\nSub Total\nService\nVAT\nDiscount\n369,000\n18,450\n426,195\nPe ee",
+ "raw_text": "SAMGYOPSAL\nSUL LUNG TANG\nMAKOLI\nSub Total\nService\nVAT\nDiscount\n369,000\n18,450",
  "checksum": "unchecked",
- "runtime_s": 0.7556189161259681,
+ "runtime_s": 0.9306575899997824,
  "rectify_info": {
   "fallback": false,
   "quad": [

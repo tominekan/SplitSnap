@@ -1,23 +1,12 @@
 {
- "items": [
-  {
-   "name": "rm",
-   "qty": 1,
-   "price": 2.15
-  },
-  {
-   "name": "TL",
-   "qty": 1,
-   "price": 11.15
-  }
- ],
+ "items": [],
  "subtotal": null,
  "tax": null,
  "tip": null,
  "total": null,
- "raw_text": "Station: 10\nDy, Dine In\nGaests: 1\n3.09\nrm 2.15\nyest ot 18\nTORT 4s (2) re\nPY SOR 1\n8 Tr ae\na 1336\nTL: $11.15\n» Tiket #: 7 «\n12/2/2017 11:48:26",
+ "raw_text": "1 Gunoia€ o1P\n1 DIET coe\n1 LUN Faas\npv Torri cas (3)\n7 STR CREAM\ntt Tora\nTey |\nTL:\n» Ticket #:\n12/2/2010 11:4\nTHAN\n\\, Sitio: 0\nDine In\nGeests: 1\n3.99\n2.15\n175\n125\n128\n136\n$11.15\n1K\na",
  "checksum": "unchecked",
- "runtime_s": 0.3074469587299973,
+ "runtime_s": 0.34624469600021257,
  "rectify_info": {
   "fallback": false,
   "quad": [

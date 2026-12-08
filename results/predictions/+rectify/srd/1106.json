@@ -15,9 +15,9 @@
  "tax": null,
  "tip": null,
  "total": null,
- "raw_text": "Lan Sheng\n209 Paterson Ave.\n# 1011\n06/13/17\n08:38 PM\nDine In\nServer: Mary\n2 Person\nc Soy V.\n1 Hf- Peking Duck $15 95\n1 Stir Beef Fillet w. Tofu 12.95\n1 Pork w. Spicy Capsicum By A\n1 White Rice (S) 12.95\n1 Pork w. Spicy Tofu & Cayen $\nne Chili 3",
+ "raw_text": "Lan Sheng\n209 Paterson Ave.\n# 1011\n06/13/17\n08:38 PM\nDine In\nServer: Mary\n2 Person\nc Soy V.\n1 Hf- Peking Duck $15 95\n1 Stir Beef Fillet w. Tofu 12.95\n1 Pork w. Spicy Capsicum By EO\n1 White Rice (S) 12.95\n1 Pork w. Spicy Tofu & Cayen $\nne Chili i",
  "checksum": "unchecked",
- "runtime_s": 0.5203596672508866,
+ "runtime_s": 0.6050115149998874,
  "rectify_info": {
   "fallback": false,
   "quad": [

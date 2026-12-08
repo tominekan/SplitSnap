@@ -4,9 +4,9 @@
  "tax": null,
  "tip": null,
  "total": null,
- "raw_text": "OS71-1854 RLUS\ni ,\n0",
+ "raw_text": "OS71-1854 RLUS\n‘ ,",
  "checksum": "unchecked",
- "runtime_s": 0.3282907500397414,
+ "runtime_s": 0.49233122900000126,
  "rectify_info": {
   "fallback": false,
   "quad": [

@@ -1,7 +1,7 @@
 {
  "items": [
   {
-   "name": "I] Vegetable Roll",
+   "name": "Vegetable Roll",
    "qty": 1,
    "price": 0.0
   },
@@ -11,7 +11,7 @@
    "price": 13.9
   },
   {
-   "name": "I (L)Veg Spare Ribs BBS",
+   "name": "I (L.)Veg Spare Ribs BBS",
    "qty": 1,
    "price": 7.65
   },
@@ -25,9 +25,9 @@
  "tax": 1.91,
  "tip": null,
  "total": 23.46,
- "raw_text": "RED & HOTT\n31 7 AVE (CORNER OF LOST)\nBROORKLYN. NY 11215\nTEL. (718)309-2577\nTEL (718)309-8897\nDine In\nDate 10-20-2018 Tune {2 37PM «#18\nServer WAITER1\nTAB: C2\nNo. of Guest 1\nI] Vegetable Roll 0.00\nEgg Roll\n2 1.35.Sesame chicken 13.90\n1 WR\n1 F/R\nI (L)Veg Spare Ribs BBS 7.65\nW/R\nAmount: 21.55\nTAX(8.875%): 1.91\nTOTAL: 23.46\nThank you very much.",
+ "raw_text": "RED & HOT II\nIM TAVE CCORNER OF LOST)\nBROOKLYN. NY 11205\nTEL (718)309-2577\nTEL (718)309-8897\nDine In\nDate 10-20-2018 Tune {2 37PM «#18\nServer WAITER1\nTAB: C2\nNo. of Guest 1\n] Vegetable Roll 0.00\nEgg Roll\n2 1.35.Sesame chicken 13.90\n1 WR\n1 F/R\nI (L.)Veg Spare Ribs BBS 7.65\nW/R\nAmount: 21.55\nTAX(8.875%): 1.91\nTOTAL: 23.46\nThank you very much.",
  "checksum": "fail",
- "runtime_s": 3.6370169988367707,
+ "runtime_s": 1.809058414999754,
  "rectify_info": {
   "fallback": null,
   "quad": null

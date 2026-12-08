@@ -4,9 +4,9 @@
  "tax": null,
  "tip": null,
  "total": null,
- "raw_text": "ZU\nee\nSoe Tax\n——EE\nTota",
+ "raw_text": "ZU\na\nSle Tax\n———EEE\nTota",
  "checksum": "unchecked",
- "runtime_s": 0.2239782081451267,
+ "runtime_s": 0.23009093199971176,
  "rectify_info": {
   "fallback": false,
   "quad": [

@@ -1,0 +1,33 @@
+{
+ "items": [],
+ "subtotal": null,
+ "tax": null,
+ "tip": null,
+ "total": 1.99,
+ "raw_text": "Sut way#44569-0 Phone 626-566-9999\n625 S Fate Caks Ave\nServed by: 41 5/1/2019 2:25:37 pe\nTere 10-Transa 1/A-297624\nQty Size Ites Price\n1 BSS $11.99 Any 2 Ftlong 11 99\n1 12° -Steak & Ose Sd\n112) -O4.7 Sa\nSd Total 1.99\nSales Tex (10.25%) 1.2\nTotal (€at In) 13.22\nCredit Card 13.22\n0.00\nAcproval Mo; 061140\nReference MO: 912121113552\nCard Issuer: Visa\natcount fa: $e66esseseseQQn?\nscquired: Contact EK\nAsount: $13.22\nhep 'Meat ion: Ouse VISA\nAID: a200000003 19\nISI: €609\n‘ale/Tige: 5/1/2019 2:25:37 Py\nee\neH\nOSTOMER enoy",
+ "discount": null,
+ "checksum": "unchecked",
+ "runtime_s": 5.9620659790000445,
+ "rectify_info": {
+  "fallback": false,
+  "quad": [
+   [
+    13.517501831054688,
+    0.0
+   ],
+   [
+    272.1575012207031,
+    0.0
+   ],
+   [
+    272.1575012207031,
+    399.0
+   ],
+   [
+    13.517501831054688,
+    399.0
+   ]
+  ],
+  "method": "paper+crop"
+ }
+}

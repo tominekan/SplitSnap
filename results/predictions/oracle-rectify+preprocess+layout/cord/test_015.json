@@ -15,9 +15,9 @@
  "tax": null,
  "tip": null,
  "total": null,
- "raw_text": "a ry ao\n~ . € _ ef @\n+ ie # + @ |\n1 Lemon Tea (L) 25. 000 |\n1 Carame) Small 38. 000\nSH\nCHANGED 7,000",
+ "raw_text": "a ry ab\n“— t.- «0 @\n+ ie @ *@ |\n1 Lemon Tea (L) 25. 000 |\n1 Carame) Small 38. 000\nCASH\nCHANGED 7,000",
  "checksum": "unchecked",
- "runtime_s": 1.9025047500617802,
+ "runtime_s": 0.8367004130000169,
  "rectify_info": {
   "fallback": true,
   "quad": null,

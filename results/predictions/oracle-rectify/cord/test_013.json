@@ -4,9 +4,9 @@
  "tax": null,
  "tip": null,
  "total": null,
- "raw_text": "¢@AFUNG SA FUNG 9A FUNG & FUNGIg\na SD TOURNEY",
+ "raw_text": "¢@AFUNG ESA FUNG €9A FUNG & FUNGIg\n‘aa SD TOURNEY",
  "checksum": "unchecked",
- "runtime_s": 0.5025997920893133,
+ "runtime_s": 0.5413520300000982,
  "rectify_info": {
   "fallback": false,
   "quad": [

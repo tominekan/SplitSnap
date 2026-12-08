@@ -1,0 +1,59 @@
+{
+ "items": [
+  {
+   "name": "CbI0b",
+   "qty": 1,
+   "price": 3.3
+  },
+  {
+   "name": "ax3",
+   "qty": 1,
+   "price": 4.35
+  },
+  {
+   "name": "Fr",
+   "qty": 1,
+   "price": 1.6
+  },
+  {
+   "name": "C Shk",
+   "qty": 1,
+   "price": 2.05
+  },
+  {
+   "name": "Counter-Eat In",
+   "qty": 1,
+   "price": 18.0
+  }
+ ],
+ "subtotal": null,
+ "tax": 8.0,
+ "tip": null,
+ "total": 15.44,
+ "raw_text": "| *Ot9-CS-1\n|\n0 L1 12 , 3:04 PM\nYOUR GUEST NUMBER IS\n25\n| IN-N-OUT BURGER ESCONDIDO 3:02 PM\n/ 2093-08-10 a7 2 480 2152 ,\nGastier: ADAM EL\nCreck =: 25\nCounter-Eat In\nCbI0b} 3.30\nWO KM\nax3 4.35\n> GRS only\nFr 1.60\nFF Animal 3150\nlg Coke \"70\nted Coke 150\n## C Shk { 2.05\nCounter-Eat In 18.00\nTAX 8.00% 44\nAmount Due $15.44",
+ "discount": null,
+ "checksum": "fail",
+ "runtime_s": 1.3789088059997994,
+ "rectify_info": {
+  "fallback": false,
+  "quad": [
+   [
+    46.5875244140625,
+    0.0
+   ],
+   [
+    712.0,
+    0.0
+   ],
+   [
+    712.0,
+    999.0
+   ],
+   [
+    0.0,
+    997.3624877929688
+   ]
+  ],
+  "method": "paper"
+ }
+}

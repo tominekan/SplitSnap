@@ -1,7 +1,7 @@
 {
  "items": [
   {
-   "name": "A Nau age",
+   "name": "XN wg e",
    "qty": 1,
    "price": 16343.0
   }
@@ -10,9 +10,9 @@
  "tax": 1434.0,
  "tip": null,
  "total": 17999.0,
- "raw_text": "a\n“A Nau age\n1 16,343 16,343\nJumilsh Item 1\nSub Tatal 14,363\nPajak Resto 1,434\nGrand Total 17,999\nMAAAMANAAAAAAA\nAAAAAAIDAASARAARADADAOAAAA DAA MAOADARAARDDP*",
+ "raw_text": "“XN wg e\n1 16,343 16,343\nJumlsh Item 1\nSub Tatal 14,363\nPajak Resto 1,434\nGrand Total 17,999\nBMAAANAAAAMAAAMAAAS\nAA*AAASAMAARASADADAAA ADDED Dee Aba pnag per",
  "checksum": "fail",
- "runtime_s": 6.335823165718466,
+ "runtime_s": 2.9944880919999832,
  "rectify_info": {
   "fallback": null,
   "quad": null

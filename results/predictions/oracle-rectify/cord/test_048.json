@@ -12,7 +12,7 @@
  "total": 25000.0,
  "raw_text": "1X S-Hazelnut KOI Cafe @25,000 25,000\n25%\nLess Ice\nPBI; 208\nSubtotal: 22,728\nTotal: 25,000\nCash: 100 ,000\nCHANGE : 75,000",
  "checksum": "fail",
- "runtime_s": 0.4924649999011308,
+ "runtime_s": 0.728074111000069,
  "rectify_info": {
   "fallback": true,
   "quad": null,

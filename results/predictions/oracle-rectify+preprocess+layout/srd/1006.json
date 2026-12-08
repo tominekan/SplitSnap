@@ -3,15 +3,15 @@
   {
    "name": "Sushi Deluxe",
    "qty": 1,
-   "price": 20.75
+   "price": 20.73
   },
   {
    "name": "Glenmont Rol",
-   "qty": 4,
+   "qty": 41,
    "price": 15.95
   },
   {
-   "name": "PhilyR",
+   "name": "PhityR",
    "qty": 1,
    "price": 6.5
   },
@@ -25,9 +25,9 @@
  "tax": null,
  "tip": null,
  "total": 93.58,
- "raw_text": "20186-41.16 16 66 34\n37 PICKUP ae\nNoose $200\n1 Sushi Deluxe $20.75\n4 Glenmont Rol $15.95\n1 PhilyR $6.50\n2 SpTunaR $13.00\nt $5.50\n1 Sustotal $865\nTex $693\nTotal: $93.58\n= Unpaid **",
+ "raw_text": "2018-11.16 16 66 34\n#37 PICKUP ae\nNoctte $200\n1 Sushi Deluxe $20.73\n41 Glenmont Rol $15.95\n1 PhityR $6.50\n2 SpTunaR $13.00\nt $5.50\n1 Sutotal $865\nTex $693\nTotal: $93.58\n= Unpaid °**",
  "checksum": "fail",
- "runtime_s": 1.3366441261023283,
+ "runtime_s": 0.8228218249998918,
  "rectify_info": {
   "fallback": false,
   "quad": [

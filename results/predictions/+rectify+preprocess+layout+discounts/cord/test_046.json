@@ -1,0 +1,44 @@
+{
+ "items": [
+  {
+   "name": "Bubble Milk Tea",
+   "qty": 1,
+   "price": 20000.0
+  },
+  {
+   "name": "Caramel Milk Teh",
+   "qty": 1,
+   "price": 20000.0
+  }
+ ],
+ "subtotal": null,
+ "tax": null,
+ "tip": null,
+ "total": 40000.0,
+ "raw_text": "1X § Bubble Milk Tea 420,000 20,000\n0x\n1X $-Caramel Milk Teh €20,000 20,000\n100%\n\"Total: 40,000\nCash: 40,000\nCHANGE / 0\nenews cweenorene >\n(A ‘",
+ "discount": null,
+ "checksum": "pass",
+ "runtime_s": 2.4931182500001796,
+ "rectify_info": {
+  "fallback": false,
+  "quad": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    863.0,
+    0.0
+   ],
+   [
+    863.0,
+    1295.0
+   ],
+   [
+    0.0,
+    1295.0
+   ]
+  ],
+  "method": "paper+crop"
+ }
+}

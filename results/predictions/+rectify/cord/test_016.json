@@ -4,9 +4,9 @@
  "tax": null,
  "tip": null,
  "total": null,
- "raw_text": "4 [LG] BLACK SAKURA\n1 LONGAN\n1 ROASTED ALMOND\n1 VANGGO\n1 WINERAL WATER (bundling) 5k\nSub Total\nPB1 (10%)\nRounding\nTotal\nCash Payment 100,000\n30,000",
+ "raw_text": "4 [LG] BLACK SAKURA\n1 LONGAN\n1 ROASTED ALMOND\n1 VANGGO\n1 VINERAL WATER (bundling) 5k\nSub Total\nPB1 (10%)\nRounding\nTotal\nCash Payment 100,000\n30,000",
  "checksum": "unchecked",
- "runtime_s": 0.6243912489153445,
+ "runtime_s": 0.6905278369999905,
  "rectify_info": {
   "fallback": false,
   "quad": [

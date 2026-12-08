@@ -4,9 +4,9 @@
  "tax": null,
  "tip": null,
  "total": null,
- "raw_text": "oor\nsusror\nTax\nTora\nRIPIENE\nChicken\nSCampr MILAN\nLING vonG\n172 PASTA\nOrer son\n132-25\na 78\nadler",
+ "raw_text": "oor\nsusror\nTax\nrorTaL\nRIPIENE\nChicken\nSCampr MILAN\nLING vono\n172. PASTA\nOreT SoA\n132-25\naes\nanos",
  "checksum": "unchecked",
- "runtime_s": 0.2607127078808844,
+ "runtime_s": 0.30568517300002895,
  "rectify_info": {
   "fallback": false,
   "quad": [

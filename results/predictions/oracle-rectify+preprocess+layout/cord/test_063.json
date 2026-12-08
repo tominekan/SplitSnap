@@ -15,9 +15,9 @@
  "tax": null,
  "tip": null,
  "total": 57000.0,
- "raw_text": "c\nSv\nCoy ft Bayrab Faure\nie t.\nzf '\nKopi Susu Kampung. x1 » ~ 19,000\nIce\nKopi Susu Kampung Less Ice 0\nKopi Susu Kampung. x2 * 38.000\nTce\nSubtotal =” 57.000\nTotal - © 57.000\nCash 60.090\nChange 3-000",
+ "raw_text": "C\nSv\nCoy of) Baygrab Pare s\nie 1\ntf '\nKopi Susu Kampung. x1 » ~ 19,000\nIce\nKopi Susu Kampung Less Ice 0\nKopi Susu Kampung. x2 * 38.000\nTce\nSubtotal =!” 57.000\nTotal - 6 57.000\nCash 60.090\nChange * 3.000",
  "checksum": "pass",
- "runtime_s": 2.0080252911429852,
+ "runtime_s": 2.4637045649999436,
  "rectify_info": {
   "fallback": true,
   "quad": null,

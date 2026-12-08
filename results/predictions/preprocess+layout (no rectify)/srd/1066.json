@@ -36,7 +36,7 @@
    "price": 6.9
   },
   {
-   "name": "TMTALE",
+   "name": "IMTALE",
    "qty": 1,
    "price": 82.0
   }
@@ -45,9 +45,9 @@
  "tax": null,
  "tip": null,
  "total": null,
- "raw_text": "RISTORANTE\nBELLAGIO (C0)\nTELEFONO 031/951888\nTAV, 3 COPERTI\nSALA UNICA\n14/07/2019 16:23\n4 COPERTO\n2 ACQUA NAT\n1 SALMERINO PIASTRA\n1 TRENETTE AL PESTO\n1 SPAGHETTI POM. BASILICO\n1 FETTUCCINE RAGU’\n}- PATAHINE-FRITTE\nTMTALE\nMANCIA/TIP '\na\nPrego ritirare i]\ndocumento fiscale\nalla cassa\n4\n12.00\n8.00\n18.00\n13.00\n10.00\n15.00\n6.90\n82,00\n—<———_—",
+ "raw_text": "RISTORANTE\nBELLAGIO (C0)\nTELEFONO 031/951888\nTAV, 3 COPERTI\nSALA UNICA\n14/07/2019 16:23\n4 COPERTO\n2 ACQUA NAT\n1 SALMERINO PIASTRA\n1 TRENETTE AL PESTO\n1 SPAGHETTI POM. BASILICO\n1 FETTUCCINE RAGU’\n}- PATAHINE-FRITTE\nIMTALE\nMANCIA/TIP '\na\nPrego ritirare 11\ndocumento fiscale\nalla cassa\n4\n12.00\n8.00\n18.00\n13.00\n10.00\n15.00\n6.90\n82,00\n——<————",
  "checksum": "unchecked",
- "runtime_s": 2.574964625062421,
+ "runtime_s": 1.5392539560000387,
  "rectify_info": {
   "fallback": null,
   "quad": null

@@ -1,0 +1,59 @@
+{
+ "items": [
+  {
+   "name": "ShackBurger",
+   "qty": 1,
+   "price": 5.12
+  },
+  {
+   "name": "Smoke Shack",
+   "qty": 1,
+   "price": 9.53
+  },
+  {
+   "name": "cheese fries",
+   "qty": 1,
+   "price": 3.22
+  },
+  {
+   "name": "REG Soda",
+   "qty": 1,
+   "price": 5.59
+  },
+  {
+   "name": "REG Iced Tea",
+   "qty": 1,
+   "price": 2.25
+  }
+ ],
+ "subtotal": 23.53,
+ "tax": 1.33,
+ "tip": null,
+ "total": 25.47,
+ "raw_text": "1450 earl erat\nHost: Nelson 7 OMe Ht gaay OS LC.°*\n12 eck oe\nSARS\nShackBurger £443\nSmoke Shack 643\ncheese fries 3.4\nREG Soda (2 62.75) 5.59\n(2)REG Rootbeer\nREG Iced Tea 2.2\nSubtotal] B53\nTax 1.33\nTo Stay Total 25.47\nVisa #XXXXXXXXXXXX9197 2.4]\nAuth: 130960\nWe Tweet.\nYou Twest.\nHe All Tweet.\na éShakeShack\n--- Check Closed ---",
+ "discount": null,
+ "checksum": "fail",
+ "runtime_s": 3.9561249570001564,
+ "rectify_info": {
+  "fallback": false,
+  "quad": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    1047.0,
+    0.0
+   ],
+   [
+    1047.0,
+    1505.0
+   ],
+   [
+    0.0,
+    1505.0
+   ]
+  ],
+  "method": "paper+crop"
+ }
+}

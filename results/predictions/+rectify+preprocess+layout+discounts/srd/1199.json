@@ -1,0 +1,74 @@
+{
+ "items": [
+  {
+   "name": "fartare dt fonno",
+   "qty": 1,
+   "price": 17.0
+  },
+  {
+   "name": "Branz ino",
+   "qty": 1,
+   "price": 28.0
+  },
+  {
+   "name": "Pizza Americana",
+   "qty": 1,
+   "price": 14.0
+  },
+  {
+   "name": "t Carrot Cake",
+   "qty": 1,
+   "price": 12.0
+  },
+  {
+   "name": "GI Sangiovese",
+   "qty": 1,
+   "price": 12.0
+  },
+  {
+   "name": "1G) Harlot",
+   "qty": 1,
+   "price": 13.0
+  },
+  {
+   "name": "Misc Food",
+   "qty": 1,
+   "price": 2.0
+  },
+  {
+   "name": "taes",
+   "qty": 1,
+   "price": 10.33
+  }
+ ],
+ "subtotal": 118.0,
+ "tax": 118.0,
+ "tip": null,
+ "total": 128.33,
+ "raw_text": "22 eee raeseessoseoeosesasesseseerdsdbsrrs™’\nweve\n: fo im moet thet\ntet Ht Dyed a\nto UN i aadé\nway Ne 4 3° OM\nsaran\n12\n! fartare dt fonno 17.00\n! ft tinguine Scamp 1002.\n' Branz ino 28.00\n1 Pizza Americana 14,00\nt Carrot Cake 12,00\n1 GI Sangiovese 12.00\n1G) Harlot 13.00\n1 Misc Food 2.00 2.\nTaxable 118.00\nSub-total 118.00\ntaes (10.33)\nTotal Due: 128.33",
+ "discount": null,
+ "checksum": "fail",
+ "runtime_s": 0.5343517309997878,
+ "rectify_info": {
+  "fallback": false,
+  "quad": [
+   [
+    31.637542724609375,
+    3.7279510498046875
+   ],
+   [
+    317.0584411621094,
+    3.7279510498046875
+   ],
+   [
+    317.0584411621094,
+    347.0
+   ],
+   [
+    31.637542724609375,
+    347.0
+   ]
+  ],
+  "method": "paper+crop"
+ }
+}

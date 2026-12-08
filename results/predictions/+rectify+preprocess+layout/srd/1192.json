@@ -1,23 +1,23 @@
 {
  "items": [
   {
-   "name": "BRG DELUXE",
+   "name": "CHIC THO ap",
    "qty": 1,
-   "price": 14.95
+   "price": 9.95
   },
   {
-   "name": "WA WE",
+   "name": "BRO DELUXE",
    "qty": 1,
-   "price": 37.29
+   "price": 14.95
   }
  ],
- "subtotal": 3.9,
- "tax": 3.39,
+ "subtotal": null,
+ "tax": 3.33,
  "tip": null,
- "total": null,
- "raw_text": "taro”\nTIO KUICTRTER PasouMAY\nFUNILA, WA 98188\n208.578. 7454\n28120 Janel)\nTol 127/1 ork 85 at 3\n$0030°17 07 :3ten\n1c TAO SC«SS.\n1 RIBS 1/2 ST 18.5\n1 BRG DELUXE 14.95\nK TIMING 9.%5-\nSUBTOTAL 3.90\nTAX 3.39\nWA WE 37.29\nHOR\nMONDAY 10 SATURDAY\n3 pa to 6 pa and 9 pe to close\nSUNDAY HIPPY HOUR ALL OAY\nJoin our EAT ORING & EARN Club\nto carn renarcs while dinirg",
- "checksum": "unchecked",
- "runtime_s": 1.1552841670345515,
+ "total": 37.29,
+ "raw_text": "stew ORm -\nTRO SOUIMCENTER PafoaMAY\nTuorILA, wa 99188\n208.575. 7484\n28120 Janel) i\nol 12/1 Ok 3885 tat 3\n$0030'17 07:38\"\n1 CHIC THO ap 9.95\n1 RIBS 1/2 $1 13.8\n1 BRO DELUXE 14.95\nK TIMING 9.%-\nSUBTOTAL 0.9\nTAX 3.33\nTOTAL QUE 37.29\nHAPPY HOLR\nMONDAY TO SATURDAY\n3 pe to 6 pe and 9 pe to close\nSUNDAY HIPPY HOUR ALL OAY\nJoin our EAT ORINK & EASN Club\nto Gan reaarcs while dinirg",
+ "checksum": "fail",
+ "runtime_s": 0.756683940999892,
  "rectify_info": {
   "fallback": false,
   "quad": [

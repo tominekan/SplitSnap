@@ -1,6 +1,11 @@
 {
  "items": [
   {
+   "name": "Tonkotsu",
+   "qty": 1,
+   "price": 9.5
+  },
+  {
    "name": "Tofu",
    "qty": 1,
    "price": 0.0
@@ -35,9 +40,9 @@
  "tax": 1.01,
  "tip": null,
  "total": 14.06,
- "raw_text": "Ss S KAZ RAMEN\nSv 22413 BARTON ROAD\nSAN . GRAND TERRACE, CA 92 7 .\nSRA AAS N .\nSASS 9094229532 N .\nENS ~~ SS *\nSSC ORDER: T4G1 ae\nRav DINE IN SN\nSSNs Cashier: Mickey ~~\n. * 04-Nov-2018 9:07:13P ~\nGuest 1 5 S\n1 Tonkotsu $9.50 BON\nTofu $0.00\nEgg $1.30\nCorn $0.50\nBamboo shoots $1.00\nNaruto $0.75\nSpicy $0.00\nSubtotal $13.05\nTax $1.01\nTotal $14.06\nOrder 4AW465DFNMVRT",
- "checksum": "fail",
- "runtime_s": 4.366043042158708,
+ "raw_text": "KAZ RAMEN\n22413 BARTON ROAD ;\nGRAND TERRACE, CA 92313 .\n9094229532 Ne ~N .\nORDER: T4G1 PSS Y\nCashier: Mickey Ton\n04-Nov-2018 9:07:13P\nGuest 1\n1 Tonkotsu $9.50\nTofu $0.00\nEgg $1.30\nCorn $0.50\nBamboo shoots $1.00\nNaruto $0.75\nSpicy $0.00\nSubtotal $13.05\nTax $1.01\nTotal $14.06\nOrder 4AW465DFNMVRT",
+ "checksum": "pass",
+ "runtime_s": 2.4599051920001784,
  "rectify_info": {
   "fallback": null,
   "quad": null

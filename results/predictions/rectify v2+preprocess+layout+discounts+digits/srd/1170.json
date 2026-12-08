@@ -1,0 +1,64 @@
+{
+ "items": [
+  {
+   "name": "Sm Garlic Bread",
+   "qty": 1,
+   "price": 9.99
+  },
+  {
+   "name": "Q92 Buca Chianti",
+   "qty": 1,
+   "price": 28.0
+  },
+  {
+   "name": "G) Buca Chianti",
+   "qty": 1,
+   "price": 10.0
+  },
+  {
+   "name": "Sa Chcep Antipasto Salad",
+   "qty": 1,
+   "price": 18.99
+  },
+  {
+   "name": "Lg Supremo Pizza",
+   "qty": 1,
+   "price": 29.99
+  },
+  {
+   "name": "Tatal",
+   "qty": 1,
+   "price": 109.28
+  }
+ ],
+ "subtotal": 100.26,
+ "tax": 9.02,
+ "tip": null,
+ "total": 109.28,
+ "raw_text": "}\nBuca di Berpu\nStore#0511\nUniversal City, CA 91608\n818.509.9463\nServer: Molly 07/15/2016\nTable 53/1 7:57 PM\nGuests: 3 40020\nOrder Type: Dining\nIced Tea 3.29\nSm Garlic Bread 9,99\nQ92 Buca Chianti (2 €14.C9) 28.00\nG) Buca Chianti 10.00\nSa Chcep Antipasto Salad 18.99\nLg Supremo Pizza 29.99\nNU) Jie\nAgain\n— —\nCo\n\\ ‘ , :\n_ 7 .\nSApry\na)\nat\nt\n!\n'-\nThere’s a_\n2) Ss\n\\ ae\nyy seeceneesecteseeteseeeesaseseeteseeestee a (\n~q We value your opinion. °\nVisit bucafeedback.com to complete\na brief survey and enter our weekly \"e\n‘1 drawing for a chance to win a Se,\n$100 digital promotional certificate. %e\nSee bucadibeppo.com/buca-feedback-rules r Se,\nfor Official Rules and restrictions. the\nSo 'da\nre 091 257 000 051 115 Ip Y Song\nMEET Tree vererrrrrrerrrryrrerrtre Tet rst e “Sta!\nSh\n: for you,\nSubtotal 100.26 Para.\nTax 9.02 foo:\nTatal 109,28 _UCaaa,_,\nBalance Due\n109.28 ay [",
+ "discount": null,
+ "checksum": "fail",
+ "runtime_s": 6.420241046000228,
+ "rectify_info": {
+  "fallback": false,
+  "quad": [
+   [
+    163.4322509765625,
+    -29.96246337890625
+   ],
+   [
+    766.8492431640625,
+    -29.96246337890625
+   ],
+   [
+    766.8492431640625,
+    1028.71240234375
+   ],
+   [
+    91.2498779296875,
+    1028.71240234375
+   ]
+  ],
+  "method": "hough"
+ }
+}
