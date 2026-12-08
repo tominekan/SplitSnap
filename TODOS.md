@@ -77,8 +77,9 @@ Plots: `notebooks/results.ipynb` (also saved to `figures/results/`).
 ## Up next
 
 ### Corner detection and layout (Oct 26 – Nov 8) [Makayla, Tomi]
-- [ ] Hough-line quadrilateral candidates
-- [ ] Score candidate quads instead of taking the largest
+- [ ] Hough-line quadrilateral candidates (code written: fallback when v1 finds no quad, D27; run pending, `scripts/run_iterations.sh`)
+- [ ] Score candidate quads instead of taking the largest (tried on SRD val, worse than v1's first quad; see D27)
+- [ ] Looser plausibility check so more photos are warped (code written, D27; run pending)
 - [ ] Learned corner model trained on SRD corners
 - [ ] Dewarping for curled paper
 - [ ] Goal: close the oracle gap (SRD CER 0.245 → 0.178 with labeled corners)
@@ -87,7 +88,7 @@ Plots: `notebooks/results.ipynb` (also saved to `figures/results/`).
 - [ ] Donut as a learned reference point
 
 ### Remaining digit errors
-- [ ] Re-read each row's price box with a digits-only OCR pass
+- [ ] Re-read each row's price box with a digits-only OCR pass (code written, D26; run pending)
 - [ ] Checksum-guided correction over alternative readings of low-confidence digits
 
 ### Parser and checksum fixes (from the demo)
@@ -97,10 +98,10 @@ Plots: `notebooks/results.ipynb` (also saved to `figures/results/`).
 
 ### Discounts (labels done; pipeline next)
 - [x] Labeling: `discount` field for order-level discounts, item discounts and comps as negative items (guide v2)
-- [ ] Parsers read discount lines instead of skipping them: minus signs, `($12.00)`, fuzzy keywords; ignore 0.00
-- [ ] Checksum: subtotal − discount + tax + tip = total
+- [ ] Layout parser reads discount lines instead of skipping them: minus signs, `($12.00)`, fuzzy keywords; ignore 0.00 (code written, D25; run pending)
+- [x] Checksum: subtotal − discount + tax + tip = total (D23)
 - [ ] Splitter: item discounts go to that item's owner(s); order discount split in proportion to each person's subtotal
-- [ ] `discount` field accuracy in the metrics; read CORD's discount fields in the conversion
+- [ ] `discount` field accuracy in the metrics (code written, SRD only); read CORD's discount fields in the conversion
 
 ### Splitting interface (Nov 9–20) [Connor]
 - [ ] Interface: shared items, editable fields

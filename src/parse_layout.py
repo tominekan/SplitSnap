@@ -22,6 +22,14 @@
 6. Payment-line filter (midterm iteration, DECISIONS.md D22): payment and tender rows (cash, change,
    card, tendered, ...) are never items, matched fuzzily so OCR misreads ('Chanqe', 'VlSA') are caught,
    and priced rows after the total row are not items (they are payment, change or tip lines).
+7. Discounts (iteration 9, DECISIONS.md D25; opt-in, discounts=True), following labels/GUIDE.md v2: a priced
+   row naming a discount, coupon, promo or comp is never an item and is never taken as a total. On a USD
+   receipt, a discount row among the items (before the subtotal row) is an item discount: a negative-price
+   item. Any other discount row (after the subtotal, or on an IDR receipt, whose CORD labels have no item
+   discounts) adds its amount to the order-level `discount` field, which the checksum subtracts. The
+   printed sign is ignored ('-6.00', '(6.00)', '6.00-' all mean a 6.00 discount) and 0.00 lines are skipped.
+8. Digits-only re-read (iteration 10, DECISIONS.md D26; opt-in, digit_reads=True): words carry a second
+   reading from ocr.reread_digits; apply_digit_reads swaps it in where the first reading is not a price.
 """
 import re
 
@@ -156,15 +164,59 @@ def name_tokens(tokens):
     return [t for t in tokens if re.search(r"[A-Za-z]{2,}", t) or (re.search(r"[A-Za-z]", t) and len(t) <= 3)]
 
 
-def parse_layout(words, currency, raw_text="", tol=ROW_TOL, payment_filter="both"):
-    """payment_filter: 'none' (parser v2), 'fuzzy' (payment keywords), 'after_total', or 'both'."""
+DISCOUNT = re.compile(r"discount|\bdisc\b|dscnt|coupon|promo|voucher|\bcomp\b|diskon|potongan", re.I)
+NOT_DISCOUNT = re.compile(r"after|before|excl|incl|eligible", re.I)  # 'Total after discount' is a total
+
+
+def is_discount(text):
+    """Discount / coupon / comp row; 'Disc0unt'-style misreads are matched fuzzily on the letters."""
+    if NOT_DISCOUNT.search(text):
+        return False
+    letters = re.sub(r"[^a-z]", "", text.lower().replace("0", "o"))
+    return bool(DISCOUNT.search(text)) or (len(letters) >= 7 and fuzz.partial_ratio("discount", letters) >= 88)
+
+
+def apply_digit_reads(words, currency, min_conf=None):
+    """Use a word's digits-only re-read (ocr.reread_digits) as its text when the re-read is a price and the
+    first reading is not, or (min_conf set) is one with confidence below min_conf. Readings that look like
+    dates, times, percentages or phone numbers ('/', ':', '%') and re-reads more than 2 characters longer or
+    shorter than the first reading are left alone."""
+    pat = re.compile(rf"^(?:{PRICE[currency]})$")
+    out = []
+    for w in words:
+        d, t = w.get("digits"), w["text"]
+        first_ok = bool(pat.match(re.sub(r"^[^\w$.,-]+|[^\w.,]+$", "", t)))
+        if (d and pat.match(d) and not re.search(r"[/:%]", t) and abs(len(d) - len(t)) <= 2
+                and (not first_ok or (min_conf is not None and w["conf"] < min_conf))):
+            w = {**w, "text": d}
+        out.append(w)
+    return out
+
+
+def parse_layout(words, currency, raw_text="", tol=ROW_TOL, payment_filter="both", discounts=False,
+                 digit_reads=False, digit_conf=None):
+    """payment_filter: 'none' (parser v2), 'fuzzy' (payment keywords), 'after_total', or 'both'.
+    discounts: parse discount rows (step 7). digit_reads / digit_conf: use the digits-only re-reads (step 8)."""
     out = empty_result(raw_text)
-    seen_total = False
+    seen_total = seen_subtotal = False
+    discount = 0.0
+    if digit_reads:
+        words = apply_digit_reads(words, currency, digit_conf)
     rows = [[w["text"] for w in r] for r in group_rows(words, tol)]
     pending_name = None  # previous text-only row, waiting for a price row
     field_cands = {}
     for k, toks in enumerate(rows):
         text = " ".join(toks)
+        if discounts and is_discount(text):
+            cands, pi = find_price_cands(toks, currency)
+            amt = abs(cands[0]) if cands else 0
+            if amt and currency == "USD" and not seen_subtotal and out["items"]:
+                name = clean_name(" ".join(name_tokens(toks[:pi]))) or "Discount"
+                out["items"].append({"name": name, "qty": 1, "price": -amt})
+            elif amt:
+                discount += amt
+            pending_name = None
+            continue
         kind = classify_row(text)
         field_row = kind in ("subtotal", "tax", "tip", "total")
         cands, pi = find_price_cands(toks, currency, field_row)
@@ -177,6 +229,7 @@ def parse_layout(words, currency, raw_text="", tol=ROW_TOL, payment_filter="both
             if cands and kind not in field_cands:
                 field_cands[kind] = cands
             seen_total = seen_total or (kind == "total" and bool(cands))
+            seen_subtotal = seen_subtotal or (kind == "subtotal" and bool(cands))
             pending_name = None
             continue
         if kind == "skip":
@@ -205,6 +258,8 @@ def parse_layout(words, currency, raw_text="", tol=ROW_TOL, payment_filter="both
             continue
         out["items"].append({"name": name, "qty": qty, "price": amount})
     # resolve fields whose reading is ambiguous ('$' read as '5'/'8') using the receipt's arithmetic
+    if discounts:
+        out["discount"] = round(discount, 2) or None
     items_sum = sum(i["price"] for i in out["items"]) or None
     if "tip" in field_cands:
         out["tip"] = field_cands["tip"][0]
@@ -213,10 +268,11 @@ def parse_layout(words, currency, raw_text="", tol=ROW_TOL, payment_filter="both
     if "total" in field_cands:
         base = out["subtotal"] if out["subtotal"] is not None else items_sum
         tax0 = field_cands["tax"][0] if "tax" in field_cands else 0
-        out["total"] = resolve(field_cands["total"], None if base is None else base + tax0 + (out["tip"] or 0))
+        out["total"] = resolve(field_cands["total"], None if base is None else
+                               base - (out.get("discount") or 0) + tax0 + (out["tip"] or 0))
     if "tax" in field_cands:
         diff = None
         if out["total"] is not None and out["subtotal"] is not None:
-            diff = out["total"] - out["subtotal"] - (out["tip"] or 0)
+            diff = out["total"] - out["subtotal"] + (out.get("discount") or 0) - (out["tip"] or 0)
         out["tax"] = resolve(field_cands["tax"], diff)
     return out

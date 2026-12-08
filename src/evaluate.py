@@ -4,6 +4,7 @@
     python src/evaluate.py --no-cache   # recompute all OCR from scratch
 
     SPLITSNAP_EASYOCR=1 python src/evaluate.py --workers 1   # also the EasyOCR rows (D20)
+    SPLITSNAP_EASYOCR=1 python src/evaluate.py --workers 32 --easyocr-workers 4   # bigger machine
 
 Outputs: results/summary.csv, results/summary.md, results/cord_per_receipt_f1.csv,
 results/predictions/<config>/..., and a copy of stdout in results/logs/evaluate.txt.
@@ -40,13 +41,20 @@ class Tee:
         self.f.flush(), self.out.flush()
 
 
-def rectify_columns(cfg, srd_test):
-    """Detection rate / IoU / corner error of the rectification used by this config on SRD test."""
+def rectify_columns(cfg, srd_test, workers=8):
+    """Detection rate / IoU / corner error of the rectification used by this config on SRD test. v1 ('ours')
+    reads results/rectify_per_image.json; v2 modes are scored once and saved next to it."""
     if cfg["rectify"] == "none":
         return {}
     if cfg["rectify"] == "oracle":
         return {"SRD_rect_detect": 1.0, "SRD_rect_IoU": 1.0, "SRD_rect_corner_err": 0.0}
-    rows = [r for r in json.loads((RESULTS / "rectify_per_image.json").read_text()) if r["id"] in srd_test]
+    path = RESULTS / ("rectify_per_image.json" if cfg["rectify"] == "ours" else
+                      f"rectify_per_image_{cfg['rectify'].replace('@', '_')}.json")
+    if not path.exists():
+        from rectify import score_rectification
+        path.write_text(json.dumps(score_rectification(
+            [r for r in load_srd() if r["id"] in srd_test], cfg["rectify"], workers), indent=1))
+    rows = [r for r in json.loads(path.read_text()) if r["id"] in srd_test]
     s = summarize(rows)
     return {"SRD_rect_detect": s["detection_rate"], "SRD_rect_IoU": s["iou_mean_all"],
             "SRD_rect_corner_err": s["corner_err_mean_all"]}
@@ -56,6 +64,8 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--no-cache", action="store_true")
     ap.add_argument("--workers", type=int, default=8)
+    ap.add_argument("--easyocr-workers", type=int, default=1,
+                    help="worker processes for EasyOCR configurations (each loads its own model, ~3 GB)")
     ap.add_argument("--configs", nargs="*", help="subset of configuration names")
     a = ap.parse_args()
     (RESULTS / "logs").mkdir(parents=True, exist_ok=True)
@@ -78,6 +88,8 @@ def main():
     configs = get_configs()
     if a.configs:
         configs = {k: v for k, v in configs.items() if k in a.configs}
+    import os
+    print(f"Machine: {os.cpu_count()} CPUs; workers {a.workers} (EasyOCR {a.easyocr_workers})")
     print(f"Evaluating {len(configs)} configurations on CORD test ({len(cord)}) and SRD test "
           f"({len(srd_test)} hand-labeled images, {len(texts)} with text for CER)")
     print("Preprocessing / psm from results/preprocess_best.json:", json.dumps(get_configs()["+rectify+preprocess"]))
@@ -85,7 +97,8 @@ def main():
     rows, per_receipt = [], {}
     for name, cfg in configs.items():
         t = time.time()
-        res = run_config(name, cfg, recs, workers=a.workers)
+        workers = a.easyocr_workers if cfg.get("engine") == "easyocr" else a.workers
+        res = run_config(name, cfg, recs, workers=workers)
         cp = {i: res[("cord", i)] for i in cord_gt}
         sp = {i: res[("srd", i)] for i in srd_test}
         c, per = score_labeled(cp, cord_gt)
@@ -96,7 +109,7 @@ def main():
                if cfg["rectify"] != "none" else float("nan"),
                "CORD_runtime_s": float(np.mean([p["runtime_s"] for p in cp.values()])),
                **{f"SRD_{k}": v for k, v in s.items()},
-               **rectify_columns(cfg, srd_test),
+               **rectify_columns(cfg, srd_test, a.workers),
                "SRD_runtime_s": float(np.mean([p["runtime_s"] for p in sp.values()]))}
         rows.append(row)
         print(f"{name:34s} CORD F1 {c['item_F1']:.3f}  total {c['total_acc']:.3f}  | SRD F1 {s['item_F1']:.3f} "
@@ -149,12 +162,17 @@ def write_markdown(df, gt_check, n_srd, n_srd_items, n_text):
           f"total n={int(r0.SRD_total_n)}. Hand labels pass the checksum on {gt_check['SRD']:.0%} of SRD test receipts. "
           f"CER uses the {n_text} transcribed images, on lowercased text with whitespace collapsed and empty lines "
           "dropped (D17).", "",
-          "## SRD rectification", "", "| config | detection | IoU | corner error |", "|---|---|---|---|"]
+          f"## SRD order-level discounts (n={int(r0.SRD_discount_n)} labeled receipts)", "",
+          "Accuracy of the `discount` field; only the configurations with discount parsing (iteration 9, D25) "
+          "fill it.", "", "| config | discount acc |", "|---|---|"]
+    L += [f"| {r.config} | {f(r.SRD_discount_acc)} |" for _, r in df.iterrows() if "discounts" in r.config]
+    L += ["", "## SRD rectification", "", "| config | detection | IoU | corner error |", "|---|---|---|---|"]
     for _, r in df.iterrows():
         if not np.isnan(r.get("SRD_rect_detect", float("nan"))):
             L.append(f"| {r.config} | {f(r.SRD_rect_detect)} | {f(r.SRD_rect_IoU)} | {f(r.SRD_rect_corner_err)} |")
-    L += ["", "Corner error is normalized by the image diagonal. Runtimes are wall-clock per image with 8 images "
-          "processed in parallel on an 8-core laptop."]
+    L += ["", "Corner error is normalized by the image diagonal. Runtimes are per image, measured while "
+          "several images are processed in parallel (one per worker process), so they depend on the machine "
+          "and the worker count (`results/logs/evaluate.txt`)."]
     (RESULTS / "summary.md").write_text("\n".join(L) + "\n")
 
 if __name__ == "__main__":

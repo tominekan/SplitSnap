@@ -50,6 +50,7 @@ All commands run from the project root with the venv active.
 | Rectification (iteration 1) | `python src/rectify.py` | `results/rectify_*.json`, `figures/rectify/` |
 | Preprocessing sweep (iteration 2) | `python src/preprocess.py` (~12 min) | `results/preprocess_sweep.md/.csv`, `results/preprocess_best.json` |
 | Ablation table, all iterations | `SPLITSNAP_EASYOCR=1 python src/evaluate.py --workers 1` | `results/summary.md/.csv`, `results/predictions/<config>/` |
+| Iterations 9-11 (discounts, digit re-read, rectification v2): setup, validation, test table | `bash scripts/run_iterations.sh [--easyocr]` (see `--help`; sizes workers to the machine) | `results/logs/run_iterations.txt`, `results/logs/iterations_val.txt`, `results/iterations_best.json`, `results/summary.md` |
 | VLM reference | `python src/vlm_baseline.py` | `results/vlm_summary_gemini-3.5-flash.md`, `results/predictions/VLM gemini-3.5-flash/` |
 | Failure analysis | `python src/failures.py` | `results/failures.md`, `figures/rectify_failures/` |
 | Figures | `python src/figures.py`, then run `notebooks/results.ipynb` | `figures/`, `figures/results/` |

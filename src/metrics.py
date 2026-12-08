@@ -54,7 +54,7 @@ def score_labeled(preds, gts):
     with a bootstrap 95% CI, field exact match, and checksum verdicts: pass / unchecked rates and pass
     precision (share of passing receipts whose total is right). Also returns per-receipt item F1."""
     counts, per = [], {}
-    field_hits = {k: [0, 0] for k in ["subtotal", "tax", "total"]}
+    field_hits = {k: [0, 0] for k in ["subtotal", "discount", "tax", "total"]}  # discount: SRD labels only
     verdicts, total_ok = [], []
     for rid, g in gts.items():
         p = preds[rid]
