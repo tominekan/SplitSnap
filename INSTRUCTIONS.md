@@ -30,7 +30,7 @@ neither `uv` nor Python 3.12 is installed, it installs `uv` into `~/.local/bin`.
 ```bash
 git clone https://github.com/tominekan/SplitSnap.git   # skip if you already have it
 cd SplitSnap
-git checkout demo-app
+git checkout main
 git pull
 ```
 
