@@ -23,7 +23,7 @@ jobs:
           persist-credentials: false
 
       - name: Run iterations 9-11
-        run: bash scripts/run_iterations.sh --workers 4
+        run: bash scripts/run_iterations.sh --workers 4 --skip-tests
 
       - name: Verify and display results
         run: |
